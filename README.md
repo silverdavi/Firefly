@@ -1,4 +1,4 @@
-# The Canonical Firefly Luminosity Is Overestimated by 10³–10⁴-Fold
+# How Bright Is a Firefly? Resolving a Century of Overestimation
 
 David H. Silver | 2025
 
@@ -6,9 +6,9 @@ David H. Silver | 2025
 
 ## Summary
 
-The commonly cited firefly brightness—"1/40 candlepower" from Ives and Coblentz (1924)—corresponds to 3×10¹⁴ photons per flash. This exceeds the theoretical maximum imposed by luciferase abundance and quantum yield by 10³–10⁴-fold.
+A firefly flash contains 10¹⁰–10¹¹ photons—not the 10¹⁴ implied by the canonical "1/40 candlepower" figure that has appeared in textbooks since the 1920s.
 
-Direct field measurements with a calibrated lux meter yield 10¹⁰–10¹¹ photons per flash, consistent with both the biochemical bound and reanalysis of historical and modern spectroscopic data.
+The thousandfold discrepancy traces to two compounding errors: a transcription mistake (the original 1912 measurement was 1/400 candle, not 1/40) and systematic biases in early visual photometry. Four independent lines of evidence converge on the corrected value.
 
 ---
 
@@ -83,7 +83,7 @@ Peak flash: 0.5 lux at 1 cm → 10¹⁰–4×10¹¹ photons/flash (with geometri
 
 ## Citation
 
-> Silver, D.H. (2025). The canonical firefly luminosity is overestimated by 10³–10⁴-fold. *In preparation.*
+> Silver, D.H. (2025). How bright is a firefly? Resolving a century of overestimation. *In preparation.*
 
 ---
 

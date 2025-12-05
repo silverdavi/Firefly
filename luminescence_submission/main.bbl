@@ -1,4 +1,4 @@
-\begin{thebibliography}{19}
+\begin{thebibliography}{20}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -16,6 +16,15 @@ William~W. Coblentz.
 E.~Newton Harvey.
 \newblock \emph{Bioluminescence}.
 \newblock Academic Press, New York, 1952.
+
+\bibitem[Morancy(2006)]{Morancy2006}
+Tye Morancy.
+\newblock Re: How many fireflies does it take to produce enough light to read a
+  book?
+\newblock MadSci Network, April 2006.
+\newblock URL
+  \url{https://www.madsci.org/posts/archives/2006-04/1144862955.Gb.r.html}.
+\newblock Accessed 2025.
 
 \bibitem[de~Wet et~al.(1987)de~Wet, Wood, DeLuca, Helinski, and
   Subramani]{deWet1987}

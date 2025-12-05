@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: main.aux
 The style file: unsrtnat.bst
 Database file #1: references.bib
-You've used 19 entries,
+You've used 20 entries,
             2481 wiz_defined-function locations,
-            700 strings with 8315 characters,
-and the built_in function-call counts, 7877 in all, are:
-= -- 655
-> -- 443
-< -- 12
-+ -- 170
-- -- 132
-* -- 633
-:= -- 1288
-add.period$ -- 62
-call.type$ -- 19
-change.case$ -- 35
-chr.to.int$ -- 19
-cite$ -- 19
-duplicate$ -- 373
-empty$ -- 698
-format.name$ -- 161
-if$ -- 1643
+            707 strings with 8517 characters,
+and the built_in function-call counts, 8156 in all, are:
+= -- 682
+> -- 450
+< -- 13
++ -- 174
+- -- 134
+* -- 646
+:= -- 1332
+add.period$ -- 67
+call.type$ -- 20
+change.case$ -- 37
+chr.to.int$ -- 20
+cite$ -- 20
+duplicate$ -- 387
+empty$ -- 728
+format.name$ -- 164
+if$ -- 1705
 int.to.chr$ -- 1
-int.to.str$ -- 20
+int.to.str$ -- 21
 missing$ -- 22
-newline$ -- 106
-num.names$ -- 57
-pop$ -- 144
+newline$ -- 113
+num.names$ -- 60
+pop$ -- 155
 preamble$ -- 1
-purify$ -- 19
+purify$ -- 20
 quote$ -- 0
-skip$ -- 211
+skip$ -- 220
 stack$ -- 0
-substring$ -- 431
-swap$ -- 46
+substring$ -- 433
+swap$ -- 49
 text.length$ -- 2
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 124
+type$ -- 131
 warning$ -- 0
-while$ -- 68
+while$ -- 70
 width$ -- 0
-write$ -- 263
+write$ -- 279
