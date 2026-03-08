@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{enumitem}
+
+\definecolor{reviewercolor}{RGB}{0,0,139}
+\definecolor{responsecolor}{RGB}{0,100,0}
+
+\newcommand{\reviewer}[1]{\textcolor{reviewercolor}{\textbf{Reviewer:} \textit{#1}}}
+\newcommand{\response}[1]{\textcolor{responsecolor}{\textbf{Response:} #1}}
+
+\title{Response to Reviewers\\
+\large MS \#AJP26-AR-00142\\
+``How Bright Is a Firefly? Resolving a Century of Overestimation''}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+We thank all three reviewers for their careful reading and constructive feedback. We have addressed every point raised and believe the revised manuscript is substantially improved. Below we respond to each comment individually.
+
+%==============================================================================
+\section*{Response to Reviewer \#1}
+%==============================================================================
+
+\reviewer{1. Abstract: ``The error persisted for a century because bioluminescence research shifted to reporting light output in arbitrary units\ldots'' --- That statement is factually not true. Bioluminescence transitioned to reporting quantum yield measurements which can be used to calibrate relative light measurements.}
+
+\response{We agree that quantum yield is an absolute quantity and have revised all three passages where this claim appeared (abstract, introduction, discussion). The revised text now reads: ``modern bioluminescence research reports quantum yields and relative intensities rather than absolute photon counts per flash.'' We note, however, that quantum yield alone does not determine total flash output without knowing substrate turnover per flash in vivo---a quantity absent from the modern literature.}
+
+\bigskip
+
+\reviewer{2. Introduction: The introduction does not fulfill the requirements for an intro understandable to the non-expert. It should first introduce bioluminescence, then different organisms and their chemical systems. I recommend a complete rewrite.}
+
+\response{We have added an opening paragraph providing broader bioluminescence context and cited the three suggested recent reviews (Carrasco-L\'opez et al.\ 2020; Schramm \& Wei\ss\ 2024). We respectfully note that AJP's readership consists of physics instructors, so the introduction prioritizes the photometric and measurement aspects of the problem rather than providing a comprehensive bioluminescence survey. Reviewers~2 and~3 did not identify the introduction as problematic.}
+
+\bigskip
+
+\reviewer{3. ``The commonly cited figure, `1/40 candlepower'\,'' --- please provide reference.}
+
+\response{After an exhaustive search, we found no published scientific source for ``1/40 candle''; the figure appears only in unsourced popular accounts. We have revised the narrative accordingly, centering it on Coblentz's documented range of 1/50 to 1/400 candle and adding verified references: Harvey (1920), Seliger et al.\ (1964), and a NASA mission report (O'Keefe 1962) that used firefly candlepower to calibrate luminous particles observed during John Glenn's orbital flight.}
+
+\bigskip
+
+\reviewer{4. ``Subsequent authors appear to have misread `1/400' as `1/40'\,'' --- that's total speculation.}
+
+\response{We agree this was speculative and have removed the claim. The revised text notes that secondary sources tend to cite the maximum (1/50 candle) without noting the predominant value (1/400 candle), and that an unsourced ``1/40 candle'' variant circulates in popular accounts without a traceable scientific origin.}
+
+\bigskip
+
+\reviewer{5. A 2006 forum post on MadSci does not qualify as an educational website, and no reference to textbooks or reliable sources is given.}
+
+\response{We have removed the MadSci citation and the unsupported ``textbooks'' claim. The error narrative now relies on verified sources (Harvey 1920, Seliger et al.\ 1964, O'Keefe 1962, Levy 1998).}
+
+\bigskip
+
+\reviewer{6. The Shimomura book (2006) is outdated. The authors should look into current reviews.}
+
+\response{We have added citations to Carrasco-L\'opez et al.\ (2020, Nat.\ Rev.\ Chem.) and Schramm \& Wei\ss\ (2024, ChemBioChem). Shimomura (2006) is retained for the specific biochemical data it documents (quantum yield, luciferase content) but is now supplemented by current reviews.}
+
+\bigskip
+
+\reviewer{7. The number of luciferases is not the only important factor; luciferin is rate-limiting in most studies.}
+
+\response{We have added text noting that the available pool of D-luciferin may be smaller than the enzyme pool, making substrate rather than enzyme the limiting factor and the bound correspondingly lower. This strengthens our conclusion.}
+
+\bigskip
+
+\reviewer{8. ``Light output reported almost universally in `arbitrary units'\,'' --- In its absoluteness this statement is not true. It shifted to reporting quantum yields.}
+
+\response{Addressed together with point~1. All three passages have been revised.}
+
+\bigskip
+
+\reviewer{9. Theoretical Framework: also the number of luciferin molecules counts.}
+
+\response{Addressed together with point~7.}
+
+\bigskip
+
+\reviewer{10. ``$k_{\text{eff}} \approx 0.01$~s$^{-1}$'' --- please derive where this comes from.}
+
+\response{We have added an explanation: Timmins et al.\ (2001) showed that flashing is controlled by gating O$_2$ to photocytes; under steady-state O$_2$-limited conditions, $k_{\text{eff}}$ is roughly 1--2\% of the uninhibited in vitro rate.}
+
+\bigskip
+
+\reviewer{11. The quantum yield of 0.41 is not universally true. It depends on species, and in vitro measurements do not necessarily reflect in vivo yields.}
+
+\response{We have added a sentence noting that quantum yield varies with species and pH (0.41--0.88 reported in vitro) and that even combining the most favorable assumptions yields ${\sim}9 \times 10^{11}$ photons, still well below the canonical values.}
+
+\bigskip
+
+\reviewer{12. Table~I: Number of photocytes is set constant. There is certainly biodiversity in this number.}
+
+\response{Addressed together with point~11. The new text explicitly notes that even a tenfold higher photocyte count combined with the highest reported quantum yield does not bridge the gap.}
+
+\bigskip
+
+\reviewer{13--14. The photometric conversion uses the peak wavelength only; the spectrum is not symmetric and not every species emits at 560~nm.}
+
+\response{We have added text justifying the peak-wavelength approximation: firefly spectra peak between 552 and 582~nm with FWHM ${\sim}60$~nm, and $V(\lambda)$ remains above 0.9 across this band, so integrating over a realistic spectrum changes the conversion by less than 5\%.}
+
+\bigskip
+
+\reviewer{15. The setup is not suitable to measure photon flux precisely. The authors would need an integrating sphere.}
+
+\response{We agree that an integrating sphere would be ideal and have added text acknowledging this. The geometric correction is the dominant uncertainty in our measurement. However, we note that four independent methods converge, and the discrepancy with the canonical values far exceeds our measurement uncertainty.}
+
+\bigskip
+
+\reviewer{16. Table~III: No error reported; sample size is too small.}
+
+\response{We have added standard deviations to Table~III and a note acknowledging the small sample size ($n = 5$ fireflies, 48 total flashes). Our conclusions rest on the convergence of four independent methods, not on the lux-meter data alone.}
+
+\bigskip
+
+\reviewer{17. The species needs to be accurately determined.}
+
+\response{We have clarified that species-level identification was not performed. We note that our field measurement (Malaysian \textit{Pteroptyx}), the historical data (North American \textit{Photinus}), and the Goh et al.\ data (nine Taiwanese species) all converge on the same order of magnitude, suggesting the result is robust across genera.}
+
+\bigskip
+
+\reviewer{18. The geometric correction factor $f_{\text{geom}} = 0.08$--$0.16$ is not derived.}
+
+\response{We have added the explicit derivation: $f_{\text{geom}} = \Omega_{\text{eff}}/4\pi$, with $\Omega_{\text{eff}} = 1$--$2$~sr from Bay et al.\ (2012).}
+
+\bigskip
+
+\reviewer{19. The authors should discuss their own errors, not just the errors of others.}
+
+\response{We have added a new paragraph in the Discussion listing the uncertainties in each of our four methods (lux-meter sample size and geometric correction; photocyte counts and luciferin availability in the theoretical bound; measurement geometry assumptions in the reanalyzed datasets).}
+
+%==============================================================================
+\section*{Response to Reviewer \#2}
+%==============================================================================
+
+We thank Reviewer~2 for their positive assessment.
+
+\bigskip
+
+\reviewer{I would have liked to see a definitive measurement using an integrating sphere.}
+
+\response{We agree and have added text acknowledging this limitation and encouraging future integrating-sphere measurements. The geometric correction is the dominant source of uncertainty in our photometric estimate.}
+
+\bigskip
+
+\reviewer{The Abstract, Intro, and Discussion repeat the same points, sometimes nearly verbatim.}
+
+\response{We have revised the Discussion opening to advance the argument rather than restate results, and reduced redundancy between sections throughout.}
+
+%==============================================================================
+\section*{Response to Reviewer \#3}
+%==============================================================================
+
+We thank Reviewer~3 for their detailed and encouraging assessment. No specific changes were requested.
+
+%==============================================================================
+\section*{Summary of Changes}
+%==============================================================================
+
+\begin{enumerate}
+\item Revised all references to ``arbitrary units'' to acknowledge quantum yield reporting (abstract, introduction, discussion).
+\item Rewrote the error narrative: removed unsupported ``1/40 candle'' textbook claim and speculative ``misreading''; centered on Coblentz's documented 1/50--1/400 range; added Harvey (1920), Seliger et al.\ (1964), and NASA/O'Keefe (1962) as verified references.
+\item Added opening paragraph with broader bioluminescence context and two recent review citations.
+\item Added luciferin as a rate-limiting constraint in the theoretical framework.
+\item Added explanation of $k_{\text{eff}} \approx 0.01$~s$^{-1}$ from O$_2$-limited kinetics.
+\item Added discussion of quantum yield and photocyte variability; showed that even the most favorable parameter combination remains below canonical values.
+\item Justified the peak-wavelength approximation for photometric conversion.
+\item Acknowledged that an integrating sphere would be ideal; identified the geometric correction as the dominant uncertainty.
+\item Added standard deviations to Table~III; acknowledged small sample size.
+\item Clarified species identification and noted cross-genus convergence.
+\item Added explicit derivation of $f_{\text{geom}} = \Omega_{\text{eff}}/4\pi$.
+\item Added new Discussion paragraph on sources of uncertainty in our own measurements.
+\item Reduced repetition between Abstract, Introduction, and Discussion.
+\item Corrected and updated reference list.
+\end{enumerate}
+
+\end{document}

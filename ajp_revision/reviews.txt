@@ -1,0 +1,223 @@
+AJP: MS #AJP26-AR-00142 Decision Letter
+Received: March 6, 2026
+Revision deadline: April 17, 2026
+
+================================================================================
+EDITOR LETTER
+================================================================================
+
+Dear Dr. Silver:
+
+Attached you will find copies of the reviewers' reports on your manuscript "How 
+Bright Is a Firefly? Resolving a Century of Overestimation," MS AJP26-AR-00142. 
+As you can see, these reviewers raise important points for you to consider and 
+address. Any revised manuscript should not just make the specific changes 
+suggested by the reviewers. Instead carefully consider the recommendations in 
+context, and revise the manuscript to make sure that there exists a coherent 
+and logical story line for the manuscript.
+
+Resubmissions should be accompanied by a single (unsigned) response letter that 
+explains how you have responded to the comments of the reviewers. You should 
+respond to each reviewer's comments individually and then combine those 
+responses into a single file to upload. Including a cover letter to the editor 
+is optional.
+
+Sincerely,
+Beth Parks
+Editor
+
+================================================================================
+REVIEWER #1 
+================================================================================
+RECOMMENDATION: Moderate support of eventual publication; requires revision
+
+Comments to the Author:
+
+In their "How Bright Is a Firefly? Resolving a Century of Overestimation" titled 
+submission, some anonymous authors report on the critical evaluation of historic 
+photon measurements of firefly and their own experiments as well as theoretical 
+estimations on this topic. The authors aim to revolve an issue with the wrongly 
+reported photon count in history.
+
+In principle the manuscript is interesting to read and aims to resolve a small 
+particularity of historic light measurements. Yet it does not bring a lot of new 
+measurements and explanations to the table hence I would rate the novelty and 
+importance and low to medium.
+
+While I believe that is nevertheless in principle publishable, it should undergo 
+fundamental rework / rewriting before acceptance in particular addressing the 
+points raised below:
+
+1. Abstract: The authors claim that: "The error persisted for a century because 
+   bioluminescence research shifted to reporting light output in arbitrary units, 
+   severing contact with the absolute photometry of the early twentieth century." 
+   - That statement is factual not true. Bioluminescence transitioned reporting 
+   quantum yield measurements which can be used to calibrate relative light 
+   measurements. Hence absolute photon number measurements became not relevant 
+   anymore.
+
+2. Introduction: The introduction presented by the authors does not fulfill the 
+   requirements for a intro that is understandable for the non expert. It should 
+   first introduce the bioluminescence, then different bioluminescent organisms 
+   and their chemical systems and just after this comes to the topic the authors 
+   want to study. I recommend the complete rewrite. For Ideas for this I 
+   recommend the following very recent reviews:
+   - https://chemistry-europe.onlinelibrary.wiley.com/doi/full/10.1002/cbic.202400106
+   - https://pubs.acs.org/doi/full/10.1021/acs.chemrev.1c01047
+   - https://www.nature.com/articles/s41570-020-00238-1
+
+3. Intro, Line 3: "The commonly cited figure, "1/40 candlepower,"" - please 
+   provide reference
+
+4. Intro, Line 13: "Subsequent authors appear to have misread "1/400" as "1/40"
+   -or cited the maximum (1/50) while rounding" - that's total speculation
+
+5. Intro, Line 15: "educational websites3 and textbooks." A 2006 forum post on 
+   MadSci does not qualify as an educational website, and no reference to 
+   textbooks ore reliable sources are giving. Please provide reliable references, 
+   such as the ones above.
+
+6. Intro, references: The Authors cite the old Shimomura Books on Bioluminescence 
+   from 2006. It is outdated by now. The authors should look into current reviews 
+   on this topic.
+
+7. Intro, Page 2, Last paragraph: The Authors cite an old work by Viviani on the 
+   count of luciferases in a Photocyte. This should come with a proper error. 
+   Furthermore the number of Luciferases is not the important factor here but 
+   also the Luciferin, as at the end it counts what is rate limiting in the 
+   kinetics of the reaction, which in most studies is by far not the luciferase 
+   but rather luciferin, hence the "most favorable kinetic assumptions" the 
+   authors present is by far not the most favorable.
+
+8. Page 3: "bioluminescence research shifted toward molecular biology and 
+   biochemistry, with light output reported almost universally in "arbitrary 
+   units" (a.u.) or "relative light units" (RLU) rather than absolute photon 
+   counts" In its absoluteness this statement is not true. It just shifted to 
+   reporting quantum yields which can be used to calibrate relative measurements, 
+   hence absolute photon counts where not necessary anymore.
+
+9. Page 3: Theoretical Framework: "the number of luciferase molecules per 
+   photocyte Nenz (molecules/cell)," see above, also the number of luciferin 
+   molecules count
+
+10. Page 3: Theoretical Framework: "Under steady-state conditions, keff ≈ 0.01 
+    s−1" - please derive where this comes from this it not clear.
+
+11. Page 3: Theoretical Framework: In the Framework the authors have the 
+    assumption the quantum yield to be 0.41. This is not universally true. It 
+    dependents on the species, and intro-measurements do not necessarily reflect 
+    in-vivo quantum yields, hence there is a quite large uncertainty factor in 
+    this constant, that the authors should take into consideration.
+
+12. Table 1: Nr. of Photocytes, it set constant by the authors. There is 
+    certainly a rather large biodiversity in this number, please let this also 
+    be reflected in your calculations.
+
+13. Page 4, Equation and conversion: This simplifies the process too much and 
+    introduces a rather distinct error: 
+    a) not every firefly species emits at the same peak wavelength (see review 
+       above), 
+    b) The spectrum of the emission is not symmetric but rather tails towards 
+       higher wavelengths, hence you can not just use the peak wavelength for 
+       transformation into energy, but you need to use the precise spectrum of 
+       emission of the particular species studied.
+
+14. Page 4: "One lux at 560 nm corresponds to 2.6 × 10^12 photons・s−1・m−2." 
+    This is only true under the assumption of a symmetric peak or of a FWHM of 
+    0 nm, which is as stated above not true.
+
+15. Page 5: Field Measurements: The setup the authors used is not suitable to 
+    measure the photon flux precisely because it can not angle resolve or 
+    average out the angle dependent part of the light emission. The authors 
+    would need to use an integration sphere setup similar as proposed in their 
+    reference 7 to make such a measurement.
+
+16. Table III: The authors do not report any error for their mean measurement, 
+    this should be reported e.g. standard deviation; Nr. of Flashes: The sample 
+    size is statistically far too small to give any indication for the correct 
+    value. This should be redone with a proper setup and sample sizes around at 
+    least 50-100 + proper error calculation.
+
+17. Page 5: "Sungai Petani, Kedah, Malaysia, in November 2025, using wild-caught 
+    fireflies (likely Pteroptyx species)." The species needs to be accurately 
+    determined since the nature of the luciferase strongly depends on this and 
+    hence also the spectrum and quantum yield.
+
+18. Page 6: Results: "Applying the geometric correction (fgeom = 0.08-0.16)" - 
+    the authors do not derive where this comes from.
+
+19. Page 8: Discussion: Here the Authors should also discuss their own errors, 
+    not the ones of others. This is missing at the moment.
+
+Based on this I recommend a publication in the American Journal of Physics with 
+major revisions in particular addressing the points raised above.
+
+================================================================================
+REVIEWER #2
+================================================================================
+RECOMMENDATION: Acceptable now or with minor revisions
+
+Comments to the Author:
+
+This is a straightforward manuscript with corrects a long-standing inaccuracy 
+in the reporting of firefly bioluminescence. Once a falsehood catches fire, it 
+is hard to stamp it out. (See the case of the "bioluminescent" coconut octopus!) 
+While many of the examples of misperception are from the web and popular 
+literature, rather than the scientific literature, I laud the author for their 
+attempt to straighten the record.
+
+Although the various methods of inference all converge on the same value, I 
+would have liked to see a definitive measurement using an integrating sphere, 
+so that extrapolation of the illuminance-irradiance value did not have to be 
+corrected by assuming 1-2 sr solid angle! As welcome as this publication is, 
+each method does still rest on some assumptions that introduce variability, 
+albeit not at the scale of 3 or 4 orders of magnitude.
+
+I would like to see the manuscript revised a bit to decrease the repetition. 
+The Abstract, Intro, and Discussion all repeat the same points, sometimes 
+nearly verbatim. Otherwise I found the paper to be cleanly written and 
+convincing.
+
+This work could be used in several educational contexts.
+
+================================================================================
+REVIEWER #3
+================================================================================
+RECOMMENDATION: Acceptable now or with minor revisions
+
+Comments to the Author:
+
+The manuscript is a nice piece of scientific sleuthing that corrects a 
+hundredfold error in the scientific literature regarding the luminous intensity 
+of firefly flashes. The authors trace the origin of the "1/40 candlepower" 
+figure-which has persisted in textbooks for nearly a century-to a combination 
+of transcription errors from a 1912 study and the inherent limitations of early 
+visual photometry. By utilizing four independent lines of evidence, including 
+modern lux meter measurements, theoretical biochemical bounds, and re-analysis 
+of historical datasets, the authors establish a corrected range of 10^10 to 
+10^11 photons per flash.
+
+In the context of the American Journal of Physics, this paper is a masterful 
+case study in "back-of-the-envelope" estimation and the importance of 
+dimensional analysis. The way the authors convert between historical units 
+(candlepower), SI units (lumens and lux), and quantum units (photon flux) 
+provides a practical and engaging exercise for students often struggling with 
+the nuances of photometry versus radiometry.
+
+From a pedagogical standpoint, the paper first highlights the "physics of 
+measurement," showing how systematic biases in human-eye-based photometry 
+(visual matching) can lead to massive errors when not properly calibrated. 
+Second, the derivation of a theoretical bound based on luciferase abundance 
+and quantum yield is an excellent example of interdisciplinary modeling, 
+showing students how constraints from one field (biochemistry) can validate 
+or invalidate findings in another (optics).
+
+Finally, the paper addresses a critical aspect of the nature of science: the 
+"persistence of error." It demonstrates how the shift toward reporting data in 
+"arbitrary units" in specialized research can decouple a field from absolute 
+physical constants, allowing myths to propagate. This narrative element makes 
+the physics more relatable. The paper is technically sound, historically 
+fascinating, and educationally rich, making it highly suitable for university 
+physics students and educators alike.
+
+================================================================================
