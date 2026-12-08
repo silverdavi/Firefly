@@ -1,0 +1,56 @@
+CONFERENCE ABSTRACT
+
+
+TITLE
+
+From Science Communication to Scientific Discovery:
+The Case of Firefly Bioluminescence
+
+
+AUTHOR
+
+David H. Silver
+Remiza AI
+david@remiza.ai
+ORCID 0000-0002-3071-304X
+
+
+ABSTRACT
+
+How does a measurement error persist unchallenged for over a hundred
+years? This talk uses the case of firefly flash brightness to explore
+that question — and how writing a popular science book exposed the
+discrepancy.
+
+The canonical direct measurement of firefly luminous intensity, due
+to Coblentz (1912), reports values of 1/50 to 1/400 candlepower for
+Photinus pyralis. Converting even the lower end of this range to
+photon flux yields ~3 × 10¹² photons per flash — a figure
+incompatible with the firefly lantern's biochemistry. The lantern
+contains approximately 10¹¹ luciferase molecules with a quantum yield
+of 0.41, placing a hard upper bound of roughly 4 × 10¹⁰ photons per
+flash. This contradiction went unnoticed because the error sits at a
+disciplinary boundary: photometrists moved on after the early
+twentieth century, while modern bioluminescence researchers report
+quantum yields and relative intensities rather than absolute photon
+counts per flash, leaving total flash output unconstrained.
+
+The discrepancy emerged during the writing of a popular science book
+covering fifty topics from quantum tunneling to the Banach–Tarski
+paradox. Investigating further, we measured flash brightness with a
+calibrated lux meter in field conditions and reanalyzed two
+historical datasets. All four independent methods — the biochemical
+bound, our lux-meter measurements, and two converted historical
+datasets — converge on 10¹⁰–10¹¹ photons per flash, one to three
+orders of magnitude below Coblentz's original values.
+
+This talk interleaves the scientific detective story with reflections
+on how broad-spectrum science writing surfaces connections that
+specialized research can miss. The investigation is currently in
+revision at the American Journal of Physics.
+
+
+KEYWORDS
+
+bioluminescence  ·  photometry  ·  science communication  ·
+interdisciplinary research  ·  measurement error

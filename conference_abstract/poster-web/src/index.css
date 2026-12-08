@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700;800;900&family=Charter&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #13326E;
+  --color-navy-light: #2A4C94;
+  --color-amber: #E6A028;
+  --color-amber-dark: #B87D16;
+  --color-charcoal: #2D2D32;
+  --color-charcoal-light: #5C5C62;
+  --color-paper: #FAF7F0;
+  --color-paper-warm: #F3EDDD;
+  --color-crimson: #B32D2D;
+  --color-rule: #D8D1C2;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-body: "Charter", Georgia, serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #3a3a3a;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* A0 canvas: 841 × 1189 mm.  On screen we render at the full mm → px
+   ratio (1mm = 3.7795px at 96dpi) and let the user zoom out. */
+.poster-canvas {
+  width: 841mm;
+  height: 1189mm;
+  background: var(--color-paper);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+  position: relative;
+  overflow: hidden;
+  transform-origin: top center;
+}
+
+/* Subtle paper grain */
+.paper-grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(230,160,40,0.04) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(19,50,110,0.03) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+/* Print setup */
+@page {
+  size: 841mm 1189mm;
+  margin: 0;
+}
+
+@media print {
+  html, body { background: white; padding: 0; }
+  #root { padding: 0; }
+  .poster-canvas {
+    box-shadow: none;
+    transform: none !important;
+  }
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Backstory for Scilight - "How Bright Is a Firefly?"</title>
+</head>
+<body style="font-family:'Charter','Georgia','Times New Roman',serif; font-size:11pt; line-height:1.55; color:#1a1a1a; max-width:680px; margin:24px auto; padding:0 16px;">
+
+<p style="font-size:9.5pt; color:#666; margin:0 0 4px 0;">Background notes for the Scilight writer &mdash; AJP26-AR-00142</p>
+<h1 style="font-size:18pt; line-height:1.2; margin:0 0 14px 0;">How Bright Is a Firefly?</h1>
+
+<p style="font-size:9pt; color:#666; margin:14px 0 4px 0; letter-spacing:0.04em; text-transform:uppercase;">TL;DR &mdash; why this paper exists</p>
+<div style="margin:0 0 18px 0; padding:10px 14px; border-left:3px solid #c9a227; background:#fbf8f0;">
+<p style="margin:0 0 8px 0;">The number sat at a disciplinary boundary. Photometrists moved on after the early twentieth century, and modern bioluminescence research reports quantum yields and relative intensities, not absolute photon counts &mdash; so the old values were never tested against contemporary data.</p>
+<p style="margin:0 0 8px 0;">Coblentz's canonical 1912 measurement reports 1/50 to 1/400 candlepower for <em>Photinus pyralis</em>. Even the lower end converts to ~3&times;10<sup>13</sup> photons per flash &mdash; incompatible with the lantern's biochemistry. With ~10<sup>11</sup> luciferase molecules and a quantum yield of 0.41, the physical ceiling is roughly 4&times;10<sup>10</sup> photons per flash.</p>
+<p style="margin:0;">The discrepancy emerged while writing a popular-science book. Direct lux-metry on Malaysian fireflies and a re-analysis of Goh&nbsp;et&nbsp;al.&nbsp;(2022) converge on 10<sup>8</sup>&ndash;10<sup>10</sup> photons per flash &mdash; one to three orders of magnitude below Coblentz. Accepted for publication in the <em>American Journal of Physics</em>.</p>
+</div>
+
+<figure style="margin:0 0 18px 0; text-align:center;">
+  <img src="visualizations/highlight_image.jpg" alt="Highlight image: firefly at flash peak" style="max-width:100%;">
+  <figcaption style="font-size:9.5pt; color:#666; margin-top:6px;"><code>highlight_image.jpg</code> &mdash; firefly at flash peak.</figcaption>
+</figure>
+
+<p>The project started in a chapter of my book <em><a href="https://www.openbookpublishers.com/books/10.11647/obp.0526" style="color:#0b3d2e;">Beyond Popular Science</a></em> (Open Book Publishers, 2026). I wanted one chapter that followed a single photon end to end &mdash; from a quantum excitation in a luciferase active site, through the lantern's reflective uric-acid layer and ~1&ndash;2&nbsp;sr ventral cone, out to a courtship signal in the grass. To do that you have to put numbers on every layer.</p>
+
+<p>My background is gene-expression profiling (Itai Yanai's lab) and, since, more than a decade of work on imaging systems at Apple and Intel &mdash; time-of-flight depth and IR cameras, where you spend a career converting between watts, lumens, and lux. So a back-of-envelope estimate was the natural starting point: ~10<sup>5</sup> photocytes &times; ~10<sup>6</sup> luciferase molecules &times; ~1 turnover&nbsp;s<sup>&minus;1</sup> &times; quantum yield 0.41 &times; 0.25&nbsp;s gives <strong>~10<sup>10</sup>&ndash;10<sup>11</sup> photons per flash</strong>. The "1/40 candle" number, converted with modern photometry, gives ~10<sup>13</sup>&ndash;10<sup>14</sup>. Off by a factor of a hundred to a thousand, which is the kind of gap that is hard to ignore once you've spent that long thinking about silicon sensitivities.</p>
+
+<p>In March&nbsp;2025 I emailed two firefly researchers. Lynn&nbsp;Faust (author of <em>Fireflies, Glow-worms, and Lightning Bugs</em>) wrote back the same day: real fireflies look much dimmer than LEDs of comparable apparent brightness, and modern documentary cameras pick up <em>more</em> flashes every year, sometimes more than the human eye can see. Timothy R.&nbsp;Fallon (Scripps&nbsp;/&nbsp;UCSD), a firefly biochemist, replied the same day with his own back-of-the-envelope estimate of ~10<sup>8</sup>&ndash;10<sup>9</sup> photons per <em>Photinus pyralis</em> flash and noted that absolute photometry of bioluminescence is genuinely hard &mdash; the term "integrating sphere," which is the calibrated optical setup you would use to do this properly, wasn't even common terminology in the 1960s&ndash;70s when these measurements would have been redone most carefully. That settled it: a hundred-year-old number, never revisited, sitting in textbooks.</p>
+
+<p>This was too large a discrepancy to leave untested any longer. The only place fireflies were in season was Southeast Asia, so I commissioned a photographer there with the right lux-measuring equipment to make the measurement.</p>
+
+<p>The paper does four things, all converging on the same range. (1)&nbsp;A biochemical upper bound from luciferase abundance times quantum yield. (2)&nbsp;Field measurements with a calibrated lux meter on <em>Pteroptyx</em>&nbsp;sp. fireflies in Sungai Petani, Malaysia, December&nbsp;2025. (3)&nbsp;A re-reading of Coblentz's 1912 monograph: his actual range was 1/50&ndash;1/400 candle, with 1/400 predominating, and his visual nulling photometer would have matched <em>peak</em> intensity from a source he assumed was isotropic when emission is in fact beamed ventrally into ~1&ndash;2&nbsp;sr. (4)&nbsp;A reanalysis of Harvey&nbsp;&amp;&nbsp;Stevens (1928) and a comparison with modern lux-meter work by Goh&nbsp;et&nbsp;al.&nbsp;(2022).</p>
+
+<p>The error survived because bioluminescence research moved on to relative units (RLU, fold-change) and quietly lost contact with absolute photometry. Once you put it back in lumens, the number falls into place.</p>
+
+<h2 style="font-size:14pt; margin-top:28px; padding-top:10px; border-top:1px solid #ccc;">Answers to your questions</h2>
+
+<p><strong>1. What motivated this work? Why should we care?</strong></p>
+<p>It started as a puzzle inside a book chapter that follows a single firefly photon end to end. The textbook brightness didn't match the biochemistry by two to three orders of magnitude, and a number off by that much for a century is worth knowing about.</p>
+
+<p><strong>2. What indicated the oft-quoted number was incorrect?</strong></p>
+<p>A bottom-up estimate from luciferase abundance and quantum yield gives ~10<sup>10</sup>&ndash;10<sup>11</sup> photons; the "1/40 candle" figure converts to ~10<sup>13</sup>&ndash;10<sup>14</sup>. Two firefly experts I cold-emailed independently put the answer in the lower range.</p>
+
+<p><strong>3. In plain language: how do photocytes, luciferin, luciferase, and quantum limits set the ceiling?</strong></p>
+<p>Think of the lantern as ~100,000 small workshops (photocytes), each holding ~1,000,000 copies of an enzyme (luciferase) that burns fuel (luciferin) with oxygen. Even if every enzyme fires once and every reaction makes a photon, you cap out near 10<sup>11</sup>. The quantum yield (~40&ndash;88%) lowers it further. There is simply no biochemical room for 10<sup>14</sup>.</p>
+
+<p><strong>4. Most surprising aspect?</strong></p>
+<p>How easy it was to fix. A $30 lux meter, a quiet field site, and actually reading Coblentz's 1912 paper &mdash; which gives 1/50 to 1/400 of a candle, with 1/400 most common.</p>
+
+<p><strong>5. Classroom applications?</strong></p>
+<p>Three layers, all accessible: a Fermi-style biochemistry estimate, a single-session lux-meter lab, and a small exercise in reinterpreting a vintage photometric measurement in modern units.</p>
+
+<p><strong>6. Biological / ecological takeaways?</strong></p>
+<p>Firefly courtship runs on far fewer photons than textbooks imply &mdash; signalling is tuned to the minimum that works. More broadly, modern bioluminescence reports relative light units (RLU, fold-change); other absolute numbers from the early twentieth century probably deserve a revisit too.</p>
+
+<p><strong>7. Anything else?</strong></p>
+<p>Thanks to Lynn Faust and Timothy R. Fallon, who both replied the same day to a stranger's email &mdash; that's where the side note became a paper. The surrounding story is chapter 25, "Let There Be Bioluminescence," in <em><a href="https://www.openbookpublishers.com/books/10.11647/obp.0526" style="color:#0b3d2e;">Beyond Popular Science</a></em>.</p>
+
+<p style="margin-top:24px; padding-top:12px; border-top:1px solid #ccc; font-size:9.5pt; color:#777;">
+Book: <a href="https://www.openbookpublishers.com/books/10.11647/obp.0526" style="color:#0b3d2e;">Beyond Popular Science</a> (Open Book Publishers, 2026). The firefly project is chapter 25, "Let There Be Bioluminescence."
+</p>
+
+</body>
+</html>

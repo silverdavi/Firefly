@@ -1,0 +1,103 @@
+\documentclass[11pt]{article}
+
+\usepackage[paperwidth=8.5in,paperheight=11in,margin=0.55in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage[T1]{fontenc}
+\usepackage{fontspec}
+\usepackage{microtype}
+
+\setmainfont{Hoefler Text}[
+  Numbers=OldStyle,
+  Ligatures=TeX
+]
+\newfontfamily\displayfont{Hoefler Text}[Numbers=Lining]
+\newfontfamily\smallcapsfont{Optima}[LetterSpace=12.0]
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Firefly-night palette
+\definecolor{pagebg}{HTML}{0B0B0F}
+\definecolor{cream}{HTML}{F4ECD8}
+\definecolor{glow}{HTML}{F2C94C}
+\definecolor{dim}{HTML}{B8B0A0}
+\definecolor{rule}{HTML}{3A3530}
+
+\pagecolor{pagebg}
+\color{cream}
+
+% TikZ-drawn circled numeral with glow
+\newcommand{\cnum}[1]{%
+  \tikz[baseline=(n.base)]{%
+    \node[circle, draw=glow, line width=0.9pt, inner sep=1.3pt,
+          minimum size=18pt, font=\displayfont\bfseries\small,
+          text=glow] (n) {#1};%
+  }%
+}
+
+\newcommand{\scaleitem}[3]{%
+  \begin{minipage}[t]{\linewidth}%
+    \cnum{#1}\hspace{6pt}%
+    {\smallcapsfont\large\color{glow}#2}\par
+    \vspace{2pt}
+    {\color{cream}\small #3}%
+  \end{minipage}\par
+  \vspace{6pt}
+  {\color{rule}\rule{\linewidth}{0.3pt}}\par
+  \vspace{10pt}
+}
+
+\begin{document}
+
+\begin{center}
+  {\displayfont\Large\color{cream} How Bright Is a Firefly?}\\[3pt]
+  {\smallcapsfont\normalsize\color{glow} seven scales of bioluminescence}\\[6pt]
+  {\color{rule}\rule{0.45\textwidth}{0.4pt}}
+\end{center}
+
+\vspace{14pt}
+
+\noindent
+\begin{minipage}[c]{0.40\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{scales_illustration.png}
+\end{minipage}%
+\hfill
+\begin{minipage}[c]{0.56\textwidth}
+
+  \scaleitem{1}{\AA ngstr\"om}{%
+    Luciferin\,+\,O$_2$ $\rightarrow$ oxyluciferin\,+\,one photon ($\sim$560\,nm).}
+
+  \scaleitem{2}{Nanometer}{%
+    The luciferase active site holds luciferin in place.}
+
+  \scaleitem{3}{Micrometer}{%
+    One photocyte: $\sim$10$^{6}$ luciferase molecules at $\mu$M concentration.}
+
+  \scaleitem{4}{Tens of $\mu$m}{%
+    Photocytes packed behind a uric-acid reflector layer.}
+
+  \scaleitem{5}{Millimeter}{%
+    Lantern organ. Tracheal valves gate O$_2$\,---\,this triggers the flash.}
+
+  \scaleitem{6}{Centimeter}{%
+    The whole firefly. Ventral lantern exposed.}
+
+  \scaleitem{7}{Meter}{%
+    Folk figure: 40 fireflies $\approx$ 1 candle.\\
+    Corrected figure: thousands.}
+
+\end{minipage}
+
+\vfill
+\begin{center}
+  {\color{rule}\rule{0.45\textwidth}{0.4pt}}\\[6pt]
+  {\footnotesize\color{dim}\itshape
+    Illustration by Jessica DG Hayes for ``How Bright Is a Firefly?
+    Resolving a Century of Overestimation,'' D.\ Silver.\\
+    Suggested supplementary visual --- not part of the manuscript.}
+\end{center}
+
+\end{document}

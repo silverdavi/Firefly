@@ -1,0 +1,146 @@
+\begin{thebibliography}{21}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Carrasco-López et~al.(2020)Carrasco-López, Lui, and
+  Naumov]{CarrascoLopez2020}
+César Carrasco-López, N.~M. Lui, and Panče Naumov.
+\newblock The elusive relationship between structure and colour emission in
+  beetle luciferases.
+\newblock \emph{Nature Reviews Chemistry}, 5:\penalty0 4--20, 2020.
+
+\bibitem[Schramm and Weiß(2024)]{Schramm2024}
+Stefan Schramm and Dieter Weiß.
+\newblock Bioluminescence---the vibrant glow of nature and its chemical
+  mechanisms.
+\newblock \emph{ChemBioChem}, 25:\penalty0 e202400106, 2024.
+
+\bibitem[Coblentz(1912)]{Coblentz1912}
+William~W. Coblentz.
+\newblock \emph{A Physical Study of the Firefly}.
+\newblock Publication No. 164. Carnegie Institution of Washington, Washington,
+  D.C., 1912.
+\newblock URL \url{https://archive.org/details/carnegieinstitut164carn}.
+
+\bibitem[Harvey(1920)]{Harvey1920}
+E.~Newton Harvey.
+\newblock \emph{The Nature of Animal Light}.
+\newblock J. B. Lippincott, Philadelphia, 1920.
+
+\bibitem[Seliger et~al.(1964)Seliger, Buck, Fastie, and McElroy]{Seliger1964}
+Howard~H. Seliger, John~B. Buck, William~G. Fastie, and William~D. McElroy.
+\newblock Flash patterns in {Jamaican} fireflies.
+\newblock \emph{Biological Bulletin}, 127:\penalty0 159--172, 1964.
+
+\bibitem[O'Keefe(1962)]{OKeefe1962}
+John~A. O'Keefe.
+\newblock Appendix {D}: Preliminary report on the results of the {MA-6} flight
+  in the field of space science.
+\newblock In \emph{Results of the First {U.S.} Manned Orbital Space Flight,
+  February 20, 1962}. U.S. Govt. Print. Off., Washington, 1962.
+
+\bibitem[Levy(1998)]{Levy1998}
+Hazel~C. Levy.
+\newblock Greatest bioluminescence.
+\newblock In \emph{University of Florida Book of Insect Records}, chapter~29,
+  pages 72--73. University of Florida, Gainesville, FL, 1998.
+
+\bibitem[Shimomura(2006)]{Shimomura2006}
+Osamu Shimomura.
+\newblock \emph{Bioluminescence: Chemical Principles and Methods}.
+\newblock World Scientific, Singapore, 2006.
+
+\bibitem[Viviani(2002)]{Viviani2002}
+Vadim~R. Viviani.
+\newblock The origin, diversity, and structure-function relationships of insect
+  luciferases.
+\newblock \emph{Cellular and Molecular Life Sciences}, 59:\penalty0 1833--1850,
+  2002.
+
+\bibitem[Ando et~al.(2008)Ando, Niwa, Yamada, Enomoto, Irie, Kubota, Ohmiya,
+  and Akiyama]{Ando2008}
+Yoshihiro Ando, Kazuki Niwa, Nobuyuki Yamada, Takashi Enomoto, Toshiteru Irie,
+  Hiroshi Kubota, Yoshihiro Ohmiya, and Haruki Akiyama.
+\newblock Firefly bioluminescence quantum yield and colour change by
+  ph-sensitive green emission.
+\newblock \emph{Nature Photonics}, 2:\penalty0 44--47, 2008.
+
+\bibitem[Branchini et~al.(2005)Branchini, Southworth, Murtiashaw, Magyar,
+  Gonzalez, Ruggiero, and Stroh]{Branchini2005}
+Bruce~R. Branchini, Tara~L. Southworth, Martha~H. Murtiashaw, Roby~A. Magyar,
+  Stephanie~A. Gonzalez, Mark~C. Ruggiero, and Justin~G. Stroh.
+\newblock An alternative mechanism of bioluminescence color determination in
+  firefly luciferase.
+\newblock \emph{Biochemistry}, 44:\penalty0 1385--1393, 2005.
+
+\bibitem[Ugarova and Brovko(2002)]{Ugarova2002}
+Natalia~N. Ugarova and L.~Yu. Brovko.
+\newblock Protein structure and bioluminescent spectra for firefly
+  bioluminescence.
+\newblock \emph{Luminescence}, 17:\penalty0 321--330, 2002.
+
+\bibitem[Wood et~al.(1989)Wood, Lam, Seliger, and McElroy]{Wood1989}
+Keith~V. Wood, Y.~A. Lam, H.~H. Seliger, and W.~D. McElroy.
+\newblock Complementary {DNA} coding click beetle luciferases can elicit
+  bioluminescence of different colors.
+\newblock \emph{Science}, 244:\penalty0 700--702, 1989.
+
+\bibitem[Timmins et~al.(2001)Timmins, Robb, Wilmot, Jackson, and
+  Swartz]{Timmins2001}
+Graham~S. Timmins, Frank~J. Robb, Carrie~M. Wilmot, Sandra~K. Jackson, and
+  Harold~M. Swartz.
+\newblock Firefly flashing is controlled by gating oxygen to light-emitting
+  cells.
+\newblock \emph{Journal of Experimental Biology}, 204:\penalty0 2795--2801,
+  2001.
+
+\bibitem[Niwa et~al.(2010)Niwa, Ichino, Kumata, Nakajima, Hiraishi, Kato,
+  Viviani, and Ohmiya]{Niwa2010}
+Kazuki Niwa, Yoshihiro Ichino, Satoshi Kumata, Yuki Nakajima, Yoko Hiraishi,
+  Daisuke Kato, Vadim~R. Viviani, and Yoshihiro Ohmiya.
+\newblock Quantum yields and kinetics of the firefly bioluminescence reaction
+  of beetle luciferases.
+\newblock \emph{Photochemistry and Photobiology}, 86:\penalty0 1046--1049,
+  2010.
+
+\bibitem[Lewis and Cratsley(2008)]{Lewis2008}
+Sara~M. Lewis and Christopher~K. Cratsley.
+\newblock Flash signal evolution, mate choice and predation in fireflies.
+\newblock \emph{Annual Review of Entomology}, 53:\penalty0 293--321, 2008.
+
+\bibitem[Bay et~al.(2012)Bay, Cloetens, Suhonen, and Vigneron]{Bay2012}
+Annick Bay, Peter Cloetens, Heikki Suhonen, and Jean-Pol Vigneron.
+\newblock Improved light extraction in the bioluminescent lantern of a
+  \textit{{Photuris}} firefly ({Lampyridae}).
+\newblock \emph{Optics Express}, 20:\penalty0 20821--20827, 2012.
+
+\bibitem[Harvey and Stevens(1928)]{Harvey1928}
+E.~Newton Harvey and K.~L. Stevens.
+\newblock The brightness of the light of the {West Indian} elaterid beetle,
+  \textit{{Pyrophorus}}.
+\newblock \emph{Journal of General Physiology}, 12:\penalty0 269--272, 1928.
+
+\bibitem[Goh et~al.(2022)Goh, Wang, Ni, and Wang]{Goh2022}
+King-Siang Goh, Liang-Jong Wang, Jing-Han Ni, and Tzi-Yuan Wang.
+\newblock Luminescent characteristics and mitochondrial {COI} barcodes of nine
+  cohabitated {Taiwanese} fireflies.
+\newblock \emph{PeerJ}, 10:\penalty0 e14195, 2022.
+\newblock \doi{10.7717/peerj.14195}.
+
+\bibitem[Katz(1964)]{Katz1964}
+Milton~S. Katz.
+\newblock Brief flash brightness.
+\newblock \emph{Vision Research}, 4\penalty0 (7--8):\penalty0 361--373, 1964.
+\newblock \doi{10.1016/0042-6989(64)90009-4}.
+
+\bibitem[Langley and Very(1890)]{Langley1890}
+Samuel~P. Langley and Frank~W. Very.
+\newblock On the cheapest form of light, from studies at the {Allegheny
+  Observatory}.
+\newblock \emph{American Journal of Science}, 40:\penalty0 97, 1890.
+\newblock Also in Smithsonian Miscellaneous Collections, vol. 41, 1901.
+
+\end{thebibliography}

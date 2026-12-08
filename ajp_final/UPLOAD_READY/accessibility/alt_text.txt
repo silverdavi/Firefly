@@ -1,0 +1,17 @@
+Alternative text for manuscript figures and tables
+
+Figure 1. Schematic cross-section of a firefly lantern, showing a dorsal reflector above the photocyte layer and arrows indicating ventral light emission into a cone of roughly 1--2 steradians.
+
+Figure 2. Log-scale comparison of photon estimates per flash. Coblentz's historical candlepower range lies around 10^13--10^14 photons, while modern estimates from biochemical bounds, lux-meter data, and reanalyzed measurements lie many orders lower.
+
+Table 1. Summary of photometric and radiometric quantities used in the paper, including radiant power, photon rate, luminous intensity, luminous flux, illuminance, and luminance.
+
+Table 2. Biochemical parameter table showing photocyte count, enzyme molecules per cell, turnover rate, quantum yield, and duration used to bound firefly photon output.
+
+Table 3. Field lux-meter measurements at 1--5 cm, listing mean delta lux, standard deviation, maximum delta lux, flash count, and the corresponding maximum photon-count estimate.
+
+Table 4. Comparison of photon emission estimates from Coblentz, Harvey and Stevens, Goh et al., the biochemical bound, and this work.
+
+Supplementary Figure 1. Two photographs of the field setup: one showing the tape-measured geometry between reference light, container, and lux meter; the other showing small fireflies in a transparent container.
+
+Supplementary Table 1. Summary of field lux-meter measurements and inferred photon counts, matching the manuscript table.

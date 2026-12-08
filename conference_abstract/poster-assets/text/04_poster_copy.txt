@@ -1,0 +1,268 @@
+READY-TO-PASTE POSTER COPY
+
+Each block below is a separate Canva text element.
+Copy just the block you need.
+
+
+═══════════════════════════════════════════════════════════
+HEADER
+═══════════════════════════════════════════════════════════
+
+
+Venue strip (small caps, very top)
+───────────────────────────────────
+
+PIONEERING ISRAELI SCIENCE  ·  NYC  ·  MAY 2026
+
+
+Author strip (right side of top)
+────────────────────────────────
+
+David H. Silver  ·  Remiza AI
+
+
+Main headline (biggest on the poster)
+──────────────────────────────────────
+
+How bright is a firefly?
+
+
+Subtitle (italic, amber)
+────────────────────────
+
+Resolving a century of overestimation.
+
+
+Hook line (below the subtitle)
+──────────────────────────────
+
+A single flash: 10¹⁰–10¹¹ photons — not the 10¹²–10¹⁴ implied by
+Coblentz's 1912 measurement, quoted verbatim by NASA in 1962.
+
+
+═══════════════════════════════════════════════════════════
+RESULT CALLOUT  (a boxed "big number" panel)
+═══════════════════════════════════════════════════════════
+
+
+Eyebrow (small caps, amber):
+
+  THE CORRECTED ANSWER
+
+
+Big number (very large, navy):
+
+  10¹⁰ – 10¹¹
+
+
+Caption (beside or below the number):
+
+  photons per flash
+
+  Not 10¹²–10¹⁴ as the canonical 1912 value implied.
+
+
+═══════════════════════════════════════════════════════════
+CONVERGENCE CHART
+═══════════════════════════════════════════════════════════
+
+
+Title:
+
+  Four methods. One converging answer.
+
+
+Sub-caption:
+
+  A biochemical bound, direct lux-metry on wild Malaysian fireflies,
+  and re-analyses of Harvey & Stevens (1928) and Goh et al. (2022)
+  all land on 10¹⁰–10¹¹. Coblentz (red) sits 1–3 orders of magnitude
+  above.
+
+
+Bars, sub-labels, ranges, colours:
+
+  Coblentz 1912            1/50–1/400 candle        3 × 10¹² – 3 × 10¹³    red
+  Harvey & Stevens 1928    our re-analysis           3 × 10¹¹ – 1 × 10¹²    navy
+  Goh et al. 2022          our re-analysis           1 × 10¹⁰ – 1 × 10¹¹    navy
+  Biochemical bound        first-principles          1 × 10⁸  – 4 × 10¹⁰    amber
+  Lux-metry 2025           Malaysia                  1 × 10¹⁰ – 4 × 10¹¹    amber
+
+
+x-axis:
+  Photons per flash — log scale — ticks 10⁸  ·  10¹⁰  ·  10¹²  ·  10¹⁴
+
+
+Highlight band:
+  Amber tint over 10¹⁰ – 10¹¹, labelled  "CORRECTED RANGE"
+
+
+═══════════════════════════════════════════════════════════
+TWO-ERA ARTIFACTS  (Coblentz 1912  vs  NASA 1962)
+═══════════════════════════════════════════════════════════
+
+
+Title:
+
+  Same range, 50 years apart.
+
+
+Caption:
+
+  When NASA calibrated John Glenn's orbital observations in 1962, the
+  reference chosen for firefly brightness was Coblentz 1912 — quoted
+  verbatim, half a century later.
+
+
+Card 1  (use image 02_coblentz_1912_quote.png)
+──────────────────────────────────────────────
+
+  Year (huge, amber):     1912
+  Author (navy, bold):    W. W. Coblentz
+  Venue (italic, grey):   Carnegie Institution, Washington
+
+  Pull-quote:
+  "variation from 1/50 candle to 1/400 candle,
+   the predominating values being 1/400 candle."
+
+
+Card 2  (use image 05_nasa_1962_spilman_quote.png)
+──────────────────────────────────────────────────
+
+  Year (huge, amber):     1962
+  Author (navy, bold):    NASA MA-6  ·  J. A. O'Keefe
+  Venue (italic, grey):   Calibrating John Glenn's orbit
+
+  Pull-quote:
+  "indicate from 1/50 to 1/400 candle,
+   when the light is turned on."
+
+
+═══════════════════════════════════════════════════════════
+TIMELINE  —  a single horizontal strip with 8 dots
+═══════════════════════════════════════════════════════════
+
+
+Title above the line:
+
+  One century of persistence.
+
+
+Dots, left to right.  ★ = highlighted (amber ring, bigger year)
+
+  1887   Dubois                luciferin + O₂
+  1912 ★ Coblentz              1/50 – 1/400
+  1928   Harvey & Stevens
+  1962 ★ NASA MA-6             repeats 1912
+  2001   Timmins               O₂ gating
+  2008   Ando                  Φ = 0.41
+  2022   Goh et al.
+  2025 ★ this work             10¹⁰ – 10¹¹
+
+
+═══════════════════════════════════════════════════════════
+METHODS PANEL  —  the 2025 field trip
+═══════════════════════════════════════════════════════════
+
+
+Eyebrow:
+
+  THE 2025 FIELD MEASUREMENT
+
+
+Title:
+
+  Sungai Petani, Malaysia.
+
+
+Body:
+
+  Five wild-caught fireflies (tentatively Pteroptyx sp.), isolated in
+  transparent containers, measured with a calibrated digital lux-meter
+  (0.1 lux resolution, 2 Hz sampling) at distances of 1–5 cm.
+  Peak flashes: 0.2–0.5 lux at 1–2 cm.
+
+  After the ventral-cone geometric correction (lanterns beam into
+  1–2 steradians, not 4π), photon output is 10¹⁰ – 4 × 10¹¹ per flash.
+
+
+═══════════════════════════════════════════════════════════
+AMMO BAR  (footer strip)
+═══════════════════════════════════════════════════════════
+
+
+Eyebrow:
+
+  THE BIOCHEMICAL CEILING
+
+
+Equation (Fraunces bold, navy):
+
+  N_γ  =  N_cells  ·  N_enz  ·  k_eff  ·  Φ  ·  t
+
+
+Parameter line (body text):
+
+  10⁵ photocytes  ·  10⁶ luciferase  ·  k_eff = 0.01 – 1 s⁻¹  ·
+  Φ = 0.41  ·  t = 0.25 – 1 s   ≤   4 × 10¹⁰ photons.
+
+  Four orders of magnitude below the canonical value — regardless of
+  species.
+
+
+Author block (right side of footer, right-aligned):
+
+  David H. Silver
+  Remiza AI  ·  david@remiza.ai
+  ORCID 0000-0002-3071-304X
+
+  Paper:  Am. J. Phys., in revision (2026)
+  Book:   Beyond Popular Science (Open Book Publishers, 2026)
+
+
+QR caption (below the QR code):
+
+  Scan: paper  ·  data  ·  book
+  remiza.ai/firefly
+
+
+═══════════════════════════════════════════════════════════
+COLOUR PALETTE  (paste hex codes into Canva Brand Kit)
+═══════════════════════════════════════════════════════════
+
+  Navy           #13326E     headlines, rules, authority
+  Amber          #E6A028     accent, our data, LED
+  Amber dark     #B87D16     secondary accent
+  Charcoal       #2D2D32     body text
+  Paper          #FAF7F0     background (off-white)
+  Paper warm     #F3EDDD     card backgrounds
+  Crimson        #B32D2D     error bar (Coblentz) only
+  Rule grey      #D8D1C2     borders, grid lines
+
+
+═══════════════════════════════════════════════════════════
+FONTS
+═══════════════════════════════════════════════════════════
+
+  Display / headlines      Fraunces        (Google Fonts, black weight)
+  UI / labels / eyebrows   Inter           (Google Fonts, bold / semibold)
+  Body prose (optional)    Charter         (Google Fonts or system)
+
+
+═══════════════════════════════════════════════════════════
+PHYSICAL LED CUT-OUT  (optional, for the printed poster)
+═══════════════════════════════════════════════════════════
+
+If you want to embed a real LED in the final print:
+
+  ·  Drill a ~5 mm hole through the printed poster, in the
+     bottom-right of the hero illustration, beside the drawn candle.
+  ·  Mount a dim amber LED (~2 mA forward current) behind the hole.
+  ·  Add a small caption beside the hole:
+
+
+Caption text:
+
+  One real firefly.
+  A dim amber LED calibrated to ~10¹⁰ photons per flash.
+  To match the drawn candle: thousands, not forty.

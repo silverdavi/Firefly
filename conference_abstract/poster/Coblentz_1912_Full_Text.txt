@@ -1,0 +1,2949 @@
+COBLENTZ, W.W. (1912). A Physical Study of the Firefly.
+Publication No. 164, Carnegie Institution of Washington.
+Source: https://upload.wikimedia.org/wikipedia/commons/2/2e/A_physical_study_of_the_firefly_(IA_cu31924002905622).pdf
+======================================================================
+
+53i>
+
+(Hmmll W^nivmii^ pilrvatg
+THE GIFT OF
+.A.^.c».s:4.A.'^
+c.\vTr\.,
+6561
+
+Cornell University
+Library
+The original of tiiis book is in
+tine Cornell University Library.
+There are no known copyright restrictions in
+the United States on the use of the text.
+http://www.archive.org/details/cu31924002905622
+
+A PHYSICAL Sl'§DX,,QF^flE FIREFLY
+BY
+WlhUAM W. COBLENTZ
+WASHINGTON, p. C.
+PUBUSHBD BY THB CaKNSGIB INSTITUTION OF WASHINGTON
+I912
+
+A PHYSICAL STUDY OF THE FIREFLY
+BY
+WII,I,IAM W. COBI^ENTZ
+WASHINGTON, D. C.
+Published bv the Carnegie Institution of Washington
+1912
+
+CARNIiGIE INSTITUTION OF WASHINGTON
+Publication No.
+164
+Copies of
+th
+; Book
+wm« first aavM
+APR^i
+1912
+PRESS OF GIBSON BROS.
+WASHINGTON, D. C.
+
+A PHYSICAL STUDY OF THE FIREFLY.
+CONTENTS.
+Pa£G.
+I. Introduction
+3
+II. Habits oE the Various Species Investigated.
+.
+5
+III. Composition of tiie Light of Fireflies
+6
+IV. The Function of the Light emitted by Living
+Organisms
+9
+V. Histology of the Light Organs
+10
+VI. Methods
+of
+Investigation
+of
+the
+Light
+emitted
+14
+Page.
+VII.
+.Spectral
+Energy
+Curves
+of
+the
+Light
+emitted by Various Species of Fireflies.
+.
+VIII. Luminous
+Efliciency
+and
+Candle-power
+Measurements
+IX. Hadiation and Temperature Measurements.
+X. The Fluorescent Substance in Fireflies.
+.
+.
+.
+XI. Infra-red Absorption Measurements
+XII. Nature of the Light emitted
+I.
+INTRODUCTION.
+During the latter part of the summer of 1908 the first attempt was made
+to measure the radiation from the local species of firefly.
+The season was
+late and but little was accomplished beyond the acquisition of some knowl-
+edge of the habits of these interesting insects.
+The following summer, in
+collaboration with Dr. H. E. Ives,* the spectral energy distribution of the
+light from the species Photinus pyralis was obtained by photographic pho-
+tometry,
+lyast year an attempt was made to obtain photographically the
+spectral energy distribution of the species Photuris pennsylvanica, which
+comes earlier in the year.
+As mentioned elsewhere, f the work was begun
+too late in the season, and in the course of only a few days this species had
+disappeared for the year.
+However, in spite of the lack of sensitiveness of
+the photographic plates in the red, there was considerable evidence that
+the light from the Photuris, which to the eye appears a greenish blue, is quite
+monochromatic, being deficient in the yellow and red rays which are promi-
+nent in the light of the Photinus.
+Whether the maximum emission is very
+different in these two genera remained undetermined until this year.
+The
+work requires an intimate knowledge of the habits of the various species,
+the lack of which has been the cause of most of the delays in reaching some
+conclusion in regard to the various questions under discussion.
+One of the foremost problems which now occupies the attention of investi-
+gators is the improvement of oiur methods of illumination.
+It is recognized
+that our present methods of light production are of the most primitive t3rpe,
+and yet we seem helpless in the matter.
+Recognizing our helplessness, we
+should not hesitate to turn to other animals having photogenic systems
+which apparently are far more efficient than our own, and try to learn their
+methods of operation.
+It may be that in the ultimate analysis the efficiency
+*BuII. Bur. Standards, vol. 6, p. 321, 1909.
+tElectrical World, 56, p. 1012, Oct. 27, 1910.
+
+4
+A PHYSICAIv STUDY OP TH^ PlRElMvY.
+of their lighting systems is no higher than our own (but their fuel supply is
+evidently different from ours) and to learn that much of their secret may be
+of value.
+Aside from this utilitarian question, there are others of equal importance.
+For example, we know that closely related species of fireflies emit differently
+colored light, variously described as blue, green, orange, etc.
+Is this color-
+variation a subjective phenomenon, resulting from the variation in color
+sensibility of the eye with variation in intensity,*
+or
+is
+it an objective
+reality?
+If the latter, then what are the laws governing the light emission?
+It is almost too much to hope to solve this problem in the near future, but
+it seems possible to settle definitely the question whether or not the light
+differs
+in composition and hence
+is
+"blue,"
+"green,"
+or
+"orange,"
+as
+observed.
+This knowledge is obtained from the spectral energy curves of
+the light from various fireflies, to be described presently.
+Experimenters have become so accustomed to thinking of the artificial
+production of light as being accompanied by a large amount of invisible
+radiation that no experiments would be complete without a repetition of
+Ivangley's search for infra-red radiation.
+Accordingly this question has
+also been given attention in this paper.
+In view of the doubt in many investigators' minds as to whether the color
+of the light from the firefly is due to a variation in intensity rather than to
+an actual variation in composition, it seemed worth while to attempt to settle
+the question by making a thorough study of the light emitted by various
+species of this insect.
+Accordingly, the photographic work was continued
+for about four weeks, during which time 152 photographic exposures were
+made, on two spectrometers
+differing widely in
+dispersion, the time of
+exposure varying from 30 seconds to 5 hours.
+The time consumed in actual
+photography, in holding the insects on the spectrometer
+slit, was over 56
+hours.
+The histological data is introduced for clearness in discussing the present
+work, as well as its bearing upon the whole subject.
+It permits also a
+discussion of the plausibility of the functions assigned to certain parts of
+the photogenic organs
+as viewed from a physical standpoint and more
+especially from the optical properties of materials.
+While much has already been done on the light of the firefly, much more
+remains undone, all ofwhich no doubt will have direct bearing on the manner
+of light production in animals.
+Among the important problems awaiting
+solution are (i) whether, in animals having luminous organs emitting light
+of different colors, the maxima of emission are different; and (2) whether
+the maximum emission in any one photogenic cell is the same when the
+light is emitted from the living animal and when the photogenic material is
+excited to light emission by an oxidizing agent after the luminous organs
+have been dried.
+Heretofore we have been led to think that "light" must be accompanied
+by infra-red radiations; and we seem utterly unable to turn away from this
+idea.
+The various investigations of the firefly have without doubt opened
+up a new line of thought in regard to the emission of heat and Hght.
+*Knab., Canadian Entomologist,
+37,
+p.
+238,
+1905.
+Molisch, Leuchtende Pflanz
+Jena, 1904.
+
+HABITS OF THE VARIOUS SPECIES INVESTIGATED.
+5
+II.
+HABITS OF THE VARIOUS SPECIES INVESTIGATED.
+At first thought it may seem aside from the main problem to discuss such
+details, but successful work can be done only after learning the habits of
+these insects.
+Not being familiar with the subject at the start, the results
+given here are the outgrowth of four summers of personal experiences in the
+field, and it is hoped that they may be useful to others who may be led to
+undertake similar work.
+A recent paper by McDermott* is in practical
+agreement with the experiences herein described.
+The insects were caught by means of a net made of white cheesecloth
+attached to a light wooden handle about 1.5 meters long.
+The white cloth is
+easily seen and avoided by the insects, but it is more easily handled in the dark.
+The habits of the Photuris pennsylvanica are markedly different from the
+various species
+of Photinus.
+The Photuris inhabits damp ground along'
+wooded brooks and rivers, and in the daytime it seems to rest in the trees
+as well as in the grass, from which it does not emerge until after it has become
+quite dark.
+It flies high, at great speed, gives a quick flash, and the next
+moment may be repeating the flash 10 to 20 meters away.
+The color of
+the
+light
+is a rich bluish-green.
+Because of the darkness,
+it usually
+is
+impossible to see these insects except when they flash.
+At times, however,
+when in flight, a faint glow is visible which is easily followed with the net.
+Late at night they become more quiet and often may be found, flashing, on
+^rass stems and on golden-rod.
+When struck to the ground, they run about
+[lashing violently (just the opposite from the Photinus) and hence are easily
+located.
+Late in the season they seem to rest, without flashing, among the
+underbrush.
+Many specimens were caught by beating the brush and taking
+advantage of their flashing when disturbed and on the ground.
+One compensation for the difficulties in catching the Photuris was in find-
+ing that they are strong and hardy, not being easily crushed
+; and that they
+:ould be kept for days in large glass beakers (12X18 cm.) containing clean
+moist sod, the top being covered with cheesecloth.
+They are carnivorous,
+mating their dead comrades.
+In captivity they kill and eat the Photinus.
+The Photinus pyralis are not so easily kept, but are more plentiful and more
+easily obtained.
+In the previous work on the latter, they were caught and
+;he photographs made the same night.
+In the present work, half the night
+ivas spent in catching the Photuris, and usually the photographing of the
+ight was done in a dark room on the following day.
+In the Photuris the light organs of the female are almost as large as those
+)f the male.
+The females outnumber the males by about 15 to
+i, so that
+)ne catches but few of the latter.
+The Photinus pyralis is plentiful everywhere in this locality.
+It comes
+)ut at dusk, when it can be seen and easily caught.
+It flies low, hovers
+ibout the grass, apparently searching for the female.
+This species is more
+lelicate than the Photuris,
+is easily injured, and is not so easily kept in
+captivity.
+The light organ in the female is very small, and from her habit of
+emaining in the grass, occasionally flashing, and from the fact thatthemales
+)utnumber the females by about 15 to i, the capttured specimens of this species
+vere mostly males.
+The flash is a long fulmination of yellowish light.
+*McDermott, Canadian Entomologist, Nov. 1910.
+
+6
+A PHYSICAI< STUDY OP THB FIRBFI/Y.
+The Photinus
+scintillans and the Photinus consanguineus were found
+together among shrubbery, in small isolated spots of an acre or less in area.
+The scintillans is only about 3 to 5 mm. long and is therefore very difficult
+to handle.
+On the spectrometer slit it would flash but a few times, when
+fortunately it would emit a rich glow. A female scintillans was caught while
+flying about during the daytime.
+As in the female pyralis, the light organ
+occupies one-third of the ventral area of the third abdominal segment.
+Both
+male and female have the appearance of diminutive pyralis, the color of the
+wings being more grayish.
+The consanguineus is somewhat larger than the scintillans andean bemade
+to flash for a longer time before it begins to glow.
+Both of these species
+become active early in the evening, but cease their flashing some time before
+dark.
+The flash is a beautiful orange-red, which is emitted at long intervals.
+The fewness of these two species and the infrequency of the flash made it
+difficult to obtain specimens in sufficient number for the requirements of the
+present work.
+In work like the present it is necessary to have a large number
+of insects to last three hours.
+Only once was work undertaken (this on the
+small spectrograph to be described subsequently) with less than a dozen
+insects, and of this number only two were very active.
+III.
+COMPOSITION OF THE LIGHT OF FIREFLIES.
+The question of the composition or "color" of the light emitted by vari-
+ous species of fireflies is of considerable interest, and may prove of great
+importance in the theory of radiation.
+The color of the light may vary
+according to the species that produces it and from different parts of the body
+the same animal may emit
+different-colored light.
+For
+example,
+Photinus
+pyralis
+has two small light organs,
+L' L' , Fig.
+I, on the last ab-
+dominal segmentwhich emit
+light
+of a
+decidedly more
+greenish color than the light
+emanating from the rest of
+the luminous organs.
+It would be interesting to
+know whether themaximum
+emission is different in the
+two
+luminous
+organs
+or
+whether this greenish color
+in L' L' is simply a question
+of intensity.
+Ixvih&Photinus
+.
+.
+/"^'''a/witappearstobealow-
+intensity effect.
+Whether there is an actual variation in the composition of
+the light emitted by any one luminous organ is of considerable interest, as
+this would show that not only the act of emitting the light, but also the com-
+position of the light, is under control of the insect.
+Whether there is such
+a vamtion in the composition, subject to the control of the insect, would
+be difficult to estabUsh.
+A = male.
+Fig.
+I.
+—
+Photinus pyralis.
+B=female.
+L and Z.'=luminous orgaus.
+
+COMPOSITION OF THE LIGHT OF FIRBFLIES.
+7
+It is evident, from visual observations, that the range of variation in color
+of the light of any one species, whether or not it is under control, must be
+very limited in extent.
+Occasionally, however, one finds specimens of a
+given species in which the light seems to differ from the accustomed color.
+This is especially true of the Photinus consanguineus and scintillans.
+For
+example, while photographing the light from Photinus consanguineus a speci-
+men was found in which the flash appeared a deeper reddish-yellow than
+that usually observed.
+To the eye it appeared as though the photogenic
+material extended into the adjacent dark segment, and as though the color
+of the light emanating from the line of intersection of the second luminous
+segment with the adjoining dark segment was of a more reddish tinge than
+the light coming from the other parts of the luminous segments.
+This was
+probably caused by absorption of the yellow and blue
+light
+in passing
+through the slightly brownish integument joining the segments.
+The exten-
+sion of the luminous organs under the dark segments would explain the red-
+dish light sometimes observed in insects.
+Several other specimens were
+observed in which, while photographing, the hght changed from an orange
+to a decidedly reddish-yellow hue.
+The illumination was so weak that it
+was extremely difficult to keep the insects in place on the spectrometer slit,
+and it is therefore evident that this change in color was not due to the physi-
+ological effect of low intensity on the retina;
+for in that case the light should
+have appeared greenish.
+As so much importance has been attached to the physiological effect of
+lights of different intensities upon the retina, notes were made of the appear-
+ance of the Ught emitted by various species.
+After sitting in a dark room
+from two to four hours, in which
+fireflies of
+all degress of activity were
+handled,
+it was an easy matter to study this
+effect.
+The observations
+extend over several weeks and are in complete agreement.
+They show that
+for the same genus at low intensities the light is more bluish than at high
+intensities, which is the physiological phenomenon.
+Examined side by side,
+after being in darkness for three hours, the glow oi Photinus pyralis appeared
+more yellow than that of Photuris pennsylvanica, and the flash of the latter
+appeared bluer than the glow of the former.
+This evidently can not be
+explained on the basis of physiological optics.
+The glow from Photinus
+consanguineus was at all times greenish to yellowish, while the flash was a
+reddish-yellow.
+This evidently is the physiological effect of variation in
+intensity.
+However, when we compare the latter with Photinus pyralis
+and find that its light is reddish-yellow in spite of the fact that it is barely
+sufficient to illuminate the spectrometer
+slit, while the light of Photinus
+pyralis is greenish-yellow and is of sufficient intensity to read the time on a
+small watch dial, it is evident that there is an actual difference in the light
+emitted by the various genera and species of fireflies.
+After one has done field work for several summers, has handled hundreds
+of these insects, and has observed the viciousness with which
+the Pho-
+turis pennsylvanica, in captivity, kill and devour the smaller species,
+e.
+g.,
+pyralis and
+scintillans, one concludes
+that,
+if for no other purpose, the
+difference in the color of the light is useful as a distinguishing mark of the
+different species.
+
+8
+A PHYSICAL STUDY
+OVt THE FlRSlfLY.
+In photogenic bacteria the color of the light* appears to depend upon the
+environment and the culture medium; and in any one medium the light is
+described as silvery white, bluish, greenish, or tinged with orange, depending
+upon the species.
+Among the mushrooms there are similar variations, one
+species emitting a bluish, another a greenish, and still others a whitish Ught.
+In addition to the fireflies investigated, through the kindness of Mr. F.
+A. McDermott (then connected with the Hygienic Laboratory of the U. S.
+Marine Hospital Service), an opportunity was granted to examine a large
+glow-worm (female of Phengodes
+laticollis) which along its sides emitted
+(in spots of about
+i mm. diameter) a rich greenish Hght;
+also an Klater
+{Pyrophorus noctilucus) from Cuba, of which the eye-spots
+(i mm. diam-
+eter) showed a weak greenish glow; and a culture of photogenic bacteria
+{Pseudomonas lucifera Molisch), which appeared a rich green in color though
+weak in intensity.
+Because of the weakness of the light, which would have
+required an exposure of eight to ten hours, using the large spectrograph,
+no attempts were made to photograph the light of these animals.
+From
+the data to be discussed presently, it will be possible to give an estimate of
+the quality of the light emitted by these animals without subjecting it to
+rigid examination.
+Some insects are described as emitting a
+'
+' red light. "
+If this is the
+'
+' car-
+dinal" or the "scarlet" one usually thinks of when reading such a descrip-
+tion, the color must be very remarkable and deserves investigation.
+First
+of all, it would be desirable to know whether the description is correct and
+whether the "red" may not in reality be the "orange red" observed in
+Phatinus scintillans.
+Tests have been madef to decide on the color of the light emitted by
+fireflies by examining them in the light of a kerosene or an incandescent lamp.
+The writer has tried the same experiment and concluded that such observa-
+tions are meaningless, for the reason that the light observed is composed of
+that emitted by the firefly and of that emitted by the lamp, which, by
+internal reflection in the photogenic
+cells,
+is returned
+to
+the eye.
+The
+resultant color of the combination can hardly be considered a criterion for
+judging the color of the (unmixed) light emitted by the insect.
+The popular notion is that the maximum emission of the sun and the
+maximum color sensitivity of the eye coincide
+; and that this is the result of
+svolution of the eye so as to utilize the sunUght to the best advantage.
+In
+the same manner comments have been made on the supposed coincidence of
+the luminosity curve of the eye and the luminosity of
+fireflies.
+In the
+attempt to harmonize all phenomena, the fact is overlooked that the struc-
+ture of the (compound) eye of an insect is entirely different from the human
+eye.
+It remains to be shown that the insect eye is sensitive to color with a
+maximum of sensibility such as obtains in the human eye.
+*Molisch, Leuchteiide Pflatizen, Jena, 1904.
+fKnab, Canadian Entomologist, 37, p. 238, 1905.
+
+THE FUNCTION OF THE LIGHT EMITTED BY LIVING ORGANISMS.
+9
+IV.
+THE FUNCTION OF THE LIGHT EMITTED BY LIVING
+ORGANISMS.
+Various explanations have been offered to account for the presence of the
+Hght emitted by living organisms.
+For example, the light from fungi would
+serve as an illuminant to worms and insects.*
+^
+The light emitted by insects, or fishes, would serve as a bait to attract
+prey; to illuminate the way; to blind its prey and thus prevent its escape;
+to blind its enemies and thus serve as a defense
+; to serve as an adornment in
+more highly organized forms;
+or, most plausible of
+all, to serve as signals
+between male and female of the same species
+. f
+-
+The light of the firefly is evidently intended as a means of attracting one
+another.
+For example, during the work of photographing the light of the
+firefly, on at least three different occasions fireflies, which had escaped into
+the room and were flying about flashing, came to where an insect was being
+held upon the spectrometer
+slit, and were caught.
+Further evidence was
+accidentally found in the field work.
+The insects were caught and placed
+in test tubes.
+Later they were transferred to a large wide-mouthed bottle
+covered with cheesecloth.
+Leaving such a bottle in the field occasionally
+attracted Photuris pennsylvanica.
+On returning to the laboratory, carrying
+the bottle of insects, on two occasions Photuris alighted on the writer's
+shoulder and were caught.
+In view of the difficulties usually encountered
+in catching this species, these experiences can hardly be considered acci-
+dental.
+The habit of the female Photinus pyralis remaining in the grass,
+occasionally flashing, and of the male pyralis hovering about the ground,
+rising up and down and flashing, is further evidence that the light is useful
+as an attraction for these insects, where in others the same end is accom-
+plished by the emission of sounds.
+This habit of rising a few feet above the
+ground, remaining stationary and fluttering the wings, is to be observed also
+in the large yellow-winged grasshoppers.
+To the writer most of these explanations seem far-fetched.
+For example,
+if the Photuris desired to hide when molested, why does it run about the
+ground flashing violently, instead of dropping to the ground on the slightest
+provocation and disappearing without a flash, which is the habit of the
+various species of Photinus.
+Again, one species of firefly in the larval state
+has photogenic organs, but in the adult state has none.
+In some localities
+the mating of the glow-worm (Phengodes)
+is said to occur in the daytime;
+hence the light emitted can not be of
+great service in mating
+for that
+purpose.
+*Piitter, Leuchtende Organismen, Zeitschr.
+f. AUg. Physiol.,
+5, 1905.
+fMangold, "Die Produktion von Licht," Winterstein's Handb. der Vergleich. Physi-
+ologic, Band 3, 191 1.
+
+A PHYSICAL STUDY OK THE KIReFlvY.
+V.
+HISTOLOGY OF THE LIGHT ORGANS.
+]?or clearness in understanding and ease in describing the thermal and
+other measurements given on a subsequent page, the general topography of
+the ventral side of a firefly (Photinus pyralis) is given in Fig.
+i
+.
+The dark
+areas, L, represent the regions of the luminous organs.
+It will be noticed
+that
+in
+the male
+the luminous
+region includes the whole
+of two
+seg-
+ments
+(the second and
+third from the end),
+while
+in the female only
+about a third of the third segment is luminous.
+In Photinus pyralis there
+are two additional points of light, L'L', which are of a more greenish hue
+than the light emitted from the rest of the body.
+These points of light are
+of interest in connection with the temperature measurements to be discussed
+presently.
+In the male Photuris pennsylvanica the luminous organs are
+situated as in Fig.
+i.
+In the female the dark area, illustrated in Fig.
+i, is
+expanded so that it occupies about three-fourths of each of the two segments
+(the second and third from the end)
+.
+Hence the female is almost as lumi-
+nous as the male.
+In Fig. 2 is given a transverse section through the entire abdomen of the
+firefly Photinus mar-
+ginellus, studied
+by
+Townsend,*
+and
+in
+Fig. 3
+is given a de-
+tailed
+view
+of
+the
+general
+structure
+of
+the luminous
+organ.
+Fig. 4 gives illustra-
+tions
+of
+transverse
+sections
+of
+Photuris
+pennsylvanica
+and
+Photinus pyralis
+re-
+cently studied by McDermott and Crane.
+f
+In
+all these illustrations, L
+is the photogenic tissue, P is the pigment
+layer, and R is the so-called "reflecting layer," the properties of which will
+be mentioned presently.
+From a physical standpoint these comparisons
+are of great interest, because the structure of the photogenic organs is prac-
+tically the same in all three insects, although the Photuris is a distinct genus,
+widely separated from the Photinus in the scale of development.
+Evidently
+the structure of the luminous organs has nothing to do with the great differ-
+ence in the color of the light emitted by these two insects.
+A further illustration of the great similarity of the essential parts of the
+photogenic organs in different animals
+is given in Fig.
+5, which shows a
+transverse section| through a luminous organ situated on the ventral side
+of a marine fish, Maurolicus pennanti.
+Here again we see photogenic mate-
+rial, d. K., backed by the so-called "reflecting layer,
+/. R.
+The whole light
+organ is inclosed with a layer of black pigment, P, on the inner wall of which
+Pig. 2.
+Fig. 3.
+L=luminous tissue.
+/i=rcflecting layer.
+7'=tracheae.
+*Townsend, American Naturalist, 38, p. 127, 1904.
+fMcDermott and Crane, Amer. Naturalist, 45, p: 306, 191 1.
+IMangold, Winterstein's Handb. der Vergleich. Physiologie, vol.
+3, 1911.
+
+HISTOLOGY O^ TH^ UGHT ORGANS.
+II
+is a layer of highly insoluble material, which, as already mentioned, is called
+the "reflecting layer."
+The light is generated in the glandular material,
+the "driisenkorper," d. K., and passes through the funnel-shaped opening,
+finally emerging through the lens, h into the air.
+T. Section of Pholuris pennsylvanica.
+II. Section of Pholinus pyralis.
+P=pignient.
+HI. Transverse section of Pholinus
+Pyralis (dia-
+grammatic) ,
+The right-hand half shows the arrangement and
+distribution of the tracheae, while the left-hand
+half shows the
+modification of
+the luminous
+tissue at the point of attachment of the breath-
+ing muscles.
+G, testes;
+/, intestine; L, true photogenic tissue;
+R, reflecting layer;
+S,
+spiracle or stigmatum;
+Sp,
+spiral
+organs
+(function
+uncertain) ;
+T,
+main tracheae to photogenic organ; Tb, main
+respiratory tracheae; M, muscle fibers.
+Fig. 4,
+This
+description seems
+a
+little
+fantastic,
+for
+optically the system
+is
+extremely inefficient.
+The low reflecting power which must obtain in the
+so-called "reflecting layer" and the roundabout way for the light to reach
+A, Section through the ventral region of a fish, Maurolicus
+pennanti.
+B, Section through a light organ of a fish.
+(After Mangold.)
+Fig. 5.
+the lens (granting that the lens and the reflector have sufficient figure to give
+directive power) does not carry conviction to the idea that this is a miniatiure
+
+12
+A PHYSICAI, STUDY OF THE FIREFLY.
+searchlight, which projects the Ught in a fixed direction.
+The pocket shape
+of the photogenic cell might be brought about by gravity.
+The refractive
+index of the material composing the so-called
+'
+' reflecting layer "can not differ
+greatly from the water and other constituents in the photogenic cell and
+hence there can not be a distinct reflecting surface.
+As stated elsewhere,
+a careful examination of a firefly, Photinus pyralis, shows that the whole
+dorsal region of the abdominal segments containing the photogenic material,
+except the narrowmedian line P, Fig. 4, II, which is filled with darkpigment,
+is aglow
+(in fact
+flashes strongly) when the insect emits
+its flash.
+This
+could not occur if the so-called
+'
+' reflecting layer
+'
+' performed, to any appre-
+ciable extent, the function attributed to it.
+Although from the earUest times the phenomena of Hght emission by
+animals, "biological light," has attracted the attention of observers, only
+within the past century has any serious investigation been made of the
+photogenic organs.
+According to Townsend
+(1.
+c.) there now seems to be
+a general agreement among experimenters that in the male lampyrids the
+photogenic organs are composed of two
+well-defined layers: the
+dorsal,
+chalky, opaque layer, R, and the ventral or true photogenic layer, L (see
+Figs. I to 4).
+The latter is composed of two distinct elements: the tracheal
+structures and the intermediate areas of parenchyma.
+The main tracheae
+(see illustration,
+Fig.
+4,
+III)
+of the
+photogenic
+segments
+send
+vertical
+branches down through the light organs.
+These tracheae {T, Figs. 3 and 4)
+appear to connect with the main breathing system; and from this evidence
+some hold to the belief that the light is producedby oxidation .
+'
+' The entire
+system suggests that the air is drawn in through the breathing tracheae, and
+forced through the fine passages in the true photogenic tissue, where the
+oxygen of the air is consumed in a biologic oxidation."*
+While this seems a highly plausible explanation, the
+details as to the
+manner in which the hght production is regulated do not appear so simple.
+For, if the data on the temperature of the luminous segments, presented on
+a subsequent page, has any significance, the oxidation seems a continuous
+process, while the light production (the intense flashes) is controlled at will.
+One peculiarity in the control of the light emission is the manner in which
+the flashes may be emitted in one segment or in one small part of the lumi-
+nous segment while all the rest of the luminous organs are emitting a bright
+glow.
+A slight pressure on the luminous segment apparently paralyzes that
+region and
+it begins to emit a strong glow, while at intervals the usual
+flashes are emitted from the uninjured, non-glowing parts.
+The dorsal layer {R, Fig. 3) is composed of fairly regular polygonal cells,
+filled with white crystalline material, which is supposed to be urate salts
+(either guanine or ammonium urate, or both)
+.
+This is the so-called
+'
+' reflect-
+ing layer," the idea to be conveyed being that this material is present to
+shield the central nervous system, lying directly above
+it, from the light
+produced in the layer below it, and more especially to act as a reflector to
+increase the illumination in the direction desired.
+From an optical stand-
+point this does not appear very convincing
+; for the optical properties of a
+granular mass of material such as described, and of the thickness indicated,
+would have a low reflecting power and would be but little more than a dif-
+*McDermott and Crane, Amer. Naturalist, 45, p. 306, 191 1.
+
+HISTOLOGY OF THE LIGHT ORGANS.
+1
+3
+fusing screen transmitting almost as much as it reflects, and causing the
+glow which is visible throughout the whole abdominal region when the flash
+occurs.
+An examination of the dorsal side of the abdomen shows that only
+along the median line, where the integument is dark, is the hght absorbed.
+Evidently the absorption is caused by the dark pigment.
+The rest of the
+abdomen is all aglow during the flash.
+This could not occur if the "reflect-
+ing layer" were efficient.
+The more radical views of Dubois* may be given equal weight.
+He has
+found the eggs of Pyrophorus noctilucus to be luminous even before they
+were laid, so that the light appears to be transmitted in unbroken continuity
+from one generation to the next.
+By following the development of the light
+organs through all the different stages occurring from the beginning of seg-
+mentation of the egg to the emerging of the adult insect, he has reached the
+conclusion that the photogenic tissue in the light organs is derived directly
+from the underlying hypodermis, and that in the development of the light
+organs a transformation takes place in the protoplasm of the cells, the older
+cells toward the upper surface of the light organs becoming
+filled with
+opaque, chalky granules forming the aforesaid "reflecting layer."
+Dubois has shown that the moUusk Pkolas daclylus produces photogenic
+matter in the form of a liquid which remains luminous after filtering.
+The
+photogenic Uquid contains fine granulations that give it a cloudy appearance.
+These granulations are of a colloidal nature which is lost in passing into the
+crystalline, when the Ught emission ceases.
+The Orya barbarica of Algeria
+secretes a luminous fluid which, under the microscope, shows photogenic
+granulations that are said to become magnificent crystals during the light
+emission.
+The theory of Dubois is that the light is produced as the result
+of the action of an "oxidase"
+(oxidizing agent) upon another substance,
+also of unknown composition.
+According to Townsend, the view generally
+accepted is that the light results from the oxidation of a substance produced
+by the metabolism of the light organs.
+The nature of the substance is
+unknown.
+That its photogenic property is independent of the life of the
+cell is proven by the fact that when the organs are dried and reduced to a
+powder the light reappears under the influence of air and moisture.
+f
+The thickness of the "reflecting layer" is about the same in both species,
+but in the Photuris the layer of true photogenic tissue (Fig. 4, L)
+is much
+thinner than in the Photinus.
+It will be shown presently that the light
+from the Photinus is much richer in orange-red radiation than obtains in
+the Photuris, which emits bluish light.
+Whether this is owing to a variation
+in the thickness of the radiating layer is a question requiring further study.
+On a subsequent page
+it will be shown that after a firefly has done a
+certain amount of flashing it suddenly ceases flashing and (if the photogenic
+organs do not at once begin to emit a bright glow which soon decreases in
+intensity, when the insect succumbs) it is useless afterwards.
+It would be
+desirable to learn whether the insect stores a certain amount of energy or
+"fuel," when in the larval state, which is consumed in flashing when in the
+*Dubois, Compt. rend.,'Ass'n franc, avanc. Sci., Sess, 22, p. 298; Lefons de Physiologie
+P. gendrale et comparee, Paris, 1908.
+tin this connection see Bongardt, Zeitschr.
+f. Wissensch. Z06I., 75, p.
+i, 1903.
+Kastle
+and McDermott, Amer, Jour. Physiology, 27, p. 122, 1910.
+
+14
+A PHYSICAL STUDY OF THE FIRElfLY.
+adult state.
+It would also be interesting to examine sections of Photuris
+after the insect has flashed for an hour and a half or longer, as described
+elsewhere, and of a similar specimen which has not undergone such a period
+of flashing, to see whether the "reflecting layer"
+is markedly different in
+the two samples.
+Of course numerous examples of each (of the same age)
+would have to be examined to obtain an average value.
+VI.
+METHODS OF INVESTIGATION OF THE LIGHT EMITTED.
+As with other sources
+of radiation, the best method of investigating
+the composition of the light of the firefly appeared to be one involving the
+determination of the spectral energy curve.
+Because of the weakness and
+intermittence of the radiation it is not possible to use a bolometer or a spec-
+trophotometer, and the only satisfactory method is the one involving pho-
+tography.
+While this seems to be an indirect method to obtain a spectral
+energy curve, it will be noticed presently that it is not so cumbersome as it
+appears.
+The photographic plate, being integrative in its action,
+is well
+adapted to the investigation of weak and intermittent sources, but it must
+be of a special kind which is sensitive to all parts of the visible spectrum.
+The nearest approach to this condition is the Wratten and Wainwright
+"Panchromatic" plate, which is sensitive, in a variable degree, to all the
+frequencies from the ultra-violet far into the red.
+The method is really a
+species of spectrophotographic photometry in which the light of the firefly
+and that of the standard source are photographed, after which the "densi-
+ties" of the negatives are compared.
+In ordinary spectrophotometry one compares intensities.
+In the photo-
+graphic method the effects of these intensities on the photographic plate are
+compared, the element of time being the unit of measure and the effect of a
+given intensity upon the photographic plate being taken proportional to
+the time of exposiure.
+This, of course, is not true for long exposures.
+For
+a limited range the density of the plate is proportional to the time of expos-
+ure; beyond this range saturation begins and,
+still farther away, reversal
+takes place.
+It is therefore necessary to determine the exposure equivalent
+of each density measured; that is to say, the "characteristic curve" of the
+plate must be determined.
+This
+is accomplished by making a series of
+exposures of known relationship of a standard source in which the densities
+cover the same range as those obtained on the unknown source, e. g., the fire-
+flies.
+Such a series of exposures are shown in Plate
+i,
+j4, the standard
+source being a carbon glow-lamp operated on 4 watts per candle.
+The lamp
+was placed at a fixed distance from the spectrograph sht, which was covered
+with a ground-glass plate, the voltage was kept constant, and a series of
+exposures was made corresponding to 2, 4, 6, 8,
+10, 12, 20, 30, 60, 120, and
+240 seconds.
+For densities on the firefly negatives, in which there were no
+corresponding density measurements on the glow-lamp, the characteristic
+curve of the latter was drawn for the particular wave-length in question,
+and the firefly density value was determined by interpolation.
+Since the energy value, "mechanical equivalent," is not the same for all
+rays, it is necessary to know the spectral energy distribution of the carbon
+glow-lamp.
+This was determined anew for the present research by means of
+a large vacuum spectrobolometer, fluorite prism, and mirror spectrometer.
+
+METHODS OF INVESTIGATION OP THE I.IGHT EMITTED.
+1
+5
+The photographic plates were imported fresh from the factory about a
+month before work was begmi.
+It is, of course, impossible to obtain all the
+glow-lamp and firefly exposures upon one plate, and since theywere all from
+the same batch as sensitized in the factory it was assumed that all the plates
+have the same "characteristic curves" as those obtained from the spectrum
+of the carbon lamp photographed upon one plate.
+That this assumption
+was permissible is shown by the excellent agreement of the spectral energy
+curves of the light of the firefly as obtained from different plates taken from
+the same box and from different boxes.
+More important than the difference in the plates is the question of devel-
+opment.
+All plates were developed, under identically the same conditions,
+by time, in complete darkness, the developer and fixing bath being kept cool
+to prevent the softening of the gelatin.
+The negatives should therefore be
+comparable without all the expostues being made on one plate.
+In fact,
+when using the large spectrograph, there was usually a long and a short
+exposure of a given species of firefly, from which it was possible to obtain the
+complete energy curve from one plate.
+Experience showed that, although
+the photographing was done in a well-darkened room, when the plate was
+in the holder for from 4 to 6 hotu-s it became "fogged," and hence, when
+photographs were taken during the daytime, no attempt was made to obtain
+more than two negatives on one plate.
+Such plates, when developed, were
+entirely free from "fog."
+No risks were taken in developing the plates,
+fresh developer (metol-guinol) being made up each time.
+The agreement of
+the photometric curves of the Ught of the same insect, obtained from differ-
+ent plates, indicates that but little would have been gained by attempting
+to photograph different species on the same plate.
+In the vicinity of the Bureau of Standards,
+District of Columbia, the
+flight of the Photuris occurred the first week in June, and no Photinus pyralis
+could be found until the last week in June, when but few examples of Pho-
+turis were to be seen.
+However, by bringing Photinus pyralis from some
+distance* (in a different part of the city of Washington some 3 miles away,
+where the pyralis appeared in the middle of June), it was possible to obtain
+the short-time exposm-es of various species on the same plate (Plate
+i, D),
+using the small spectrograph to be described presently.
+The proper timing of the exposures was found impossible, other than the
+rough estimate of exposing the plate to the pyralis from
+i to 2 hours, and
+about four times as long to obtain the same impression from the Photuris.
+An excellent example of the uncertainty in the matter is shown in Plate
+i,
+B, spectra 4 and 7.
+The former was obtained in an hour and the latter in
+3I hours.
+It was intended to have the two negatives widely different in
+densities, but they are identical in density (see Fig.
+7, "plate5:27:'ii").
+On one occasion a sf-hour exposure did not give as dense a negative as the
+one recorded in Fig. 7, "plate 5 :26 ;' 11 ."
+This is owing to the fact that after
+being in captivity for a few days the activity of the insect is decreased and its
+flash does not seem to be so intense.
+Two spectrographs were used in obtaining the photographs of the firefly
+light.
+The one was a large quartz-lens instrument having a focal length of
+*Kspecial acknowledgment is due to Mr. U. F. Rosen for his faithfulness in catching
+these specimens, and for valuable aid throughout this season's work.
+
+1
+6
+A PHYSICAL STUDY OF THE FlREFIvY.
+I meter.
+When used with a light flint-glass prism the dispersion in the
+yellow was sufficient to separate the yellow mercury by 0.5 mm., the total
+length of the spectrum between the green (X = 0.501M) and the red (X = 0.667^)
+helium Hues being 37 mm.
+The firefly light falls within this same region.
+A small spectrograph, of triple achromatic lenses 6 cm. diameter and 18
+cm.
+focal length, which had a much greater light-gathering power, was
+used in photographing the weak radiations in the red.
+The same prism (of
+light flint-glass) was used on both instruments.
+In the large spectrograph
+the slit opening was 0.75 mm. and in the small instrument it was 0.4 mm.
+The collimator slit was covered with a small piece of white cardboard con-
+taining an opening 5 mm. high and 2 mm. wide, which enabled the operator
+to center the fireflies over the slit, by means of their own light; for, as already
+mentioned, the photographing was done in a completely darkened room.
+The method of procedure consisted in holding the insects in the fingers,
+one or two at a time, over the spectrographic slit.
+The constant struggle of
+the insect to get away caused it to flash more frequently than is its accus-
+tomed rate.
+If it became quiet and ceased to flash, a movement of the
+fingers, or allowing the insect to move about, increased the frequency of the
+flashing.
+Frequent flashing is an important item when it comes to making
+exposures to weak sources like the firefly, requiring from
+i to 5 hours to
+obtain a satisfactory negative.
+In the small spectrograph only from
+i to 60 minutes were required to
+obtain a uniformly exposed, dense
+negative.
+On the small apparatus a
+single flash from the Photinus pyralis was sufficient to cause a streak across
+the plate (see Plate i, D, V 12
+; and VII 5, 6, and 8), and in order to obtain a
+uniformly exposed negative, the
+slit was covered with a piece of ground
+glass.
+In Plate
+i, Z>, V 2 the negative was obtained in 2 minutes from 50
+flashes of pyralis through ground glass;
+III 2 was similarly obtained from 8
+flashes;
+III 5 from 20 flashes; III 6 from 35 flashes;
+III 7 from 60 flashes;
+III 8 from 5 flashes; and III 9 from 100 flashes or about 4 minutes.
+On the
+other hand, the negative directly below this one, III 10, required 30 minutes
+exposure (without glass) to a male Photuris pennsylvanica which flashed at
+the rate of about 100 times per minute.
+As indicated elsewhere,
+the longer time required for exposure to the
+Photuris is not because of the lack of intensity, but because of the shorter
+(as compared with pyralis) duration of the flash.
+Although the luminous
+organs in the two species are different, those of the Photuris being the smaller,
+the area covered on the spectrograph
+slit is not markedly different in the
+two insects.
+On the spectrometer slit, the Photinus scintillans and consanguineus could
+be made to flash about 4 to 5 times per minute.
+The Photinus pyralis
+flashed about 20 times per minute when at its best, but the flash lasts longer
+and therefore (aside from its greater volume) has a greater effect on the plate
+than the flash of the Photuris pennsylvanica.
+In the Photuris pennsylvanica
+the flash, accompanied by a "twinkUng effect," often occurs at the rate of 2
+to 3 times per second, which in some male specimens was sometimes con-
+tinued for an hour or more with but few interruptions.
+Only a few specimens of Photuris glowed vigorously during the photo-
+graphing.
+The Photinus pyralis easily tires of flashing and then emits a
+
+METHODS OF INVESTIGATION OF THE UGHT EMITTED.
+1
+7
+strong glow which usually is the signal of the end of its usefulness.
+If,
+however, it is placed in an inclosure and allowed to rest, it often resumes the
+flashing.
+As stated elsewhere, the flashing is under the control of the insect,
+unless injured or overexerted when the luminous organs begin to glow.
+This glow may be in only one segment.
+Sometimes the glow extends over
+one whole segment and part of the other segment.
+The non-glowing part
+of the latter will then be found to emit its flash as usual; and in one case it
+was found that this local flashing continued for about lo minutes.
+The
+application of a slight pressure caused a continuous glow to be emitted also
+from this part.
+The Photinus scintillans is so small that it is handled with great difiiculty.
+Its flashes are few, but it emits a strong glow.
+Only one photograph was
+made, Plate
+i, D, I 14, in which the lightwas entirely of the scintillans.
+In
+Plate
+I, D, I
+II, a few glowing scintillans were used, the negative being
+finished with consanguineus.
+In order to make certain that at least some of the negatives would prove
+suitable for demonstrating the great difference in the light emissivity, the
+method adopted was to take one or two exposures of the Photuris and to
+fill
+in the rest of the plate with the light of the Photinus pyralis, which required
+less time to obtain an exposure.
+In this manner it was possible to obtain
+negatives of the pyralis which were both more and less dense than the photo-
+graphs of the Photuris.
+From these photographs it was easy to see that the
+light of the Photuris does not extend so far into the red as does the Photinus.
+This is well illustrated in Plate i, 5 4 and 7 (Photuris) and 5 and 6 (Photinus).
+If it were simply a question of "density" or time of exposure, then 5 should
+have extended farther into the blue than 4, just as it does in the red.
+This
+is better illustrated in Fig. 7, "plate 6:i9:'ii"and "plate 5:27:'ii," which
+gives the photometric densities of Plate i,B 5 and 6, and 4 and 7, respectively.
+Here it is shown that, for the same density in the blue, the Photinus shows a
+far greater abundance of radiation in the red than obtains in the Photuris.
+In Plate i, D, the scintillans, I
+14, and the pennsylvanica, I 13, are of the
+same density (by actual measurement) in the yellow, yet the former lies the
+farther toward the red.
+Similarly, Plate i,D, the pyralis, II 7 and 8, penn-
+sylvanica, II 9 and ID, and consanguineus, II 11, have closely the same den-
+sity in the yellow ; and a mere visual inspection shows that the maximum of
+the radiation of the pennsylvanica lies farther toward the blue than obtains
+in the other species.
+All these negatives show that the less dense Photuris
+extends farther toward the violet than does a more dense Photinus, which
+would not be possible if the light of the two species had the same composition
+and differed merely in intensity.
+So much emphasis is placed upon this
+point for the reason that, among those with whom the writer has discussed
+the matter, the predominating opinion is that the whole effect upon the eye
+is, and should be, the result of a difference in intensity.
+
+i8
+A PHYSICAL STUDY OF THE FiREFIvY.
+VII.
+SPECTRAL ENERGY CURVES OF THE LIGHT EMITTED BY
+VARIOUS SPECIES OF FIREFLIES.
+The photographs just discussed show that some fireflies emit light which
+is much richer in the red rays than obtains in the light of other species.
+It
+is important to know whether this is due simply to a difference in the shape
+of the spectral energy curve, or whether the maximum emission is different
+in the various species.
+To obtain this information it is necessary to elimi-
+nate the unequal sensitiveness of the plate for different wave-lengths, and
+also the change in the density exposure relationship for different colors.
+This
+is accomplished by finding the "densities" or "blackening" of the
+photographic plate, for which purpose a Martens polarization photometer
+was employed.
+The photometer was substituted for one of the microscopes
+on a small comparator, as shown diagrammatically in Fig.
+6.
+A beam of
+light from the standard lamp,
+I, passed directly into the photometer, Q.
+A second beam of light, on reflection from the mirror, M, passed through
+plate, N, to be examined, through the
+slit, R, and into the photometer.
+Fig. 6.—Side view ofj photometer used in measuring densities of the photographic plates.
+Although this was not absolutely necessary, a standard plate, P, was kept
+on the comparator, for reference in case of accident to the adjustments.
+The slit, R, was placed as close as possible (about 0.2 mm.) to the plate, N,
+so as to take in the width desired and no more.
+The width of the slit, R,
+was 0.5 mm. for the small spectrometer and i mm. for the large instrument.
+Lengthwise on the negative, N, was placed a strip of black paper with a slit
+in
+it, which was somewhat longer than the photograph of the spectrum*.
+This slit was 1.5 mm. wide for the large spectrometer, and
+i mm. wide for
+the smaller instrument.
+The microscope and scale, S, were used to make
+settings on the different parts of the negative .
+In this manner, for the nega-
+atives obtained with the large spectrograph, strips 1.5 mm. high and
+i mm.
+longwere comparedagainsttheclearunexposed plate.
+In the same manner,
+for the negatives obtained with the small spectrograph, strips
+i to 1.2 mm!
+high and 0.5 mm. wide were photometered.
+One of the helium lines, illus-
+trated in Plate 1, B,
+1 was used as a reference standard and the points of
+measurement were the same on all the plates.
+
+SPECTRAL ENERGY CURVES OP LIGHT EMITTED BY VARIOUS SPECIES.
+1
+9
+The "densities,"
+i. e., the amount of light absorbed, were than plotted to
+a scale as indicated in Fig. 7.
+In this illustration the heavy lines (x
+^x,
+X
+* ) give the effect of the light of Photuris pennsylvanica, of Photinus
+pyralis (o
+o
+e) and of the carbon glow-lamp (
+, 4", 8", etc.)
+as recorded on the large spectrograph negatives.
+In the same manner,
+Fig. 8 shows several density curves of Photuris pennsylvanica (•
+•
+•),
+Photinus consanguineus
+(o
+«>-
+s), and of the glow-lamp
+(
+), as measured on the negatives obtained with the small spectro-
+graph.
+In all cases the Photinus density curves extend farther into the red.
+Evidently the time of exposure,
+i.
+e., effect on the photographic plate, has
+nothing to do with the question of obtaining an impression in the red.
+In
+other words, the lack of "density" in the negative of the red end of the
+spectrum is owing to a deficiency in red rays, in the light emitted by the
+Photuris;
+it is not a lack of intensity of the emitted light.
+100%
+60
+50
+EC
+10
+• '''/''
+\\
+jcA
+MS'
+—
+I
+1
+1
+1
+—
+Plates, E6,'M
+f
+i
+-
+5. 27,'ll
+.,x
+6, 19, 'II
+o,<i
+"
+6, 2O,'ll«,0,^,j<f
+I
+2
+3
+4
+.55
+6
+7
+8
+9
+.60
+Photuris pennsylvanica/^'
+Photinus pyralis
+e
+©
+Glowlamp
+.66/A
+Fig. 7.—Spectrum density curves of photographic plates.
+The two heavy continuous lines are for Photuris pennsylvanica.
+This illustration in itself is an ample demonstration that the light of the
+Photinus pyralis is much richer in red and yellow rays than is the Photuris;
+for the curves intersect, and all those of the Photinus, whatever the density,
+lie to the right of those of the Photuris of equal density.
+But we can go
+a step farther and eliminate the inequalities of
+sensitiveness for different
+wave-lengths, by comparing the densities of the negatives.
+It is assumed
+that the density, or the effect of the light upon the photographic plate,
+is
+proportional to the time of exposure.
+This is of course not true for very
+long exposures, and hence the highest parts of the curves are not used in
+this work.
+For convenience the 4 seconds density curve of the glow-lamp
+was taken as the unit of comparison.
+Hence the 8 seconds density curve
+represents 2 units, the
+1 2 seconds density curve represents 3 units,
+e^tc.
+
+20
+A PHYSICAL STUDY OF THB FIREFLY.
+Turning now to the firefly curves we see that the upper, heavy density
+curve of Photuris pennsylvanica intersects the 4 seconds density curve of the
+glow-lamp at 0.520/1 and at 0.592JU;
+i. e., at these two points the two curves
+have the same density, which in magnitude on our arbitrary scale is
+i unit.
+At o.532;ii and at 0.572/i this same Photuris curve intersects the 8 seconds
+density curve of the glow-lamp and hence, on our arbitrary scale, its photo-
+metric value at these two points is two units.
+At the intersections with the
+20 seconds density curve of the glow-lamp, the photometric value is 5 units;
+and so on.
+These photometric values,
+i,
+2, 5, etc., or "ratio of densities,
+"
+are plotted to scale
+as
+ordinates in Fig.
+9, and the corresponding wave-
+lengths as abscissae.
+The dotted curve in this illustration is plotted from
+Langley's photometric values of Pyrophorus noctiluciis.
+The firefly curves
+2
+4
+6
+8
+.60
+^
+"^
+6
+Photuris pennsyfvamca
+•
+•-
+Photinus consanguineus ©
+r-o-
+Glow lamp
+.70/i,
+Fig. 8.—Spectrum density curves of photographic plates.
+have now been compared against a standard source, and their maxima are
+found to be entirely different.
+It is of interest to note that the glow-worm
+(larva of the Photuris pennsylvanica) has its maximum at practically the
+same place as has the adult insect.
+In these curves.
+Fig.
+9,
+the various
+circles
+(©,
+&,
+^'
+etc.)
+indicate that
+the resultant curve is the composite of numerous "ratio of densities" curves
+(see Fig. 7), obtained by multiplying each "ratio of density" curve by a suit-
+ablefactor.
+The photographic plate is very sensitive in the region of 0.590M
+and it is difficult to eliminate this effect in the firefly curves.
+The hump in
+the curve of the light from the glow-worm and of Photinus consanguineus at
+0.59/x is therefore not considered of real significance.
+The curv^es of these
+
+SPECTRAI. ENBRGY curves OF LIGHT EMITTED BY VARIOUS SPECIES. 21
+two samples were obtained from the photographs taken with the small
+spectrograph, Fig. 8.
+Knowing the distribution of energy in the spectrum
+of the glow-lamp given in Fig.
+lo,
+it is possible to determine the spectral
+energy distribution of the firefly by multiplying the energy values
+of
+the
+glow-lamp by the ratio of densities, -;
+,
+,t-,— , from Fig. 9,
+at each
+glow-lamp light
+wave-length.
+The resultant curves are given in Figs. 10 and 11 and tabu-
+lated in Tables
+i and 2.
+In Fig. ID the spectral energy curve of Photuris pennsyhanica and P/w-
+tinus pyralis are plotted to the same scale in the blue-green.
+An integration
+Plate 5,E6,'ii
+f
+5,27,'
+6, 19, 'II o,<6
+6, 20, 'II S
+Fig. 9.—Ratio of densities of photographic plates
+(firefly light-j-glow-Iamp
+Ught)
+obtained from the preceding illustrations.
+of these two curves shows that for the same emissivity in the blue the energy
+curve of the Photinus pyralis is 2.83 times that of
+the pennsyhanica.
+To
+the eye it
+is apparent that the illuminating power of the Photinus is far
+greater than that of the Photuris.
+Whether the Photuris pennsyhanica
+curve is asymmetrical, as indicated in Fig.
+10, or symmetrical is difficult to
+decide because of the far greater sensitivity of the plate for the region of
+0.59/i, and the fewness of the negatives.
+The same irregularity occurs in
+the Photinus pyralis, but
+is somewhat obliterated by the nearness of the
+maximum of emission.
+
+22
+A PHYSICAL STUDY OF THE FIRBFI^Y.
+In Fig.
+1 1 no special significance is to be attached to the tilted appearance
+of the energy curve of the Photinus consanguineus.
+A slight increase in the
+ordinates of the spectral energy curve of the glow-lamp at o.6o/t to 0.65/*
+would obliterate this effect.
+Then, too, the negatives are too small, and any
+shght shift from the point of reference in making the photometric measure-
+ments would change the symmetry of the curve.
+The first published curve*
+of Photinus pyralis was more asymmetrical than the present one, owing to
+the fact that the spectral energy curve of the glow-lamp, as then used, was
+steeper in theredthan the one used in the present curves.
+The energy curve
+of the firefly then published does not superpose nicely upon the present one,
+being too flat at the top.
+From the present work it appears that this is due
+to the use of too greatly overexposed and underexposed photographs in
+Table
+1.
+Photuris pennsylvanica.
+
+SPECTRAI, ENERGY CURVES OE LIGHT EMITTED BY VARIOUS SPECIES. 23
+In view of the fact that the color of the lightoi Photinus consanguineus a.nd
+Pholinus scintillans appears to be more variable than that of other fireflies,
+it would be of interest to determine whether they emit light composed of two
+bands, of which the one is yellow and the other is orange-red.
+A large dis-
+persion would be required; and plates sensitized so as to be more uniform
+in their action in the red and yellow would be useful.
+Table
+2.
+Photinus pyralis.
+
+24
+A PHYSICAL STUDY OF THE FIRBFLY.
+of consanguineus.
+It is possible that when subjected to a thorough analysis
+the maximum emission of the scintillans will be found still farther toward the
+red, say 0.58/i.
+From the photometric curve, Fig. 9, obtained by Langley
+and Very,* the maximum emission (not applying the energy curve of the
+comparison source) of the Cuban firefly, Pyrophorus noctilucus, occtu'S at
+0.538/i.
+Two determinations by Dubois,t using a grating, gave X = 0.53^ as
+the point of maximum emission.
+In connection with the much-discussed question of the physiological effect
+on the eye, it is of interest to note the description, by Dubois, of the varia-
+tion in the color of the light emitted by Pyrophorus.
+He says that when the
+light diminishes in intensity the red and orange rays disappear and at last
+4
+6
+8
+.60
+2/i
+-Spectral energy curves of fireflies and glow-lamp.
+only the green rays persist; and that when the animal begins to emit Ught
+the green rays first appear, then the color extends farther and farther into
+the red, when the Ught attains its maximum intensity.
+In concluding this section it may be added that for the first time we have
+substantial evidence that the color of the light of various fireflies is different
+the maximum emission varying from 0.55/. in the bluish light of the Photuris
+pennsylvamca to 0.58^ in the orange-red light of th^Photinus consanguineus
+Jj^vidently, in these extreme cases the eye made no serious mistake in assign-
+No*.^Tst%o°i^
+^''^' ^^^^^°^^^ (3). 40, i89o:imithsonia7Mrs: Collections
+fDubois, Lefons de Physiologie g^nerale et comparee, Paris, 1898.
+
+SPECTRAL ENERGY CURVES OF UGHT EMITTED BY VARIOUS SPECIES. 25
+ing the color values which correspond with these maxima.
+A mere glance
+at the photographic curves of the light of the same insects, obtained with
+.52
+''•
+6
+8
+.60
+2
+4v"-
+FiG.
+II.—Spectral energy curves of firefly and glow-worm.
+different apparatus, as shown in Figs. 7 and 8, shoidd suffice to demonstrate
+this point.
+The emission maxima of the various insects studied are shown
+in Table 3.
+Table
+3-
+Animal.
+
+26
+A PHYSICAL STUDY OF THB FIRBFLY.
+VIII.
+LUMINOUS EFFICIENCY AND CANDLE-POWER
+MEASUREMENTS.
+In the experiments on the Cuban firefly, Pyrophorns nocHlucus, Langley*
+and his assistants found that to the eye the insect gave one-eighth as much
+Hght as an equal area of the candle flame, and that the actual candle-power
+of the insect was 1/1600 candle.
+The Ught from this insect appears to be
+emitted continuously, but to fluctuate somewhat in intensity.
+Accurate measurements on a fluctuating source, such as the flashes emitted
+by the local species of
+fireflies,
+is, of course, impossible; but it
+is highly
+desirable to have some idea of the magnitude of the light emission.
+A
+simple "grease spot" photometer was therefore pro%'ided, the comparison
+source being a standard sperm candle.
+In the measurements on the glow of the firefly, the photometer screen was
+placed at 5 meters from the comparison source and the insect, with the
+luminous segments turned toward the screen, was moved back and forth
+until the neutral point was reached.
+This distance varied from
+i.o,
+1.5,
+to 2.2 cm., depending upon the intensity of the glow and the size of the
+insect.
+Some specimens for a short time glowed very strongly, 1/50,000
+candle, then suddenly decreased to 1/150,000 candle or less.
+The weakest
+measurements were 1/250,000 candle; but these were strong as compared
+with the faint glow observed while photographing the spectrum of the
+Photinus scintillans.
+Measurements were made of 8 to 10 different specimens, the average
+intensity of the glow being of the order of 1/50,000 candle.
+Because of the
+inability to cause the insect to flash rapidly for any length of time, the
+measurements were more difficult, and hence uncertain.
+In this case the
+insect was held over a glass plate at a fixed distance (about 7.5 cm. from the
+photometer screen), and the latter was moved back and forth before the
+comparison source.
+The main difficulty encountered was the variation in
+intensity of the flash.
+A fresh specimen sometimes emitted several strong
+flashes which would suddenly become weak.
+As in the measurements on the glow, the specimens examinedwere of two
+kinds, viz, fireflies that had been in captivity for over a week and
+fireflies
+that had just been caught in the fields.
+Several other simple tests were
+tried, but no satisfactory measurements were made of the flash, due princi-
+pally to the great fluctuations in intensity.
+The measurements on the
+candle-power of the flash indicated a variation from 1/50 candle to 1/400
+candle, the predominating values being i /400 candle.
+In all, about a dozen
+measurements of the intenstity of the flash were made on three healthy
+specimens of Photinus pyralis.
+It would have been interesting to make
+similar measurements of the Photuris, but it was too late in the season.
+As
+mentioned elsewhere, male specimens of the latter are frequently obtained
+which emit a "twinkling" flash 3 times per second, and will sometimes con-
+tinue to do so for
+I to
+I J hours without serious interruption.
+In the previous investigation the radiant efficiencyf of the Photinus pyraUs
+was found by multiplying the spectral energy curve by factors representing
+*Atinals Astrophys. Obs.,
+2,
+p.
+5, 1902.
+fives and Coblentz, Bull. Bur. Standards, 6, p. 330, 1909.
+
+LUMINOUS EFFICIENCY AND CANDLE-POWER MEASUREMENTS.
+27
+the visibility of the radiation.
+In the meantime these factors have under-
+gone revision,* and in the present work the spectral energy cm'ves given in
+Figs. 9 and 10 were multiplied by these new factors, the numerical values
+for high intensities being used.
+The resulting spectral energy curve. Fig.
+12,
+is similar to the one previously published. f
+The ratio of the area of
+this curve (the ratio of shaded area to the total area of the spectral energy
+curve) .which represents the most advantageous possible distribution of light
+to the eye, to the area of the spectral energy curve of all the light emitted
+(i. e., energy radiated X visual sensibility -i- the total radiated energy) is the
+reduced luminous efficiency.
+An integration of the curves thus obtained
+indicated that
+this reduced luminous
+efficiency of the Photinus consan-
+guineus is about 79 to 80 per cent, that of the Photinus pyralis is about 87
+per cent, and that of the Photuris pennsylvanica is about 92 per cent.
+The
+latter emits the bluer Ught, corresponding more nearly with that part of the
+spectrum for which the eye has its maximum
+sensibility (at 0.54//) and hence should be the
+more efficient.
+The higher value, 96.5 per cent, previously
+obtained for the Photinus pyralis, would be
+decreased by using the new visual intensity
+factors.
+Fiurthermore, as already mentioned,
+the difference in the densities of the photo-
+graphic negatives was too great, and the denser
+one was too much over-exposed, to obtain a
+proper multiplying factor which would give
+the
+proper
+intensities
+of the central (highest)
+part of the curve repre-
+senting the ratios of fire-
+fly light to glow-lamp
+light.
+This tends
+to
+give too high values for
+the radiant
+efficiency.
+To
+the
+writer
+this
+Fig.
+12.—Lumiaous efficiency
+of
+firefly (shaded area to
+total area).
+This curve is taken from Fig. 10.
+method of estimating the luminous (radiant) efficiency seems misleading,
+for the reason that individual eyes vary too muchf to attempt to define
+this quantity in terms of the "average eye."
+Then, too, in the ultimate
+analysis, the question of real interest is the total
+cost of production and
+the total quantity of the commodity produced.
+The aforesaid value of
+the radiant efficiency of the
+firefly
+is
+obtained on the assumption that
+there
+is no infra-red radiation emitted.
+It will be shown presently that
+thus far it has been impossible to detect infra-red radiation, and hence the
+high numerical values obtained for the radiant or luminous efficiency (ratio
+of
+'
+' light
+'
+' to total radiation) seem plausible
+; but it is misleading if we over-
+look the question of the energy input, about which we have no information.
+*P. G. Nuttiag, Visual sensibility of the eye, Bull. Bur. Standards,
+7,
+p. 235,
+191 1.
+Circular Bur. Standards 28, p.
+8.
+tBuU. Bur. Standards, vol. 6, No. 3, p. 331.
+jives. Trans. Ilium. Eng. Soc, 6, p. 258, 191 1.
+
+28
+A PHYSICAL STUDY OP THE FIRBFLY.
+From his four summers' experience with these insects, during which time
+hundreds of them were caught, and a great number of the stronger ones
+were handled on the spectrometer sUt, the writer has come to the conclusion
+that, in emitting the light, considerable energy is expended in some unac-
+countable manner.
+After a period of jlashing (the frequency of which is
+stimulated by the mere effort of the insect's struggling to escape) the light
+emission suddenly decreases in intensity.
+After a short rest the flashing
+may again be obtained
+; but after repeated trials the flash ceases and the
+glow may begin.
+If the insect now be agitated, the characteristic glow
+appears, and
+after a
+short time
+life becomes
+extinct, apparently from
+exhaustion.
+The Photuris is very strong and furnishes good examples.
+After being
+held on the spectrometer slit, and after having flashed until tired and then
+placed away, it was found that they never recovered, when examined the
+next day.
+On the other hand, samples caught the same evening, but not
+used until the next day, were then very active and flashed as frequently and
+sometimes as intensively as those caught and used on the same evening.
+A
+specimen that had flashed from two to three times per second for half an
+hour without tiring was given a rest of an hour, after which it flashed with the
+same rapidity for another hour, then suddenly ceased flashing.
+In the
+meantime it had remained quiet over the spectrometer slit and hence escaped
+the continual handling usually necessary to keep a specimen in place.
+This
+specimen was then placed alone in comfortable quarters, but it never recov-
+ered, life being extinct the next day, although quite active (except in light
+emission) when given its freedom.
+It was apparent that the insect had
+not ceased flashing because of any injury received, but because of the exer-
+tions in emitting the light.
+Whether this exertion was entirely muscular
+effort and whether the light ceased as the result of the exhaustion of the
+fuel supply are pertinent questions.
+In concluding this phase of the subject it should be noted that
+if the
+radiant efficiency had been rated as was done by other experimenters (viz,
+all light, no invisible rays, and not applying the correction for visual sensi-
+bility) the numerical value would be loo per cent, as found by I/angley.
+To the writer this manner of rating the luminous efficiency is far from
+satisfactory.
+For example, it has just been noticed that bluish-green light
+from the Photuris has the highest luminous efficiency of the three species
+examined and one might conclude that it would be the most economical
+light.
+From the standpoint of actual illumination this does not necessarily
+follow.
+For example, in Fig. lo (where the spectral energy curves of the
+Photuris and the Photinus pyralis are plotted to the same scale in the green,
+o.54m), it may be noticed thatwhen the intensity of the light is the same in
+the blue-green the total amount of light obtained from the Photinus pyralis
+is 2.83 times that of the Photuris.
+It would be interesting to determine the
+specific emissivity of the Hght organs of these insects, in spite of its great
+^'ariability.
+The aforesaid curves simply show that if we obtain the same
+emissivity in the blue (by varying the relative distance of the two sources
+or the size of the luminous organs or by varying the specific emissivity of
+the luminous organs) the Photinus pyralis sends out at least 2.8 times the
+"light"
+(visual sensation) emitted by the Photuris, even though it is not
+
+RADIATION AND TBMPBRATtmB MEASURBMBNTS.
+29
+brought about with the same efficiency as regards the effect upon the retina.
+This appears very interesting viewed from the standpoint of the needs of
+the human eye.
+But how do we know that the insect's eye requires hght
+fulfilling our specifications; and if it does, why not say that the color of the
+light varies for aesthetic reasons, rather than the more plausible one that it
+serves as a mark of distinction between the various species?
+IX.
+RADIATION AND TEMPERATURE MEASUREMENTS.
+The more recent attempts of I^angley* and his assistants to measure the
+radiation from the Cuban firefly show that
+if there are radiations lying
+beyond the visible spectrum their heating value
+is immeasmable.
+The
+earlier measurements of Duboisf seemed to indicate the presence of infra-red
+radiation, but in view of the greater radiometric sensitivity now attainable
+and the greater precautions taken to exclude extraneous radiations, the older
+measurements must be assigned but little weight.
+The measurements of
+Dubois indicate a very considerable amount of radiation (the galvanometer
+deflection being i.8°) from the luminous organs of the Cuban firefly.
+The
+dark parts of the body of the insect emitted radiation causing a deflection
+of 0.95°.
+It is difficult to understand how, with the facilities now available,
+these radiations, if present, can escape detection.
+The present measiurements were first undertaken on samples of the Cuban
+firefly {Pyrophorus noctilucus) .
+Out of the two dozen in the original ship-
+ment, only one survived in transit, and this one was too weak for radiation
+measurements.
+Thinking that the lack of intensity might be compensated
+by using a larger radiating area, measurements were undertaken on the
+luminous organs of the local firefly, when stimulated so as to emit a rich
+glow.
+As mentioned elsewhere, a slight pressure on the luminous segments
+will cause a strong glow.
+A vacuum thermopile, exhausted by means of
+liquid air and charcoal (after preliminary evacuation with an oil pump) was
+used as a radiometer.
+The sensitive parts consisted of a fine platinum wire
+o.i mm. in thickness, and a strip of bismuth rolled to 0.02 mm. thickness,
+6 mm. long, and of the shape indicated in Fig. 13,5.
+The platinum wire was
+used becausepf the ease withwhich it could be "tinned" and soldered to the
+bismuth with Wood's
+alloy.
+The latter ordinarily makes a poor high-
+resistance connection, but this is easily remedied by coating the wire (plati-
+num or iron) with solder.
+The wide circular area, constituting the receiver,
+was blackened with a mixture of lamp-black and platinum-black.
+The out-
+side of the glass tube was covered with tin-foil, except openings on opposite
+sides of sufficient size to admit radiation on the sensitive junction and for
+the purpose of adjustment.
+This thermopile was entirely free from the lag
+usually fotmd in such instruments.
+The heating attained its maximum in
+less than 2 seconds, which was the time required for the galvanometer to
+reach the maximum deflection.
+It will be noticed that in certain work, for example where the insect was
+near the instrument, radiation fell on both junctions, and hence not operat-
+ing at its maximum efficiency.
+On actual trial it was found that it made
+*Annals Astrophys. Obs., 2, p. 5, 1902.
+fDubois, Bull. Soc. Zool. France, parts
+i, 2, and 3, 1886.
+
+30
+A PHYSICAL STUDY OF THE FIRBlfLY.
+no appreciable difference to expose the two junctions or only the dark junc-
+tion to radiation.
+This is due in partto thesmallness of the bright junction.
+The radiating of such a thermopile by the candle test has but little meaning
+because of the absorption by the glass walls, which absorb perhaps 40 to 50
+per cent of the incident radiation.
+The test was applied, however, giving
+a deflection of 2.5 cm. for a sperm candle at 2 meters and galvanometer
+sensitivity of » = 3Xio~" amp., or 10 cm. for a candle at
+i meter.
+In actual work on fireflies the galvanometer sensitivity was increased to
+1 = 1.5X10"""' amp. to 7Xio~" amp.
+or 5 times as
+sensitive as
+for
+the
+candle test.
+In his measurements Langley found that:
+A portion of the flame of a standard sperm candle, equal in area to the bright part of
+the insect, gave, under the same circumstances, a bolometric effect of such magnitude
+that had the heat of the insect between 1/80,000 been as great as this from the candle, it
+would certainly have been recognized.
+The sensitivity of the present apparatus, under conditions similar to
+those just quoted, was such that radiation 1/60,000 as great as that of the
+candle would have caused a deflection of i mm.
+The thermopile in vacuum
+Fig.
+13.—Thermopiles for measuring the temperature and radiation of fireflies.
+is far more steadythan a bolometer in air and coveredwith a glass window, so
+that while the present sensiti\'ity appears to have been less than that used
+by Ivangley and his assistants, the efficiency or reliability was no doubt con-
+siderably greater.
+That the sensitivity of the instrument was very high is
+indicated by the fact that when a firefly was placed on the glass walls over
+the sensitive junction, or within 5 to 10 mm. of the same, the galvanometer
+indicated a cooling of this junction which attained its maximum in about
+I minute.
+It will be shown presently that the temperature of the firefly
+is some-
+what less than the surrounding air; hence in the heat interchange the pile
+would radiate to the insect.
+However, the radiation from the pile could not
+pass through the glass, and the explanation offered is that the glass was
+cooled (principally by conduction) by the insect and in turn the dark junc-
+tion radiated to the glass; whence the slowness of the operation.
+This
+observation of a cooling eff'ect when the insect was near the thermopile came
+as a surprise, and for a while it appeared that there might be an endothermic
+action taking place in the photogenic cells instead of the long-sought-for
+
+RADIATION AND TSMPERATUREJ MBASURBMENTS.
+3
+1
+heat radiation.
+However, it is not considered a true endothermic phenome-
+non caused by the absorption of heat by the photogenic organs, but is rather
+a slow conduction of heat from the walls of the radiometer to the insect,
+which is at a lower temperature.
+If the phenomenon is one of a true trans-
+fer of radiant energy, then the galvanometer should have reached its maxi-
+mum deflection in 4 seconds instead of 60 to 80 seconds, and it should have
+remained at a maximum instead of slowly drifting back after the expiration
+of 1.5 to 2 minutes.
+The crucial test would be to use a rock-salt window
+which would permit the long-wave radiation from the thermo-junction to
+pass directly to the insect, instead of impinging on the glass walls of the
+radiometer.
+This cooling effect led to the thermo-couple explorations to be
+described presently.
+The radiometric tests of the flash and the glow of both Photuris pennsyl-
+vanica and Photinus pyralis extend over a period of 3 weeks, during which
+time four distinct series of measurements were made; each series took from
+I to 3 hours, during which time various experiments were tried, using red
+absorption glass,
+etc.
+In the earlier measurements on the Photuris the
+insect was attached to a thin wooden rod about 15 cm. long, held horizon-
+tally and suspended over the thermo-junction.
+The tests were made in a
+darkened room and shields were provided so that no stray light could get
+into the thermopile case.
+The flashes were as frequent as 3 times per
+second, but in neither the flash nor the steady glow could any radiation be
+detected with certainty other than the cooUng effect (conduction of heat)
+which will now be discussed.
+If it were not for the novelty of the phenomenon and the averseness with
+which one views data of this type, after having been taught to search for a
+heating effect rather than the opposite, it would be possible to urge that the
+emission of light is accompanied by an absorption of heat.
+For example, a
+strong, active Photuris, flashing 80 to 90 times per minute, caused a cooling
+effect of 5 to 6 cm. deflection (galvanometer period 4 seconds, therefore very
+steady and no " drift) ; and later on, when the flashes became less frequent,
+in two distinct series of measurements the maximum (cooling) deflection
+was in each case only 3.5 cm.
+Another specimen gave a (cooling) deflection
+of
+1 .5 cm. and then began
+'
+' flashing brighter
+'
+' (as the records have it) , when
+the deflection increased to
+3.1 cm.
+Still another specimen
+of Photuris,
+"flashing 3 times per second," gave a maximum (cooling) deflection of 6 to 7
+cm., and finally only 2.2 cm. deflection.
+The records show several similar
+cases.
+Whether these measurements have any significance it is difficult to
+say.
+The closer to the radiometer the greater was the cooling, but it is not
+known whether the insect was accurately at the same distance from the walls
+of the radiometer when flashing and when it became less active.
+If the insect generates only the radiations which are visible to the eye, the
+heating value of these rays will be small.
+It is evident that but little infra-
+red radiation can be generated, for so much would be absorbed that unless
+it has some cooling device the temperature would rise to a high value and
+the insect would be speedily desiccated.
+It is therefore possible to have the
+radiation (heating) effects on the radiometer masked by the thermal con-
+duction effects (cooling) if the temperature of the insect is less than that of
+the thermopile.
+
+32
+A PHYSICAI, STUDY OF THE FIREFlvY.
+This apparent increase in the cooling effect in the more active (flashing)
+state of the insect is a complex phenomenon requiring further investigation.
+As it stands, it could not be verified by the iron-constantan thermo-couple
+measurements on the temperature of the different parts of the body of the
+insect.
+The thermo-couple shows, Fig.
+13, A, that the temperature of the
+insect is lower than the air (this is in agreement with the radiometric obser-
+vations), and that, used differentially, the temperature of the luminous seg-
+ments is higher than the rest of the body; but it was not possible to show
+with certainty whether the temperature of the luminous segments varied
+(apparently decreased by the radiometric test) during the act of flashing.
+After trying out these heat-conduction effects with the insect close to the
+vacuum thermo-element, the radiometric apparatus was arranged so that a
+mirror, 15 cm. in focal length and 10 cm. diameter, projected an image of an
+opening
+(2.5 mm. diameter) in a heavy black cardboard upon the active
+thermo-junction.
+The whole was covered so that no radiation, except that
+which passed through the opening in the cardboard, could fall upon the
+thermo-element.
+The firefly was then held with the luminous segments
+over the opening in the cardboard.
+Both glowing and flashing specimens
+were examined, but in only one instance was any deflection (a kick) observed
+that might be interpreted as possibly being due to the light (flash) from the
+firefly.
+It was therefore concluded that, since the glass wall of the bismuth-
+platinum thermo-element absorbed the long waves, no radiations less than
+3/i were observable.
+The radiations which are greater than 3;u would fall in
+the category of "animal heat," which will now be discussed.
+Langley avoided the effect of "animal heat" by interposing a glass screen,
+which prevented an interchange between the insect and the radiometer of
+radiations greater than 3 to 4^-
+It has just been noticed that under certain
+conditions, when the insect was near (or touching) the glass walls of the
+thermopile, the deflection of the galvanometer indicated that the sensitive
+junction was losing heat by radiation
+; and, from the slowness of the action,
+that this was due to the local cooling of the glass wall surrounding it.
+Evi-
+dently conditions might be brought about whereby a heating effect, caused
+by a true radiation from the insect, might be counterbalanced by a cooling
+effect (conduction) due to a difference in temperature between the insect
+and the radiometer, the latter being at the higher temperature.
+Further-
+more, if the light production is a biochemical process, as some believe it to be,
+it is important to know whether this low temperature is due to the fact that
+we are dealing with a "cold-blooded" animal, or due to an endothermic
+reaction.
+Thermometric measurements were accordingly undertaken
+to
+determine the nature of the heat distribution in the body of the firefly.
+The
+first tests were made radiometrically with the vacuum thermo-element just
+discussed.
+It was found that the glowing luminous segments, when sepa-
+rated from the rest of the insect and placed upon the vacuum thermopile,
+exerted a certain cooling effect which decreased when life was extinct.
+An
+insect on its back caused a cooling, but it was impossible to determine by the
+vacuum thermo-element whether there was a difference in the temperature
+of the dark and luminous segments.
+These experiments were continued by exploring the temperature distri-
+bution in the segments of the insect.
+For this purpose, thermo-couples of
+
+RADIATION AND TEMPERATURE MEASUREMENTS.
+33
+iron-constantan were employed.
+Two types of couples were tried.
+The
+couple shown in Fig. 13, A, consisting of wires 0.005 aim- in diameter (the
+constantan wire being about 3 cm. long) attached to heavy copper wires
+mounted upon a wooden base, proved the more satisfactory.
+In this instru-
+ment the junctions were fine globules of solder hammered flat and black-
+ened.
+In the second type the iron wire (0.2 mm. in diameter) was filed to
+a point to pierce the outer integument.
+The great thickness of the iron
+introduced heat conductivity, which sometimes introduced irregularities,
+either heating or cooling, when only one of these effects was supposed to be
+present.
+It was difficult to operate and hence was discarded for the couple
+made of fine wires just mentioned.
+The latter was laid on several folds of
+cheese-cloth, which reduced the effect of air-currents.
+The experiments
+were carried on in a well-darkened room.
+The effects observed being so
+marked, it was necessary to reduce the sensitivity of the galvanometer (half
+period usually i second;
+« = 7Xio~'° ampere) and keep a resistance vary-
+ing from 200 to 700 ohms in series with it.
+The insect was attached to a thin wooden rod (15 cm. long, and held hori-
+zontally) in such a manner that it could be made to touch either one or both
+of the thermo-junctions.
+Covering either one or both of the junctions by
+means of a bit of cork or a dead insect, attached to the rod in the same
+manner, produced no effect.
+It is therefore evident that the thermal meas-
+urements made on live active insects are realities and not due to instrumen-
+tal errors.
+Furthermore, the galvanometer deflections were decisive, not a
+few millimeters, but usuallyfrom 15 to 20 cm. and frequently "off the scale."
+The results are not based upon a series of measiurements in which the mean
+of the positive deflections outweigh the mean of the negative deflections, or
+vice versa.
+While the magnitude of the deflections varied enormously, owing to poor
+contact, one could continue for 10 to 30 minutes at a time with rarely a false
+reading.
+For example, starting with the first or second abdominal
+(the
+luminous) segment. Fig.
+i, touching the upper thermo-junction. Fig.
+13, ^,
+the galvanometer would indicate a cooling of this junction which was usually
+'
+' off the scale."
+Rotating the insect about a vertical axis through 90°, with
+the luminous segment over the junction and with the third (adjacent) dark
+segment on the lower junction, the galvanometer would go off the scale in
+the opposite direction, indicating that the upper junction is now the hotter.
+In other words, while the insect is cooler than the air in the room, the dif-
+ferential measurements show that the luminous segments are hotter than
+the dark segments.
+Reversing the operation by starting with one of the
+luminous segments touching the lower junction (cooling), then with one of
+the dark segments on the upper junction, the galvanometer deflection indi-
+cated that the lower junction was now the hotter.
+Sometimes only the heating effects would be tested, starting, say, with a
+luminous segment on the upper junction and a dark segment on the lower
+junction, then the reverse, and the test would be kept up in rapid succession
+for 10 to 15 minutes, when another insect was tried.
+In this series there
+should always have been a heating.
+Sometimes there would be a cooling
+effect and, on examination, it would be found that the dark segments were
+not touching the thermo-junction.
+While such a series was in progress, and
+
+34
+A PHYSICAL STUDY OF THB FIREFI/Y.
+ever5rthiag going smoothly, variations would suddenly be introduced.
+For
+example, the two couples would be brought close together, so as to touch a
+single segment, luminous or dark, when no effect would be observed—^the
+reader at the galvanometer not being aware of the change.
+Turning the insect on its back and proceeding in the above-described
+manner,
+it was found that the region above the luminous segments was
+hotter than the region of the dark segments, just as was observed for the
+ventral side of the insect; but the difference in temperature between the
+region of the luminous segments and the dark segments was less than when
+measured on the ventral side.
+Placing one junction on a luminous segment and the other junction on the
+dorsal part of the same segment (dorsal-ventral temperature) the measure-
+ments were subject to
+greater fluctuations, hence not very
+conclusive.
+There was some evidence that the region directly over the luminous organs
+is hotter than the dorsal part of the same segment.
+This test was apphed
+only to the Photinus pyralis, the Photuris being too active for any measure-
+ments of this kind.
+In one very concordant series of measurements on the
+Photinus, of the difference in temperature between the dark and the lumi-
+nous segments, it was observed that on the dorsal side the temperature dif-
+ference was only about half as great as on the ventral side, where the lumi-
+nous organs are close to the surface.
+Comparing different species, it was
+found that the Photinus pyralis seemed hotter (the temperature difference
+between the bright and dark segments) than the Photuris pennsylvanica.
+Dry specimens had no effect; but in dead specimens in which the lumi-
+nous organs had begun to glow (putrefaction) there appeared to be a small
+heating.
+A freshly killed specimen seemed to come to room temperature
+(no cooling) very quickly; but the glowing luminous segments were always
+hotter than the dark segments.
+After a time this heating effect decreased,
+but on stimulating the luminous organs to a bright glow the usual ("off the
+scale") heating effect became more nearly normal.
+In the female Photinus pyralis the luminous organ is a small circular spot
+on the third abdominal segment from the end (see Fig.
+i).
+On placing one
+junction on the luminous spot and the other junction on the second segment
+from the end, the galvanometer showed that the luminous spot was much
+hotter than the other segments.
+In fact, in the first trial, the indication
+was so decided that the galvanometer reading was thrown entirely off the
+scale, requiring considerable time to bring it back into adjustment.
+Both the male and female of Photinus pyralis have two small glowing
+luminous points. Fig.
+i, on the next to the last abdominal segment.
+The
+thermo-couple test on one of these glowing points, on the female just men-
+tioned, indicated a higher temperature than the adjacent dark segment.
+The complete thermo-couple test comprised four distinct series of meas-
+urements made on as many different days, those on the Photinus pyralis
+being made some 26 days later than the measurements on the Photuris.
+Of
+the Photuris, two males and three females, and of tlie Photinus pyralis, eight
+males and one female were subjected to thorough tests.
+Numerous other
+specimens were discarded before completing a test, because of accidents or
+inactivity.
+These experiments are described in such detail because of their novelty,
+
+RADIATION AND TEMPERATURE MEASUREMENTS.
+35
+and more especially because of the question of the reality of the results.
+The tests were repeated when doubts arose at various times during an inter-
+val of more than 3 weeks, the instruments having been dismounted in the
+meantime, and they always led to the same result, viz, that the temperature
+of the insect is less than the air and that the region of the luminous segments
+is hotter than the dark segments.
+In these experiments no attempt was made to obtain exact measurements
+of the difference in temperature of the luminous and the non-luminous seg-
+ments.
+Indeed such data would be illusory.
+A rough estimate of the
+temperature may be obtained from a knowledge of the galvanometer sensi-
+tivity, the thermo-electric power of the junctions, and the resistance of the
+circuit.
+Using these constants, and assuming a deflection of 20 cm., the
+equivalent
+difference in temperature
+is
+0.6°.
+Frequently the indicated
+temperature was only 0.3° to 0.5°, while the "off the scale" deflections indi-
+cated temperature differences as great as 0.8°.
+The bright luminous points,
+L' , Fig.
+I, on the female pyralis indicated a temperature of 0.2° above the
+surrounding dark regions.
+With the thermo-couples it was not possible to
+determine with certainty whether the deflections were increased (a heating)
+during the flash.
+The experiment showed that this temperature difference
+was present continuously in healthy specimens.
+This would seem to indi-
+cate that even
+if the temperature difference
+is due to some biochemical
+reaction, the light emission is imder the control of the insect.
+The breathing
+spiracles being over all of the segments, it is difficult to understand how the
+influx of oxygen could produce a local effect in the luminous organs, unless
+there is some chemical action in these organs.
+The galvanometer deflections were of the same magnitude for the cooling
+effect as they were for the heating effect.
+This seemed to indicate that the
+temperature of the insect was not much below that of the room (26° C.) at
+the time of the experiment.
+Hence, having been informed that the temper-
+ature of these insects is about 17° to 18°, and that these measurements had
+been made by placing a number of insects in a vessel containing a thermom-
+eter, the writer undertook a similar experiment.
+Two similar glass speci-
+men tubes, 15 cm. long, 2 cm. diameter, and two similar thermometers were
+provided.
+The thermometers passed through corks fitted into the tubes.
+These tubes were placed side by side in a vessel containing cotton batting.
+More than 100 Photinus pyralis were caught and shaken directly from the
+net into one of the glass tubes, which was then about half full of insects.
+After replacing the tube in the insulating material and waiting 10 minutes,
+the writer was surprised to find that the temperature had risen 1° above
+the empty tube instead of dropping to a lower temperature.
+Table 4 shows
+the course of events during the test.
+During the evening, as the activity
+of
+the
+insects
+decreased,
+the temperature
+difference decreased.
+Inter-
+changing the places of the test tubes showed no variation in the readings,
+and the conclusion arrived at was that the temperature rise was due entirely
+to the presence of the insects.
+In view of the fact that the body temper-
+ature of these insects appeared to be almost as much below the room as the
+temperature of the luminous segments was above that of the insect, it is not
+unthinkable that in the thermally insulated vessel it was posjsible for the
+temperature to rise as observed.
+
+36
+A PHYSICAL STUDY OF THB FIREFLY.
+The preceding pages give an exact account of the observations, an expla-
+nation of which is not attempted.
+However, in concluding this subject, it
+may not be out of place to add that an explanation based on the assumption
+that the dark segments are at a lower temperature than the luminous seg-
+ments, due to their higher emissivity, does not appear satisfactory.
+As for
+the oxidation theory, the present data do not refute it.
+Whether this tem-
+perature difference has anything to do with the photogenic processes remains
+an undecided question.
+It seems to be present all the time in a healthy
+insect, but is not observable on a freshly killed non-glowing specimen.
+As
+stated elsewhere, several dead specimens were found which had begun to
+decompose, and the luminous organs emitted a faint glow.
+Thermo-couple
+measurements on these samples showed but a slight warming,
+if any, over
+the luminous segments.
+Table
+4.
+Time,
+p. m.
+
+THB FLUORESCENT SUBSTANCE IN FIREELIES.
+37
+serious matter.
+To measure such a temperature difference
+is no small
+undertaking.
+To go one step farther and determine how this temperature is
+modified, as for example by the flash, is a different problem requiring further
+investigation.
+In Fig. 13, C, is shown a type of (vacuum) bismuth-silver thermopile with
+which
+it is purposed to make further radiation measurements.
+This pile
+consists of 10 junctions of silver wire 0.019 mm. in diameter and bismuth
+wire 0.04 mm. in diameter, blackened with a composition of platinum black
+and lamp black.
+The central junctions are insulated with shellac, placed
+in contact and backed with a receiver of pure tin, 0.0 1 mm. thick and
+i mm.
+in diameter.
+In air it is one-half as sensitive as a 20-element Rubens linear
+thermopile.
+It
+is about 4 times as sensitive as the radiometer used to
+measure heat from stars, when used with a galvanometer of the same period
+as the radiometer.
+Its resistance is 19.3 ohms.
+X.
+THE FLUORESCENT SUBSTANCE IN FIREFLIES.
+During the photographic work two years ago, in cleaning the test tubes
+which had contained fireflies, the writer noticed that the wash water had a
+peculiar faint
+bluish
+tinge, which he considered due to some fluorescent
+material.
+In order to demonstrate to others that it was not "blue sky,"
+" decomposition bacteria," etc., an attempt was made to obtain a pure solu-
+tion and photographs were made of the fluorescent material.*
+The usual procedure to obtain a pure solution was to place the insects in a
+strong solution of alcohol and water.
+The albuminous material was precip-
+itated with
+lead
+acetate and
+the solution was concentrated by
+boiling.
+The solution was then neutralized with potassium oxalate to prevent tur-
+bidity while photographing the fluorescence spectrum, which was obtained
+with the large spectrograph employed in photographing the light emitted by
+the
+firefly.
+Such a photograph of the fluorescent spectrum
+is shown in
+Plate I , C.
+The cadmium spark produced a greater fluorescence than either
+zinc or aluminum, and was therefore used as an exciting source.
+The ultra-
+violet light tends to produce a cloudiness in the solution which must then be
+filtered.
+The fluorescence spectrum shows no structure and seems to be of
+the same nature as is commonly observed in many substances.
+The main
+point of interest is the extent (from o.38;u to 0.51^14) of the fluorescence spec-
+trum, which is complementary with the light emitted by the firefly.
+(See
+the right-hand side of Plate i , C, which gives the spectrum of the light emitted
+by
+Photinus.)
+However, no special significance
+is attached to this
+fact.
+The maximum emission of the fluorescence spectrum lies at about 0.41^-
+The absorption in the ultra-violet appears to be very strong, as indicated by
+the fact that, unless the solution is very dilute, the fluorescence extends but a
+few millimeters into the solution. When concentrated the solution becomes
+yellowish and but little fluorescence is noticeable.
+On dilution, however,
+the fluorescence reappears.
+The yellowish color is attributed to the exten-
+sion of the ultra-violet absorption,
+of the fluorescent substance, into the
+visible spectrum on concentrating the solution.
+The material decomposes
+*Coblentz, Phys. Zeit.,
+10, p. 955, 1909;
+Bull. Bur. Standards, 6, p. 321, 1909,
+
+38
+A PHYSICAL STUDY OF THE FIREFLY.
+in the light, the solution obtained two years ago showing but little fluores-
+cence at the present time.
+After searching for some time for some one versed in the chemical side of
+the subject, who was sufficiently interested to investigate the chemical prop-
+erties of this material, Mr. F. A. McDermott has undertaken the subject
+and has recently published some of the results of his preliminary tests.*
+This fluorescent material is found in great abundance in Photinus pyralis,
+p. coiisanguineus, and P. scintillans.
+It is also present, in somewhat less
+abundance, in the non-luminous genus Ellychnia corrusca, a single speci-
+men of which is sufficient to show fluorescence in a small-sized tube contain-
+ing the alcoholic solution.
+Using the cadmium spark, there is no difficulty
+in observing the fluorescence.
+The
+fluorescent material appears
+to be
+present in only a small amount in the Photuris pennsylvanica, and is not
+observable immediately after placing insects in a strong solution of alcohol
+and water.
+However, after standing a few hours, the fluorescence is visible,
+especially when excited by the cadmium spark.
+All previous tests for the
+fluorescent material in the various species made two years ago were verified
+this present summer.
+The rotary power of the solution of fluorescent material was tested by
+Messrs. Jackson and Snyder with an ordinary quartz-wedge saccharimeter.
+It was the extract of about 250 specimens of Photinus pyralis in 250 c.c. of
+water and alcohol.
+Using a 20 cm. column of the solution (after treating
+with lead acetate), the rotation was
+-|-o.04° Ventzke.
+The solution was
+then boiled to about one-fourth to one-fifth its original volume and filtered
+through four thicknesses of filter paper.
+The solution was a clear yellow,
+but on standing a precipitate was formed.
+The rotation of a 20 cm. tube
+of the concentrated solution was 0.21° Ventzke.
+Using a 40 cm. tube, the
+rotation was twice this amount.
+Since 100° Ventzke = 34.657° for the B
+lines of sodium, the actual rotation was 0.073° for the D lines of sodium.
+It
+was concluded that, since the concentration was evidently very weak as com-
+pared with an ordinary test solution of sugar, the natural rotary power of
+the solution containing the fluorescent material of the firefly was very high.
+The rotary power of this solution was again measured about five weeks
+later, the solution in the meantime having been kept in complete darkness.
+The small amount of precipitate present was removed just before examina-
+tion.
+The observed rotation was 0.22° V., from which it appears that the
+rotary power of the solution had changed but little, if at all, during this time.
+SUPPLEMENTARY NOTE.
+Since writing this paper, a recent note by Dubois (Compt. Rend., 153, p.
+208, 1911) has come to my notice in which he claims priority in the discovery
+of a fluorescent substance in animals, e. g., in Elaters and Lampyrids.
+He
+says he has gone a step farther than Ives and Coblentz, and McDermott, by
+defining its r61e physiologically and by showing that "les insectes se servent
+naturellement, depuis bien des si^cles sans doute, de I'emploi que I'homme
+vient seulement de faire industriellement de substances fluorescentes pour
+augumenter le rendement des appareils d'dclairage, en amdliorant les quali-
+*McDermott, Jour. Amer. Chem. Soc, 33, p. 410, 191 1.
+
+THE FLUORESCENT SUBSTANCE IN FIREFLIES.
+39
+t^s de la lumiere par transformations de radiations inutiles, et meme nuisi-
+bles, en clarte agreable a I'oeil et favorable a la vision."
+Xo doubt the priority can be claimed by Dubois, who says he found the
+fluorescent substance in the " Luciola iialica."
+To the writer, the mere dis-
+covery has been of no interest.
+Furthermore, the presence of the fluores-
+cent substance in one species of firefly is not a proof that it is to be found in
+all species.
+For example, in the Photuris pennsykaiiica there is but little of
+the fluorescent material, which may easUy escape detection if the examina-
+tion is made in white light.
+Concerning the functions of the fluorescent substance, which Dubois
+claims is present, to modify the quaUty of the light emitted by the firefly in
+order to make it agreeable to the eye and more favorable to ^-ision, further
+information must be obtained to make this assumption tenable.
+As men-
+tioned elsewhere, we do not know that the eye of the insect has the same
+luminosity curve as has the human eye; hence we can not say that the insect
+can use, the most efliciently, the same quality of light that is required by
+the human eye.
+According to the theory of Dubois, the quality of the Ught emitted by the
+insect will depend upon the amount of violet light excited in the fluorescent
+substance by the light generated in the photogenic cells.
+This would be
+analogous to the recently developed mercury-vapor lamps backed by a dif-
+fusing screen of some phosphorescent substance, in which the color of the
+light of the combination is said to be decidedly different from that of the
+mercury arc.
+According to this theory the bluish light of Photuris pennsyl-
+vanica would be due to the abundance of the fluorescent light added to the
+light produced in the photogenic cells.
+But the amount of fluorescent mate-
+rial present in a single specimen of Photuris is exceedingly small, and but
+little of it is situated in the abdominal segments; hence, this is not a satis-
+factory explanation of the bluish color of the light emitted by this insect.
+Turning to the Photinus pyralis we find the fluorescent material present in
+great abundance, so that a single specimen suffices to produce a strong fluor-
+escence in 5 to lo c.c. of alcohol and water.
+The fluorescent material is most
+abundant in the wings and in the thorax, with but a small proportion in the
+photogenic segments.
+The amount of fluorescent material present in the
+photogenic segments is not sufficient to impart, by fluorescence, a bluish
+tint to the light generated in the photogenic cells, and it does not appear to
+be sufficient to explain the production of the observed yellowish light by
+absorption in passing through the fluorescent material.
+Indeed, it would be
+poor economy to generate frequencies other than those observed and then
+absorb them by the fluorescent material.
+No doubt occasionally a speci-
+men may be found in which the light emitted is modified by absorption, as,
+for example, in the sample of consanguineus mentioned on another page.
+This, however, was an exceptional case, in which the photogenic material
+extended farther than usual imder the adjoining dark segment.
+Conse-
+quently, in passing out through the outer brown integument, the shorter
+frequencies (the violet) were absorbed, thus imparting a deep reddish hue
+to the light emanating from the junction of the bright and dark segments.
+If the insect had been observed in flight, or by a casual inspection, it might
+easily have been said that this specimen emitted a far more reddish light
+than the orange-red commonly observed.
+Close examination was required
+to show that this departture from the ordinary orange-red did not extend
+over the entire luminous segments.
+
+40
+A PHYSICAI. STUDY OP THB FIREFLY.
+XI.
+INFRA-RED ABSORPTION MEASUREMENTS.
+In view of the fact that it has been impossible to detect infra-red radiation
+emanating from the firefly, the question arose as to whether there is no infra-
+red radiation, or whether the radiation is absorbed after it leaves the photo-
+genic cells.
+Obviously there can be but little infra-red radiation absorbed
+without special provision to keep the temperature normal, otherwise the
+insect would become hot.
+The solution of this question was undertaken
+from two points of view.
+Ives* searched for radiation lying between o./m
+and I.5M by noting the extinguishing action upon the phosphorescence of
+Sidot blende when exposed directly to the light of the firefly, and when a
+plate
+of red
+glass was interposed.
+Exposing
+the phosphorescing
+plate
+directly to the Ught of the firefly, the intensity of the phosphorescence was
+markedly reduced in half an hour, but exposing the plate through red glass
+for 3i hours had no reducing effect upon the intensity of the phosphores-
+cence of the Sidot blende.
+Since the reducing effect was practically the
+50
+o
+H
+40
+so
+.2
+'20
+C
+^
+10
+Wave lengths
+in ya =.00 1 mm.
+Ira
+X
+. e IX
+.
+o
+XI
+2
+3
+4
+5
+6
+7
+8
+Fig.
+14.—Transmissiviti' of the integument of fireflies.
+9/x
+same for the infra-red to
+1.5^1 as for the visible, it was concluded that no
+radiations lying between 0.7/i and i.5;u were emitted.
+Using a quartz spec-
+trograph, no emission could be detected in the ultra-violet.
+The writer
+attacked the problemf by examining the opacity of the outer integument
+(the chitinous layer) of various fireflies for different regions of the infra-red.
+For, assuming that appreciable radiation
+is generated in the photogenic
+cells, it is important to learn what frequencies can pass out into space.
+In Fig. 14, curve a gives the transmission through one of the horny abdom-
+inal segments of a dried specimen of the Cuban firefly, Pyrophorus )toctilucus.
+This integument
+is dark brown
+(in reflected light), which causes heavy
+absorption through the visible spectrum to the red, at which point the trans-
+mission increases rapidly.
+In this firefly, it may be recalled, the abdominal
+light is emitted through a slit between two of the segments, of which the
+*Ives, Phys. Rev., 31, p. 637, 1910; Electrical World, 56, Oct. 13, 1910.
+jElectrical World, 56, p. 1012, 1910;
+also 54, p.
+1184, 1909.
+
+INFRA-RED ABSORPTION MEASUREMENTS.
+4
+1
+above is a sample.
+The size of the specimen examined was about
+1.5 X
+7 mm.
+In this same illustration, Fig.
+14, curve b gives the transmission
+through one of the eye-like fenestrate membranes on the thorax of the Cuban
+firefly, and through which is emitted the so-called "thoracic light."
+The
+specimen was only 1.5 X 2 mm., and hence very difficult to examine.
+After
+removing all the photogenic cell ligaments which adhered to it this specimen
+was fairly translucent.
+In the region from
+iju to 2/t the transmissivity is
+probably higher than observed, the low values being due to scattering of the
+radiation in passing through the specimen.
+Curve
+c, Fig.
+14, gives the transmission through the outer integument
+covering the photogenic cells of Photinus pyralis.
+The specimen examined
+was a single dried abdominal segment, 1.5 X 4 mm., which had been moist-
+ened in water and freed from all ligaments and photogenic material.
+The
+specimen was not very smooth and it was only semi-translucent.
+No doubt
+a better sample could have been prepared by dissecting a fresh undried
+insect.
+In both curves, h and c, the opacity at
+i to 2;u and at 5/i is greatly
+increased by scattering of the transmitted radiation which did not reach
+the bolometer.
+However, as was anticipated in previous communications,
+these curves have the characteristic absorption spectrum of complex carbo-
+hydrates, in which there is great (and usually complete) opacity from 2.8/i
+to 3.8/i, and beyond 6yu, with a fairly transparent region at 4.5;^ to
+5;u.
+It
+may be noticed that these specimens were dry.
+If they had been fresh,
+then the water present would have absorbed considerable of the radiation at
+4 to 5M.
+During the present summer an examination was made of the infra-red
+absorption of the fresh photogenic substance of Photinus pyralis, excised and
+placed between fluorite plates.
+The material was an inhomogeneous white
+mass, which in the preliminary examination showed complete opacity from
+3M to 3.8//, a more transparent region at 4.5 to 5.5m> followed by complete
+opacity beyond 5.8^1.
+This is the same sort of absorption as found in the
+chitinous layer, Fig. 14.
+A thin layer of the white fluorescent fluid which
+exudes freely from the wings of the pyralis was also examined between fluo-
+rite plates.
+Complete opacity was observed from 2.9 to j,.2n and beyond
+5. 8m; and an appreciable absorption band was observed at
+4.7/i.
+These
+bands were considered to be due to water, and since no others were observed
+a more thorough examination seemed unnecessary.
+Apparently the fluor-
+escent material has no appreciable absorption bands in this region of the
+spectrum.
+The experiments of Ives have bridged the gap from the visible to
+i.S;u.
+The data then published by the writer showed that but little if any radiation
+of wave-lengths'greater than 2. 5/i would pass outinto spaceeven if generated
+in the photogenic cells.
+Thatwhichcan beemitted at 4.5;tt to 5.5/^1 will beso
+weak in intensity that it will hardly be distinguished from the emission spec-
+trum due to the "animal heat" (maximum emission at 8 to
+loja) radiated
+from the surface of the body.
+By exclusion, we have, therefore, reduced the
+unexplored region to that part of the spectrum lying between the wave-
+lengths
+1 .5^ and 2 .5/i.
+There are no types of radiators known which would
+lead one to expect emission bands in this region of the spectrum of the light
+of the firefly, and while it is important to be on the alert for the unexpected,
+
+42
+A PHYSICAL STUDY OF THE FiRBFlvY.
+it seems just as probable that the explanation will be found in biochemical
+phenomena not requiring the production of radiations of low frequency in
+order to produce a given amount of light.
+Set as we are in our ways of
+thinking, we insist that the methods employed by the firefly to produce its
+light must be similar to our own.
+We might as legitimately suppose that
+the combustion of food in our bodies, with the resultant formation of CO2
+and H2O, or that the combustion in a growing leaf, must be accompanied by
+a rise in temperature and emission of radiant energy (other than "animal
+heat") simply because we observe
+all these phenomena when we light a
+candle or heave coal into the fire.
+In recent papers* the writer has published numerous illustrations showing
+that in incandescent solids and in gases excited in vacuum tubes the produc-
+tion of light is accompanied by a very considerable amount of infra-red
+radiation; that in the arc light, especially the "flaming arc" vapors, there
+is little infra-red radiation
+; and that in the high-frequency spark nearly all
+the radiation is in the ultra-violet.
+The light of the firefly is not unlike that
+of an ideal radiator at a temperature of 5,000°, differing from it only in the
+density of the radiation.
+If the specific emissivity of the sun were as low as
+that of the firefly, it is quite possible that no infra-red radiation could be
+detected.
+The solar corona is another example of this type.
+Perhaps the
+question may become clearer when we can formulate some ideas on the
+emissivity from a selectively absorbing substance in the region of a band of
+anomalous dispersion.
+The ideal radiator
+is one having no reflectivity.
+Only in the region of anomalous dispersion, where the refractive index
+becomes practically
+nil,
+is this condition fulfilled, as far as the reflecting
+power is concerned.
+*Jahrb. der Radioaktivitat und Electronik, vii, p.
+123, 1910;
+Illumiuatiiig Engineer,
+London, 3, p.
+1, 1910.
+
+NATURE OF THE LIGHT EMITTED BY FIREEUES.
+43
+XII.
+NATURE OF THE LIGHT EMITTED BY FIREFLIES.
+It is beyond the scope of the present paper to discuss the various experi-
+ments which have been made in the endeavor to learn how the firefly pro-
+duces its light.
+The older publications usually contain bibliographies which
+may be consulted,* and on the following pages only such data are quoted
+as have a very direct bearing on the subject.
+The old idea that the light in animals is due to phosphorus has long been
+refuted.
+The idea has also prevailed that the light is a species of phosphor-
+escence.
+During the past fifty years various experiments have been made
+which could have been used to refute this idea ; but, owing no doubt to the
+lack of a thorough knowledge of the behavior of phosphorescent materials,
+not until within the past few years has this erroneous notion been losing
+adherents.
+The phosphorescence idea no doubt originated from the fact
+that some fireflies appear to be most active at dusk.
+This observation of
+the time of greatest activity in fireflies depends of course upon the extent
+of the experimenter's knowledge of the habits of the various species, some of
+which donot appear until after it is dark, and are very active for hours there-
+after, although it would not appear so to the casual observer, for the reason
+that most of their activity
+(e. g., Photuris) is among the tops of tall trees.
+The most important characteristics of phosphorescent material are (i) the
+production of a "phosphorescent light" which continues to be emitted for
+some time after exposure to white light and especially to violet and ultra-
+violet light ; and (2) the extinction of this
+'
+' phosphorescent light
+'
+' on expos-
+ing the glowing material to infra-red rays.
+Some substances (e. g., fluorite)
+emit a phosphorescent light, called thermo-luminescence, when heated to
+from 50° to 200° C.
+Although the application of heat to insects has been
+made from the beginning, it can not be a test for thermo-luminescence in the
+living insect, because of the question of the heat acting as an irritant.
+One of the first experiments tried by the writer, four summers ago, was
+the effect of heat and cold (liquid air), of light and of darkness, upon living
+and upon dead insects.
+The dry specimens showed no thermo-luminescent
+light on heating; neither was there a phosphorescencewhen exposed to light.
+The luminous organs of freshly killed, undried specimens did not show phos-
+phorescence when exposed to white light or to the ultra-violet spark.
+Both
+last year and this year the effect of X-rays was tried on fireflies, but neither
+phosphorescence nor fluorescence could be detected.
+In the same manner
+the precipitate from the fluorescent material found in the body fluid of fire-
+flies, dried on filter paper, was not excited to luminescence by the X-rays or
+violet light.
+These experiments are of interest in connection with the data
+showing that photogenic material may be kept in a dry state for a long time
+when
+it can be made to glow by treating
+it chemically.
+Evidently the
+photogenic material does not possess phosphorescent properties.
+*Langley, "Cheapest form of light," Amer. Jour. Sci.
+(3) 40, No. 236, 1890.
+Seaman, The luminous organs of insects, Proc. Amer. Soc. Micros., 13-14.
+P- '33.
+1891-2.
+Watase, A treatise on the luminosity of insects.
+Mangold, "Die Produktion von Licht," Winterstein's Haudb. der Vergleich. Physi-
+ologic, Band 3, 191 1.
+
+44
+A PHYSICAL STUDY OF THE FIREFLY.
+In parenthesis it may be added that the Hght of the firefly did not produce
+fluorescence on the platinum barium cyanide screen, which is sensitive to
+X-rays.
+According to Mangold
+(1.
+c.) the older experiments, which indi-
+cated that fireflies emit X-rays, have long since been shown to be erroneous.
+In his recent experiments, Ives* also has investigated the question of phos-
+phorescence and the conclusion arrived at is that the light of the firefly has
+none of the properties of true phosphorescence.
+The oxidation theory has called forth more experiments than the theories
+just mentioned.
+To this end the firefly has been subjected to all sorts of
+tests.
+For example, mechanical stimulation, such as percussion, pressure,
+etc., causes the quiescent, dark photogenic organs to burst into a glow.
+The application of heat or electric current causes the organs to glow.
+In a
+vacuum the freshly excised quiescent luminous organs have been found by
+the writer to remain so, but on admitting air they glowed with great bril-
+liancy.
+The color of the light was the same as the ordinary glow in the
+living specimen.
+The experiments on the action of chemical stimuli are very numerous, no
+less than 68
+different substances having been
+tried.
+These substances
+include gases and vapors
+;
+also liquids and solutions of acids, alkalies, salts,
+and alkaloids.
+The most recent work along this line
+is by Kastle and
+McDermott.t whose paper should be consulted, not only for their own con-
+tributions, but also for
+their references
+(see appended Bibhography)
+to
+similar tests by earlier experimenters.
+These experiments show that cer-
+tain substances distinctly stimulate the light production
+; that others dis-
+tinctly inhibit the luminescence
+; and that still others have little or no effect
+on the light production.
+No definite relationship was found between chem-
+ical composition and the power to excite the living photogenic material to
+luminescence.
+The main point of interest is that anaesthetics and related
+compounds act as a powerful stimulus to the light production.
+Probably the most important observation
+is the effect of water on the
+production of light by the photogenic material.
+As early as 1 798 Carradori
+observed that the light emission
+is suspended by drying the photogenic
+organs and is revived again by softening in water.
+This phenomenon has
+been repeatedly verified by subsequent observers.
+Kastle and McDermott
+have kept the dry material in sealed glass tubes for 13 months (to Sept.
+9,
+1 9 10; at the present writing almost two years have elapsed and the
+tests show that the photogenic material is still active), at the expiration of
+which time the specimens glowed actively for 15 minutes when moistened
+with water in the presence of oxygen.
+This moistening and redrying was
+repeated four times before the material ceased glowing.
+. Using hydrogen
+peroxide solution in place of water, the glow was more intense.
+In the conclusions to be drawn from the chemical aspect of the processes
+involved in the production of light by living organisms, three factors arc
+required, viz, icater, oxygen, and a substance to be oxidized.
+Just what the
+substance is that is oxidized is not known.
+Some have assumed it to be a
+fat, or an albuminous body.
+The histological study shows that the photo-
+*Ives, Phys. Rev., 31, p. 637, 1910.
+fKastle and McDermott, Atner. Jour. Physiology, 27,
+p.
+122, 1910.
+
+NATURE OF THE UGHT EMITTED BY PIREFUES.
+45
+genie layer and the so-called "reflecting layer" are penetrated by innumer-
+able tracheae, which are supposed to be filled with air.
+During the experi-
+ments recorded herewith, it was found that the fireflies must have access to
+plenty of fresh air to keep them healthy and active.
+In fact, to the writer it
+appeared that they required more fresh air (oxygen) than would be required
+in the ordinary respiratory processes.
+Other insects
+(e.
+g., several non-
+luminous Elaters) did not seem so sensitive in this respect.
+While it is generally accepted that the light production is connected in
+some manner with an oxidation process, there is no data showing how the
+light emission is brought about.
+Optically the so-called "reflecting la

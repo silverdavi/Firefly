@@ -1,0 +1,42 @@
+Alternative text for manuscript figures and tables
+"How Bright Is a Firefly? Resolving a Century of Overestimation"
+D. H. Silver, AJP26-AR-00142R1
+
+Table 1. Reference table of photometric and radiometric quantities used
+throughout the paper, listing radiant power, photon rate, luminous
+intensity, luminous flux, illuminance, and luminance with their SI
+units and inter-relationships.
+
+Table 2. Biochemical bound on firefly photon output. Columns give
+parameter, symbol, and Min/Mid/Max values for photocyte count, enzyme
+molecules per cell, turnover number, quantum yield, flashes per emission,
+and the resulting per-flash photon product, ranging from 1.0e8 to
+8.8e10 photons.
+
+Table 3. Field lux-meter measurements at 1-5 cm from five Pteroptyx sp.
+fireflies (48 flashes total), listing distance, mean delta lux, standard
+deviation, maximum delta lux, flash count, and inferred maximum
+photons per flash. Mean values are below the meter's 0.1-lux resolution
+floor at distances of 3-5 cm.
+
+Table 4. Comparison of photon emission estimates from five independent
+sources: Coblentz (1912) visual photometry at 3e13-3e14, Harvey and
+Stevens (1928) surface brightness at 6e11, Goh et al. (2022) lux/irradiance
+at 1e10-1e11, the biochemical bound at 1e8-1e11, and this work's
+lux-meter measurement at about 1e8 photons per flash.
+
+Figure 1. Schematic cross-section of a firefly lantern, showing the
+dorsal uric-acid reflector above the photocyte layer and arrows
+indicating ventral light emission into a cone of approximately 1-2
+steradians, much smaller than the 4-pi steradians assumed by isotropic
+calculations.
+
+Figure 2. Logarithmic comparison of photon-per-flash estimates from
+five sources, plotted as horizontal bars from 1e7 to 1e15 photons.
+From bottom to top: this work's lux-meter measurement, the biochemical
+bound, Goh et al. (2022), Harvey and Stevens (1928, plotted as a
+single point), and Coblentz (1912). The Coblentz bar sits two to four
+orders of magnitude above the modern estimates.
+
+(Alt text for the supplementary figures and tables is included directly
+below their captions in supplementary_data.pdf, per AJP guidance.)

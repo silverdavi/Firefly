@@ -302,8 +302,8 @@ ax.legend(handles=[red_patch, blue_patch, green_patch, orange_patch],
           loc='lower right', fontsize=11, framealpha=0.9)
 
 plt.tight_layout()
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_1_discrepancy.png', dpi=300, bbox_inches='tight')
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_1_discrepancy.pdf', bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_1_discrepancy.png', dpi=300, bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_1_discrepancy.pdf', bbox_inches='tight')
 print("Saved: figure_1_discrepancy.png and .pdf")
 
 # Figure 2: Energy budget pathway
@@ -372,8 +372,8 @@ ax.text(5, y_comp - 0.2, comp_text, ha='center', va='center',
         fontsize=12, fontweight='bold', color='#d62728')
 
 plt.tight_layout()
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_2_energy_budget.png', dpi=300, bbox_inches='tight')
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_2_energy_budget.pdf', bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_2_energy_budget.png', dpi=300, bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_2_energy_budget.pdf', bbox_inches='tight')
 print("Saved: figure_2_energy_budget.png and .pdf")
 
 # Figure 3: Timeline of the error
@@ -411,8 +411,8 @@ ax.set_yticks([])
 ax.grid(True, axis='x', alpha=0.3)
 
 plt.tight_layout()
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_3_timeline.png', dpi=300, bbox_inches='tight')
-plt.savefig('/Users/davidsilver/dev/papers/firefly/figure_3_timeline.pdf', bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_3_timeline.png', dpi=300, bbox_inches='tight')
+plt.savefig('/Users/davidsilver/dev/papers/published/firefly/figure_3_timeline.pdf', bbox_inches='tight')
 print("Saved: figure_3_timeline.png and .pdf")
 
 print()

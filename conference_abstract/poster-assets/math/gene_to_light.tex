@@ -1,0 +1,128 @@
+% From gene expression to light — compact derivation for the poster.
+% Compile: lualatex gene_to_light.tex
+% Output: gene_to_light.pdf (transparent background)
+
+\documentclass[border=8pt]{standalone}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{unicode-math}
+\usepackage{fontspec}
+\setmainfont{SourceSerif4}[
+  Path = ./fonts/,
+  UprightFont   = SourceSerif4.ttf,
+  ItalicFont    = SourceSerif4-Italic.ttf,
+  BoldFont      = SourceSerif4.ttf,
+  BoldItalicFont = SourceSerif4-Italic.ttf,
+  UprightFeatures = {RawFeature={+axis={wght=400}}},
+  BoldFeatures    = {RawFeature={+axis={wght=700}}},
+  ItalicFeatures  = {RawFeature={+axis={wght=400}}},
+  BoldItalicFeatures = {RawFeature={+axis={wght=700}}},
+]
+\setmathfont{Latin Modern Math}  % math glyphs that harmonise with Source Serif
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, fit, calc, shapes.geometric}
+
+% --- palette matching the poster ---
+\definecolor{navy}{HTML}{13326E}
+\definecolor{amber}{HTML}{E6A028}
+\definecolor{amberdark}{HTML}{B87D16}
+\definecolor{charcoal}{HTML}{2D2D32}
+\definecolor{rule}{HTML}{D8D1C2}
+
+\begin{document}
+\begin{tikzpicture}[
+  font=\small,
+  every node/.style={align=center},
+  stepbox/.style={
+    rectangle, rounded corners=2pt,
+    draw=rule, line width=0.6pt,
+    inner sep=6pt,
+    minimum width=8.5cm,
+  },
+  flow/.style={
+    -{Stealth[length=3mm]}, line width=1pt, draw=amber,
+  },
+  eyebrow/.style={
+    font=\scriptsize\bfseries, text=amberdark, align=left,
+  },
+]
+
+% Title eyebrow
+\node[eyebrow, anchor=west] (title) at (0,0)
+  {\textsc{From gene expression to photons}};
+
+% Step 1 — expression
+\node[stepbox, below=3mm of title.south west, anchor=north west] (expr) {%
+  \color{navy}\textbf{gene expression}\\[2pt]
+  \color{charcoal}
+  $\textit{luc}\ \text{gene}
+   \;\xrightarrow{\text{transcription}}\;
+   \text{mRNA}
+   \;\xrightarrow{\text{translation}}\;
+   \text{luciferase}$%
+};
+
+% Step 2 — reaction
+\node[stepbox, below=3mm of expr] (rxn) {%
+  \color{navy}\textbf{the catalysed reaction}\\[2pt]
+  \color{charcoal}
+  $\text{luciferin} + \text{ATP} + \text{O}_2
+   \;\xrightarrow{\text{luciferase}}\;
+   \text{oxyluciferin}^{*} + h\nu$\\[2pt]
+  {\footnotesize\itshape relaxation emits one photon at $\sim\!560$\,nm}%
+};
+
+% Step 3 — budget formula
+\node[stepbox, below=3mm of rxn] (budget) {%
+  \color{navy}\textbf{photon budget per flash}\\[3pt]
+  \color{charcoal}\large
+  $N_{\gamma}
+    = N_\text{cells}
+    \cdot N_\text{enz}
+    \cdot k_\text{eff}
+    \cdot \Phi
+    \cdot t$%
+};
+
+% Step 4 — plug-in (burst maximum)
+\node[stepbox, below=3mm of budget] (plug) {%
+  \color{navy}\textbf{burst-kinetics maximum}\\[3pt]
+  \color{charcoal}
+  $\underbrace{10^{5}}_{N_\text{cells}}
+   \cdot
+   \underbrace{10^{6}}_{N_\text{enz}}
+   \cdot
+   \underbrace{1}_{k_\text{eff}}
+   \cdot
+   \underbrace{0.41}_{\Phi}
+   \cdot
+   \underbrace{1}_{t}
+   \ \approx\ 4\times 10^{10}$%
+};
+
+% Result
+\node[
+  rectangle, rounded corners=3pt,
+  fill=amber!12, draw=amber, line width=1.2pt,
+  inner sep=8pt, minimum width=8.5cm,
+  align=center,
+  below=4mm of plug,
+] (result) {%
+  \color{navy}\bfseries\large
+  $N_{\gamma}\ \leq\ 4\times 10^{10}\ \text{photons per flash}$
+  \\[2pt]
+  \color{charcoal}\footnotesize\itshape
+  Four orders of magnitude below the canonical value.
+};
+
+% Flow arrows down the left
+\draw[flow] (expr.south)   -- (rxn.north);
+\draw[flow] (rxn.south)    -- (budget.north);
+\draw[flow] (budget.south) -- (plug.north);
+\draw[flow, line width=1.4pt]
+            (plug.south)   -- (result.north);
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,243 @@
+% =============================================================
+% How Bright Is a Firefly?  — Poster for Pioneering Israeli Science 2026
+% Format: A0 portrait (841 × 1189 mm)
+% Compile: lualatex poster.tex
+% =============================================================
+\documentclass[20pt]{extarticle}
+
+\usepackage[paperwidth=841mm, paperheight=1189mm,
+            left=0mm, right=0mm, top=0mm, bottom=0mm]{geometry}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage{helvet}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+\usepackage{qrcode}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{eso-pic}
+\usetikzlibrary{positioning, calc, shapes.geometric, arrows.meta}
+
+% --- palette ---
+\definecolor{navy}{RGB}{20,50,110}
+\definecolor{amber}{RGB}{230,160,40}
+\definecolor{charcoal}{RGB}{45,45,50}
+\definecolor{paper}{RGB}{252,250,244}
+\definecolor{rulegrey}{RGB}{200,205,215}
+
+\pagecolor{paper}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% --- typographic shortcuts ---
+\newcommand{\headline}[1]{{\sffamily\bfseries\fontsize{120}{130}\selectfont\color{navy}#1}}
+\newcommand{\subhead}[1]{{\sffamily\fontsize{38}{48}\selectfont\color{charcoal}#1}}
+\newcommand{\zonetitle}[1]{{\sffamily\bfseries\fontsize{34}{40}\selectfont\color{navy}\MakeUppercase{#1}}}
+\newcommand{\bodytext}[1]{{\fontsize{22}{28}\selectfont\color{charcoal}#1}}
+\newcommand{\captiontext}[1]{{\itshape\fontsize{18}{22}\selectfont\color{charcoal!80}#1}}
+
+\begin{document}
+
+\begin{tikzpicture}[remember picture, overlay,
+                    every node/.style={inner sep=0pt, outer sep=0pt}]
+
+% --- page anchors ---
+% A0 portrait: 841 × 1189 mm. Margin 30 mm.
+\coordinate (PTL) at (current page.north west);
+\coordinate (PTR) at (current page.north east);
+\coordinate (PBL) at (current page.south west);
+\coordinate (PBR) at (current page.south east);
+
+% Header box (top 210 mm)
+\coordinate (H_TL) at ([shift={( 30mm,-30mm)}]PTL);
+\coordinate (H_TR) at ([shift={(-30mm,-30mm)}]PTR);
+
+% Column tops (below header)
+\coordinate (COL_T) at ([shift={(0mm,-230mm)}]H_TL);
+
+% Left column (hero spine)
+\coordinate (LC_TL) at (COL_T);
+\coordinate (LC_W)  at ([shift={(250mm,0mm)}]LC_TL);
+
+% Right column
+\coordinate (RC_TL) at ([shift={(270mm,0mm)}]LC_TL);
+\coordinate (RC_W)  at ([shift={(0mm,0mm)}]H_TR |- RC_TL);
+
+% Ammo bar top
+\coordinate (AMMO_T) at ([shift={(30mm, 160mm)}]PBL);
+\coordinate (AMMO_TR) at ([shift={(-30mm, 160mm)}]PBR);
+
+% =============================================================
+% HEADER
+% =============================================================
+\node[anchor=north west, text width=781mm] at (H_TL) {%
+  \headline{A firefly is 1000$\times$ dimmer\\than the textbooks say.}%
+};
+
+\node[anchor=south west, text width=781mm] at ([shift={(0mm,5mm)}]AMMO_T -| H_TL) {};
+% (placeholder — not used)
+
+\node[anchor=north west, text width=781mm] at ([shift={(0mm,-165mm)}]H_TL) {%
+  \subhead{A single flash: $\mathbf{10^{10}}$--$\mathbf{10^{11}}$ photons.
+  Not the $10^{12}$--$10^{14}$ implied by\\
+  the 1912 Coblentz measurement --- cited verbatim by NASA in 1962.}%
+};
+
+% navy rule under header
+\draw[navy, line width=2pt] ([shift={(0mm,-215mm)}]H_TL) -- ([shift={(0mm,-215mm)}]H_TR);
+
+% =============================================================
+% LEFT COLUMN — hero illustration + LED cut-out
+% =============================================================
+
+\node[anchor=north west] at (LC_TL) {%
+  \includegraphics[width=250mm]{25_ Let There Be Bioluminsecence.pdf}%
+};
+
+% LED cut-out placeholder — lands below the illustration.
+% Illustration height: 250 × (972/432) ≈ 562 mm.
+\node[anchor=north west, text width=250mm]
+  at ([shift={(0mm,-570mm)}]LC_TL) {%
+  \begin{tcolorbox}[
+    enhanced, colback=paper, colframe=amber, boxrule=2pt,
+    sharp corners, arc=6mm,
+    left=10mm, right=10mm, top=12mm, bottom=12mm
+  ]
+    \centering
+    {\sffamily\bfseries\fontsize{30}{36}\selectfont\color{navy}$\approx$ ONE CANDLE}\\[10pt]
+    \begin{tikzpicture}
+      \draw[dashed, amber, line width=2pt] (0,0) circle (30mm);
+      \node[font=\sffamily\bfseries\fontsize{20}{24}\selectfont, text=amber, align=center]
+        at (0,0) {LED\\cut-out};
+    \end{tikzpicture}\\[6pt]
+    {\itshape\fontsize{18}{22}\selectfont\color{charcoal}
+    A real LED mounted here produces\\
+    roughly the brightness of one candle ---\\
+    i.e.\ the light of $\sim$40 fireflies in a jar.}
+  \end{tcolorbox}%
+};
+
+% =============================================================
+% RIGHT COLUMN — scientific argument
+% =============================================================
+
+% -- 1. Convergence chart --
+\node[anchor=north west, text width=491mm] at (RC_TL) {%
+  \zonetitle{Four methods. One answer.}\\[8pt]
+  \captiontext{Photons per flash (log scale). Four independent estimates converge on $10^{10}$--$10^{11}$.}\\[14pt]
+  \begin{tikzpicture}
+    \begin{semilogxaxis}[
+      width=491mm, height=180mm,
+      xmin=1e7, xmax=1e15,
+      xtick={1e8,1e10,1e12,1e14},
+      xticklabels={$10^8$,$10^{10}$,$10^{12}$,$10^{14}$},
+      xlabel={Photons per flash},
+      xlabel style={font=\sffamily\fontsize{22}{26}\selectfont, color=charcoal},
+      tick label style={font=\sffamily\fontsize{20}{24}\selectfont, color=charcoal},
+      ytick={1,2,3,4,5},
+      yticklabels={
+        {Coblentz 1912},
+        {Harvey \& Stevens 1928},
+        {Goh et al.\ 2022},
+        {Biochemical bound},
+        {This work (2025)}
+      },
+      yticklabel style={font=\sffamily\fontsize{20}{24}\selectfont, color=charcoal},
+      y dir=reverse, ymin=0.3, ymax=5.7,
+      xmajorgrids, grid style={rulegrey},
+      axis line style={charcoal},
+      tick style={charcoal},
+      enlarge y limits=0.05,
+      clip=false,
+    ]
+      \addplot+[only marks, mark=none] coordinates {(1e7,0)};
+      \draw[red!70!black, line width=14pt]
+        (axis cs:3e12,1) -- (axis cs:3e13,1);
+      \draw[navy, fill=navy]
+        (axis cs:6e11,2) circle (8pt);
+      \draw[navy, line width=10pt]
+        (axis cs:1e10,3) -- (axis cs:1e11,3);
+      \draw[amber!90!black, line width=10pt]
+        (axis cs:1e8,4) -- (axis cs:4e10,4);
+      \draw[amber, line width=14pt]
+        (axis cs:1e10,5) -- (axis cs:4e11,5);
+    \end{semilogxaxis}
+  \end{tikzpicture}
+};
+
+% -- 2. Two-era artifacts --
+\node[anchor=north west, text width=491mm]
+  at ([shift={(0mm,-290mm)}]RC_TL) {%
+  \zonetitle{The error, quoted verbatim 50 years apart}\\[14pt]
+  \begin{minipage}[t]{236mm}
+    {\sffamily\bfseries\fontsize{26}{30}\selectfont\color{navy}1912\ \ W.\,W.\ Coblentz}\\[2pt]
+    {\captiontext{Carnegie Institution, Washington}}\\[8pt]
+    \includegraphics[width=236mm]{coblentz_1912_quote.png}
+  \end{minipage}%
+  \hfill%
+  \begin{minipage}[t]{236mm}
+    {\sffamily\bfseries\fontsize{26}{30}\selectfont\color{navy}1962\ \ NASA MA-6}\\[2pt]
+    {\captiontext{Calibrating John Glenn's orbital observations}}\\[8pt]
+    \includegraphics[width=236mm]{nasa_ma6_spilman_quote.png}
+  \end{minipage}
+};
+
+% -- 3. Timeline --
+\node[anchor=north west, text width=491mm]
+  at ([shift={(0mm,-560mm)}]RC_TL) {%
+  \zonetitle{One century of persistence}\\[24pt]
+  \begin{tikzpicture}[x=45mm, y=10mm]
+    \draw[navy, line width=2pt] (-0.3,0) -- (9.9,0);
+    \foreach \x/\y/\t in {
+      0.0/1890/{Langley},
+      1.5/1912/{\bfseries Coblentz},
+      3.0/1928/{Harvey},
+      4.5/1962/{\bfseries NASA},
+      6.0/2008/{Ando},
+      7.5/2022/{Goh},
+      9.0/2025/{\bfseries this work}
+    }{
+      \draw[navy, line width=1.5pt] (\x,0) -- (\x,0.5);
+      \node[anchor=south, font=\sffamily\fontsize{18}{22}\selectfont, text=charcoal, align=center]
+        at (\x,0.6) {\textbf{\y}\\\t};
+    }
+  \end{tikzpicture}
+};
+
+% =============================================================
+% AMMO BAR (bottom)
+% =============================================================
+\draw[navy, line width=2pt] (AMMO_T) -- (AMMO_TR);
+
+\node[anchor=north west, text width=480mm]
+  at ([shift={(0mm,-18mm)}]AMMO_T) {%
+  \zonetitle{The biochemical bound}\\[6pt]
+  \bodytext{$N_\gamma \leq N_{\mathrm{cells}} \times N_{\mathrm{enz}} \times \Phi
+    = 10^5 \times 10^6 \times 0.41 \approx 4\times 10^{10}$ photons.}\\[4pt]
+  \captiontext{$\sim\!10^5$ photocytes; $\sim\!10^6$ luciferase molecules each; quantum yield $\Phi = 0.41$.
+  Each enzyme fires at most once per flash --- capping total output four orders of magnitude below the canonical value.}%
+};
+
+\node[anchor=north east, text width=180mm, align=right]
+  at ([shift={(0mm,-18mm)}]AMMO_TR) {%
+  {\sffamily\bfseries\fontsize{24}{28}\selectfont\color{navy}David H.\ Silver}\\[4pt]
+  {\fontsize{18}{22}\selectfont\color{charcoal}Remiza AI \textbullet\ \texttt{david@remiza.ai}}\\[4pt]
+  {\fontsize{16}{20}\selectfont\color{charcoal!80}Under revision, \textit{Am.\ J.\ Phys.}\\
+  \textit{Beyond Popular Science}, OBP 2026.}
+};
+
+\node[anchor=north]
+  at ([shift={(0mm,-10mm)}]$(AMMO_T)!0.68!(AMMO_TR)$) {%
+  \qrcode[height=70mm]{https://remiza.ai/firefly}%
+};
+
+\end{tikzpicture}
+
+\end{document}

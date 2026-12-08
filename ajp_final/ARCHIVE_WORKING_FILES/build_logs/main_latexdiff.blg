@@ -1,0 +1,46 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main_latexdiff.aux
+The style file: unsrtnat.bst
+Database file #1: references_final.bib
+You've used 22 entries,
+            2481 wiz_defined-function locations,
+            727 strings with 8815 characters,
+and the built_in function-call counts, 8922 in all, are:
+= -- 758
+> -- 466
+< -- 14
++ -- 182
+- -- 138
+* -- 702
+:= -- 1447
+add.period$ -- 73
+call.type$ -- 22
+change.case$ -- 41
+chr.to.int$ -- 22
+cite$ -- 22
+duplicate$ -- 434
+empty$ -- 813
+format.name$ -- 170
+if$ -- 1873
+int.to.chr$ -- 1
+int.to.str$ -- 23
+missing$ -- 25
+newline$ -- 122
+num.names$ -- 66
+pop$ -- 169
+preamble$ -- 1
+purify$ -- 22
+quote$ -- 0
+skip$ -- 241
+stack$ -- 0
+substring$ -- 493
+swap$ -- 52
+text.length$ -- 2
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 145
+warning$ -- 0
+while$ -- 78
+width$ -- 0
+write$ -- 305

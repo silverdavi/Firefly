@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.7in, top=0.5in, bottom=0.5in]{geometry}
+\usepackage{charter}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{fontawesome5}
+\usepackage{microtype}
+
+\definecolor{accent}{RGB}{25,60,120}
+\definecolor{subtext}{RGB}{85,85,85}
+\definecolor{lightrule}{RGB}{200,212,228}
+
+\hypersetup{colorlinks=true, urlcolor=accent, linkcolor=accent}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Consistent spacing unit: 8pt between sections, 5pt between entries
+\newcommand{\sectiongap}{\vspace{11pt}}
+\newcommand{\entrygap}{\vspace{4pt}}
+
+\newcommand{\cvsection}[1]{%
+  \sectiongap%
+  {\color{accent}\hrule height 0.6pt}\vspace{4pt}%
+  {\footnotesize\bfseries\color{accent}\MakeUppercase{#1}}\vspace{4pt}\par%
+}
+
+\newcommand{\cventry}[3]{%
+  {\bfseries #1}\hfill{\color{subtext}\small #2}\par\vspace{2pt}%
+  {\color{subtext}\small #3}\par%
+}
+
+\begin{document}
+
+% ── HEADER ────────────────────────────────────────────────────
+\begin{center}
+\vspace*{-4pt}
+{\fontsize{24pt}{28pt}\selectfont\bfseries\color{accent} David H.\ Silver}
+
+\vspace{6pt}
+
+{\small\color{subtext}%
+\faEnvelope\;\href{mailto:david@remiza.ai}{david@remiza.ai}%
+\hspace{12pt}%
+\faOrcid\;\href{https://orcid.org/0000-0002-3071-304X}{0000-0002-3071-304X}%
+\hspace{12pt}%
+\faLinkedin\;\href{https://linkedin.com/in/davidsilveril}{davidsilveril}%
+\hspace{12pt}%
+\faMapMarker*\;New York, USA}
+\end{center}
+
+% ── RESEARCH INTERESTS ────────────────────────────────────────
+\cvsection{Research Interests}
+
+Interdisciplinary research spanning computational biology, machine learning, computer vision, and physics. Applications in healthcare, depth sensing, fertility medicine, and science communication.
+
+% ── EDUCATION ─────────────────────────────────────────────────
+\cvsection{Education}
+
+\cventry{Microsoft Research PhD Fellowship\;\normalfont\color{subtext}\textbar\;\color{black}Cambridge, UK \& Technion, Israel}{2011--2013}{Computational biology and high-throughput data analysis.}
+
+\entrygap
+
+\cventry{Technion---Israel Institute of Technology\;\normalfont\color{subtext}\textbar\;\color{black}Rothschild Scholars Program}{2007--2013}{Research: computational evolution (Prof.\ Itai Yanai), neural signal processing (Prof.\ Hillel Pratt), neurocognition (Prof.\ Miriam Reiner), computer vision (Prof.\ Micha Lindenbaum).}
+
+% ── SELECTED PUBLICATIONS ─────────────────────────────────────
+\cvsection{Selected Publications}\vspace{1pt}
+{\small\color{subtext} \underline{\textbf{Bold+underline}}: sole author.\; \textbf{Bold}: first author.}
+
+{\small
+\begin{itemize}[leftmargin=1em, nosep, itemsep=1.5pt, label={\color{lightrule}\rule{3.5pt}{3.5pt}}]
+\item \underline{\textbf{Silver, D.H.}} ``How Bright Is a Firefly? [\ldots]'' \textit{Am.\ J.\ Phys.}, in revision. \hfill {\color{subtext}2026}
+\item \underline{\textbf{Silver, D.H.}} ``Would I Lie to You? LLMs Exceed Human Accuracy [\ldots]'' \textit{ICCSIC} (Oral). \hfill {\color{subtext}2026}
+\item \underline{\textbf{Silver, D.H.}} ``\href{https://doi.org/10.1371/journal.pone.0331064}{Investigating Audience Preferences\ldots Taskmaster UK}.'' \textit{PLOS ONE}. \hfill {\color{subtext}2025}
+\item Rave, G.\ et al.\ ``\href{https://doi.org/10.1007/978-3-031-67285-9_12}{Bonna Algorithm for Embryo Implantation}.'' \textit{LNCS / AIiH}. \hfill {\color{subtext}2024}
+\item Fordham, D.E.\ et al.\ ``\href{https://doi.org/10.1093/humrep/deac171}{Embryologist Agreement on Blastocyst Implantation}.'' \textit{Human Reprod.} \hfill {\color{subtext}2022}
+\item \textbf{Silver, D.H.}\ et al.\ ``\href{https://doi.org/10.48550/ARXIV.2006.01035}{Data-Driven Prediction of Embryo Implantation}.'' \textit{MIDL}. \hfill {\color{subtext}2020}
+\item Girshovitz, P.\ et al.\ ``\href{https://doi.org/10.1109/tpami.2019.2915841}{Intel RealSense SR300 Coded Light Depth Camera}.'' \textit{IEEE TPAMI}. \hfill {\color{subtext}2019}
+\item Schiffer, P.H.\ et al.\ ``\href{https://doi.org/10.1073/pnas.1720817115}{Gene Regulatory Program of \textit{A.\ nanus}}.'' \textit{PNAS}. \hfill {\color{subtext}2018}
+\item Levin, M.\ et al.\ ``\href{https://doi.org/10.1038/nature16994}{Mid-Developmental Transition and Animal Body Plans}.'' \textit{Nature} \textbf{531}. \hfill {\color{subtext}2016}
+\item \textbf{Silver, D.H.}\ et al.\ ``\href{https://doi.org/10.1093/bioinformatics/btt169}{ELOPER: Paired-End Reads for Genome Assembly}.'' \textit{Bioinformatics}. \hfill {\color{subtext}2013}
+\item \textbf{Silver, D.H.}\ et al.\ ``\href{https://doi.org/10.1039/c2mb25054c}{Functional Links Between Genes by Evolutionary Transcriptomics}.'' \textit{Mol.\ BioSyst.} \hfill {\color{subtext}2012}
+\item Sabehi, G.\ et al.\ ``\href{https://doi.org/10.1073/pnas.1115467109}{Novel Myoviruses Infecting Cyanobacteria}.'' \textit{PNAS}. \hfill {\color{subtext}2012}
+\end{itemize}}
+
+\vspace{3pt}
+{\small\color{subtext} 15 granted/pending patents (Intel, Apple, medical imaging)}
+
+% ── BOOK ──────────────────────────────────────────────────────
+\cvsection{Book}
+
+\textit{\href{https://www.openbookpublishers.com/books/10.11647/obp.0526}{Beyond Popular Science}} --- forthcoming, Open Book Publishers (Cambridge, UK).
+
+\vspace{2pt}
+
+{\color{subtext}\small 50 chapters spanning physics, biology, mathematics, and philosophy. Written for scientifically literate readers seeking technical depth beyond standard popular science.}
+
+% ── INDUSTRY EXPERIENCE ───────────────────────────────────────
+\cvsection{Industry Experience}
+
+\cventry{Co-founder \& CTO $\rightarrow$ Head of AI/ML\;\normalfont\color{subtext}\textbar\;\color{black}Embryonics\;\;{\footnotesize(acquired by Rhea Labs, 2023)}}{2019--present}{Fertility-tech startup; geometric ML from research to clinical deployment. Now leading AI diagnostics at Rhea Labs.}
+
+\entrygap
+
+\cventry{Head of AI/ML\;\normalfont\color{subtext}\textbar\;\color{black}Canotera}{2023--present}{AI for legal dispute outcome prediction.}
+
+\entrygap
+
+\cventry{ML Researcher\;\normalfont\color{subtext}\textbar\;\color{black}Apple Inc.}{2016--2019}{Embedded ML for depth sensing and signal processing in hardware products.}
+
+\entrygap
+
+\cventry{Algorithm Engineer\;\normalfont\color{subtext}\textbar\;\color{black}Intel Corporation (RealSense)}{2013--2016}{Computer vision R\&D to ASIC-compatible depth sensing implementations.}
+
+\end{document}

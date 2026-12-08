@@ -1,0 +1,70 @@
+THE BIOCHEMICAL BOUND
+
+
+THE FORMULA
+
+  N_γ  =  N_cells  ×  N_enz  ×  k_eff  ×  Φ  ×  t
+
+
+PARAMETERS
+
+  N_cells    Photocytes per lantern
+             Central  10⁵   ·   Range 5 × 10⁴ – 3 × 10⁵
+             Source: histological counts in Photinus pyralis
+
+  N_enz      Luciferase molecules per photocyte
+             Central  10⁶   ·   Range 3 × 10⁵ – 10⁷
+             Source: μM-range luciferase concentration
+
+  k_eff      Effective turnover rate (s⁻¹)
+             Central  0.01   ·   Range 0.01 – 1
+             Source: O₂-limited steady flashing → burst discharge
+             (Timmins et al. 2001)
+
+  Φ          Quantum yield
+             Central  0.41   ·   Range 0.41 – 0.88
+             Source: Ando et al. 2008 (species- and pH-dependent)
+
+  t          Flash duration (s)
+             Central  0.25   ·   Range 0.25 – 1.0
+             Source: flash 200–300 ms; burst ≈ 1 s
+
+
+THREE REPRESENTATIVE REGIMES
+
+  Minimum   10⁵ × 10⁶ × 0.01 × 0.41 × 0.25   ≈   10⁸    photons / flash
+  Mid       10⁵ × 10⁶ × 0.1  × 0.48 × 0.25   ≈   10⁹    photons / flash
+  Maximum   10⁵ × 10⁶ × 1.0  × 0.88 × 1.0    ≈   4 × 10¹⁰ photons / flash
+
+
+THE PUNCH LINE
+
+No realistic flash can exceed roughly 4 × 10¹⁰ photons — four orders
+of magnitude below the naïve "1/40 candle" conversion of ~3 × 10¹⁴
+photons per flash.
+
+The textbook figure is physically impossible.
+
+
+ORDERS OF MAGNITUDE AT A GLANCE
+
+  10¹⁴  ·······  the naïve "1/40 candle" conversion
+  10¹³  ·······  Coblentz 1/50 candle (upper of the 1912 range)
+  10¹²  ·······  Coblentz 1/400 candle (predominating 1912 value)
+  10¹¹  ·······  corrected range (upper)
+  10¹⁰  ·······  corrected range (lower) — where all four methods meet
+  10⁹   ·······  biochemical bound, steady regime
+  10⁸   ·······  biochemical bound, minimum scenario
+
+
+KEY CITATIONS
+
+  ·  Coblentz 1912 — Carnegie Institution No. 164; original range
+     1/50 – 1/400 candle, predominating 1/400.
+  ·  Ives & Coblentz 1924 — follow-up photometric study.
+  ·  Harvey & Stevens 1928 — Pyrophorus surface brightness 45 mL.
+  ·  Timmins et al. 2001 — firefly flashing controlled by O₂ gating
+     to photocytes.
+  ·  Ando et al. 2008 — quantum yield measured at 0.41.
+  ·  Goh et al. 2022 — luminescent intensity of nine Taiwanese
+     fireflies (reanalysed here).

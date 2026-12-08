@@ -1,0 +1,213 @@
+\documentclass[9pt]{extarticle}
+
+\usepackage[paperwidth=11in,paperheight=8.5in,margin=0.4in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{ragged2e}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, decorations.pathreplacing, patterns, calc}
+
+\setmainfont{Hoefler Text}[Numbers=OldStyle, Ligatures=TeX]
+\newfontfamily\displayfont{Hoefler Text}[Numbers=Lining]
+\newfontfamily\smallcapsfont{Optima}[LetterSpace=10.0]
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.1}
+\setlength{\tabcolsep}{3.5pt}
+
+\newcolumntype{S}{>{\centering\arraybackslash}m{0.32in}}
+\newcolumntype{N}{>{\RaggedRight\arraybackslash}m{1.05in}}
+\newcolumntype{U}{>{\RaggedRight\arraybackslash}m{0.85in}}
+\newcolumntype{D}{>{\RaggedRight\arraybackslash}m{0.55in}}
+\newcolumntype{G}{>{\centering\arraybackslash}m{1.05in}}   % geometry/diagram
+\newcolumntype{M}{>{\RaggedRight\arraybackslash}m{2.10in}}
+\newcolumntype{E}{>{\RaggedRight\arraybackslash}m{3.10in}}
+
+% --- Diagram macros (each ~1.0in x 0.55in) -------------------------------
+\tikzset{
+  diag/.style={baseline=0pt, line width=0.35pt, >=Stealth, scale=0.6,
+               every node/.style={font=\tiny}}
+}
+
+\newcommand{\diagFlux}{% point source radiating in all directions
+\begin{tikzpicture}[diag]
+  \fill[black] (0,0) circle (1.2pt);
+  \foreach \a in {0,30,...,330}{\draw[->] (0,0) -- (\a:0.55);}
+\end{tikzpicture}}
+
+\newcommand{\diagIntensity}{% point source + cone (solid angle)
+\begin{tikzpicture}[diag]
+  \fill[black] (0,0) circle (1.2pt);
+  \draw (0,0) -- (1.4,0.45) arc[start angle=18, end angle=-18, radius=1.47] -- cycle;
+  \fill[black!10] (0,0) -- (1.4,0.45) arc[start angle=18, end angle=-18, radius=1.47] -- cycle;
+  \draw (0,0) -- (1.4,0.45);
+  \draw (0,0) -- (1.4,-0.45);
+\end{tikzpicture}}
+
+\newcommand{\diagIlluminance}{% rays hitting a surface
+\begin{tikzpicture}[diag]
+  \fill[black] (-0.9,0.7) circle (1.0pt);
+  \foreach \x in {-0.4,-0.1,0.2,0.5,0.8,1.1}{
+    \draw[->] (-0.9,0.7) -- (\x,0.05);
+  }
+  \draw[line width=0.6pt] (-0.5,0) -- (1.4,0);
+  \draw[decorate, decoration={brace, amplitude=2pt}] (-0.5,-0.05) -- (1.4,-0.05);
+\end{tikzpicture}}
+
+\newcommand{\diagLuminance}{% extended patch emits in direction theta from normal
+\begin{tikzpicture}[diag]
+  \fill[black!8] (-0.6,0) rectangle (0.6,0.05);
+  \draw[line width=0.6pt] (-0.6,0) -- (0.6,0);
+  \draw[dashed] (0,0) -- (0,0.7);
+  \draw[->] (0,0) -- (60:0.85);
+  \draw (0,0.25) arc[start angle=90, end angle=60, radius=0.25];
+\end{tikzpicture}}
+
+\newcommand{\diagExitance}{% surface emitting in all upper directions
+\begin{tikzpicture}[diag]
+  \fill[black!8] (-0.7,0) rectangle (0.7,0.05);
+  \draw[line width=0.6pt] (-0.7,0) -- (0.7,0);
+  \foreach \a in {30,60,90,120,150}{\draw[->] (0,0.05) -- ($(0,0.05)+(\a:0.55)$);}
+\end{tikzpicture}}
+
+\newcommand{\diagEnergy}{% pulse over time, area shaded
+\begin{tikzpicture}[diag]
+  \draw[->] (0,0) -- (1.7,0) node[right, font=\tiny] {$t$};
+  \draw[->] (0,0) -- (0,0.75) node[above, font=\tiny] {$\Phi_v$};
+  \fill[black!12] plot[domain=0.15:1.4, samples=30] (\x, {0.6*exp(-12*(\x-0.6)^2)}) -- (1.4,0) -- (0.15,0) -- cycle;
+  \draw[thick] plot[domain=0.05:1.55, samples=40] (\x, {0.6*exp(-12*(\x-0.6)^2)});
+  \node at (0.85,-0.3) {$Q_v=\!\int\!\Phi_v\,dt$};
+\end{tikzpicture}}
+
+\newcommand{\diagExposure}{% E vs t, area shaded
+\begin{tikzpicture}[diag]
+  \draw[->] (0,0) -- (1.7,0) node[right, font=\tiny] {$t$};
+  \draw[->] (0,0) -- (0,0.75) node[above, font=\tiny] {$E_v$};
+  \fill[black!12] (0.25,0) rectangle (1.25,0.55);
+  \draw[thick] (0.05,0) -- (0.25,0) -- (0.25,0.55) -- (1.25,0.55) -- (1.25,0) -- (1.6,0);
+  \node at (0.85,-0.3) {$H_v=\!\int\!E_v\,dt$};
+\end{tikzpicture}}
+
+\newcommand{\diagDensity}{% box filled with light dots
+\begin{tikzpicture}[diag]
+  \draw (0,0) -- (1.1,0) -- (1.4,0.3) -- (1.4,1.0) -- (0.3,1.0) -- (0,0.7) -- cycle;
+  \draw (1.1,0) -- (1.1,0.7) -- (1.4,1.0);
+  \draw (0,0.7) -- (1.1,0.7);
+  \foreach \p in {(0.25,0.2),(0.6,0.4),(0.85,0.15),(0.4,0.55),(0.75,0.6),(1.0,0.45),(0.5,0.25),(0.95,0.85)}{
+    \fill[black!50] \p circle (0.6pt);
+  }
+\end{tikzpicture}}
+
+\newcommand{\diagEfficacy}{% W bar -> lm bar
+\begin{tikzpicture}[diag]
+  \fill[black!25] (0,0.3) rectangle (0.55,0.55);
+  \node[font=\tiny] at (0.27,0.42) {W};
+  \draw[->, thick] (0.65,0.42) -- (1.0,0.42);
+  \fill[black!55] (1.1,0.3) rectangle (1.55,0.55);
+  \node[font=\tiny, white] at (1.32,0.42) {lm};
+\end{tikzpicture}}
+
+\newcommand{\diagEfficiency}{% V(lambda) curve
+\begin{tikzpicture}[diag]
+  \draw[->] (0,0) -- (1.7,0) node[right, font=\tiny] {$\lambda$};
+  \draw[->] (0,0) -- (0,0.8) node[above, font=\tiny] {$V$};
+  \draw[thick] plot[domain=0.05:1.55, samples=50] (\x, {0.7*exp(-14*(\x-0.78)^2)});
+  \draw[dashed] (0.78,0) -- (0.78,0.7);
+  \node[font=\tiny] at (0.78,-0.18) {555\,nm};
+  \node[font=\tiny] at (1.45,0.55) {$V\!\le\!1$};
+\end{tikzpicture}}
+
+% Row separator
+\newcommand{\rowsep}{\midrule[0.05pt]}
+
+\begin{document}
+
+\begin{center}
+  {\displayfont\Large A Field Guide to Photometric Units}\\[2pt]
+  {\smallcapsfont\small what the lumen, candela, and lux really mean}
+\end{center}
+
+\vspace{3pt}
+{\footnotesize\itshape
+Photometry weights radiant power by the eye's spectral response $V(\lambda)$, peaked at 555\,nm (683\,lm/W).
+Each row below describes the same light through a different lens: at the source, in a direction, on a surface, or accumulated over time.
+\par}
+\vspace{4pt}
+
+\begin{tabularx}{\textwidth}{S N U D G M E}
+\toprule
+\textbf{Sym.} & \textbf{Quantity} & \textbf{SI unit} & \textbf{Dim.} & \textbf{Geometry} & \textbf{What it measures} & \textbf{Real-world anchors} \\
+\midrule
+
+$\Phi_v$ & Luminous flux \par {\footnotesize\itshape (luminous power)} & lumen (lm) \par {\footnotesize $= \mathrm{cd}\cdot\mathrm{sr}$} & $J$ & \diagFlux &
+Total visible light a source emits, summed over all directions. &
+Wax candle $\sim$\,12\,lm.\, 60\,W incandescent $\sim$\,800\,lm.\, 10\,W LED bulb $\sim$\,1000\,lm.\, Sun $\sim 3.6\!\times\!10^{28}$\,lm.\, Firefly flash peak $\sim 10^{-7}$--$10^{-4}$\,lm. \\
+\rowsep
+
+$I_v$ & Luminous intensity & candela (cd) \par {\footnotesize $= \mathrm{lm}/\mathrm{sr}$} & $J$ & \diagIntensity &
+Brightness in a particular direction --- flux per unit solid angle. The candela is the SI base unit. &
+Standard candle $\approx$\,1\,cd (the unit's namesake).\, Car headlight $\sim 10^{4}$--$10^{5}$\,cd.\, Marine lighthouse $\sim 10^{6}$\,cd.\, Firefly lantern $\sim 10^{-7}$--$10^{-4}$\,cd --- far below the old candlepower values. \\
+\rowsep
+
+$E_v$ & Illuminance & lux (lx) \par {\footnotesize $= \mathrm{lm}/\mathrm{m}^{2}$} & $L^{-2}\,J$ & \diagIlluminance &
+Light arriving on a surface per unit area. What a phone's lux meter reads. Falls off as $1/r^{2}$ from a point source. &
+Moonless overcast night $\sim 10^{-4}$\,lx.\, Full moon $\sim$\,0.25\,lx.\, Living room $\sim$\,50\,lx.\, Office $\sim$\,500\,lx.\, Overcast day $\sim 10^{3}$\,lx.\, Direct sunlight $\sim 10^{5}$\,lx. \\
+\rowsep
+
+$L_v$ & Luminance \par {\footnotesize\itshape (``nit'' = cd/m$^2$)} & cd/m$^{2}$ & $L^{-2}\,J$ & \diagLuminance &
+How bright a surface looks --- intensity per unit projected emitting area. Independent of viewing distance for an extended source. &
+Phone screen $\sim$\,500\,nit.\, HDR TV peak $\sim$\,1000\,nit.\, Clear daytime sky $\sim$\,8000\,nit.\, Sun's disk $\sim 1.6\!\times\!10^{9}$\,nit.\, Firefly lantern at flash peak $\sim 10^{4}$\,nit. \\
+\rowsep
+
+$M_v$ & Luminous exitance \par {\footnotesize\itshape (luminous emittance)} & lm/m$^{2}$ & $L^{-2}\,J$ & \diagExitance &
+Light leaving a surface per unit area --- the emission counterpart of illuminance. &
+Used for displays, light panels, and bioluminescent tissue treated as a Lambertian emitter. For an ideal Lambertian source, $M_v = \pi L_v$. \\
+\rowsep
+
+$Q_v$ & Luminous energy \par {\footnotesize\itshape (talbot)} & lm$\cdot$s & $T\,J$ & \diagEnergy &
+Total visible light energy emitted, integrated over time. One lumen-second is one talbot. &
+Camera flash dumps $\sim$\,1--10\,talbot in $\sim$\,1\,ms.\, A firefly flash ($\sim 10^{-7}$--$10^{-4}$\,lm over $\sim$0.3\,s) gives $\sim 10^{-8}$--$10^{-5}$\,talbot. \\
+\rowsep
+
+$H_v$ & Luminous exposure & lx$\cdot$s & $L^{-2}\,T\,J$ & \diagExposure &
+Total light \emph{dose} on a surface --- illuminance integrated over time. Photographic film and the retina both respond to this. &
+``Sunny 16'' rule corresponds to $H_v\!\sim\!10^{4}$\,lx$\cdot$s on a sunlit subject during a $1/100$\,s exposure. \\
+\rowsep
+
+$\omega_v$ & Luminous energy density & lm$\cdot$s/m$^{3}$ & $L^{-3}\,T\,J$ & \diagDensity &
+Visible light energy per unit volume of space. Useful for radiative-transfer bookkeeping. &
+Rarely tabulated directly; appears in derivations of luminance from radiative transfer in a participating medium. \\
+\rowsep
+
+$K,\;\eta$ & Luminous efficacy & lm/W & $M^{-1}L^{-2}T^{3}J$ & \diagEfficacy &
+How efficiently watts become \emph{visible} light. $K$: per radiant watt out. $\eta$: per electrical watt drawn. Ceiling: 683\,lm/W (monochromatic 555\,nm). &
+Candle $\sim$\,0.3\,lm/W.\, Incandescent $\sim$\,15\,lm/W.\, Fluorescent $\sim$\,60\,lm/W.\, White LED $\sim$\,100--200\,lm/W.\, Firefly bioluminescence $\sim$\,40--60\,lm/W of \emph{chemical} input. \\
+\rowsep
+
+$V$ & Luminous efficiency \par {\footnotesize\itshape (luminous coefficient)} & dimensionless & 1 & \diagEfficiency &
+Efficacy normalized to the theoretical maximum, $V = K/683$. $V=1$ would be a perfect 555\,nm emitter. &
+Incandescent $V\!\sim\!0.02$.\, Sun above the atmosphere $V\!\sim\!0.14$.\, White LED $V\!\sim\!0.2$--$0.3$.\, Firefly $V\!\sim\!0.07$ relative to its chemical energy budget. \\
+
+\bottomrule
+\end{tabularx}
+
+\vspace{6pt}
+{\footnotesize\itshape
+Dimension symbols: $J$ luminous intensity, $L$ length, $T$ time, $M$ mass.
+Each photometric quantity has a radiometric twin (radiant flux $\Phi_e$ in W, irradiance $E_e$ in W/m$^2$, etc.) measured before applying the $V(\lambda)$ weighting.
+\par}
+
+\vfill
+\begin{center}
+  \rule{0.45\textwidth}{0.3pt}\\[4pt]
+  {\footnotesize\itshape
+    Companion reference to ``How Bright Is a Firefly? Resolving a Century of Overestimation,'' D.\ Silver.\\
+    Suggested supplementary material --- not part of the manuscript.}
+\end{center}
+
+\end{document}

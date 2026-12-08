@@ -1,0 +1,80 @@
+ajp-edoffice@aip.org
+7:14 PM (38 minutes ago)
+to me
+
+Dear Dr. Silver:
+
+We have completed the peer-review process of your manuscript "How Bright Is a Firefly? Resolving a Century of Overestimation" our manuscript # AJP26-AR-00142R, and the reviewers believe that your manuscript will make a valuable contribution to AJP. Congratulations!
+
+At this point, the paper is "conditionally accepted," and I am ready to work with you to edit the paper. As you know, AJP has very high standards for publication. Our reviewers have reported that your work is novel and interesting and that it will be useful to physics instructors, who are our readership. Because your paper has progressed through this rigorous review process, I am ready to work closely with you to ensure that our readers, who are not specialists and who usually are extremely short on time, are able to easily understand and appreciate your paper's valuable contribution to physics teaching.
+
+I have begun the process of suggesting improvements to your paper with that goal in mind. You will find attached a marked-up pdf of your manuscript, and you'll be able to read my comments using the free software Adobe Acrobat Reader DC (note that non-Adobe pdf viewers may not show all the comments). Please consider these suggestions along with any final suggestions that have been made by the reviewers.
+
+You should also re-add any information that was removed to allow anonymous review, including names, affiliations, and acknowledgements. If you are asked during the submission process to confirm that your submission is anonymous, please agree that you have followed AJP procedures, which do not require anonymity at this point. If your paper has more than one author, you should also add an "author contributions" section to your manuscript, which will briefly describe each author's role. For more information, see:
+https://www.aapt.org/Publications/AJP/Contributors/Formatting_the_manuscript.cfm
+
+Once you are ready to submit your revision, please go to the online submission form at
+https://ajp.peerx-press.org/cgi-bin/main.plex?el=A1DD2OjTY5B6ZIiG7I4A9ftdqcQ6XEmvFjHmieS24HoiQY
+
+where you will be prompted to upload your revised paper as well as a response letter. There's no need to respond to every suggestion, but if there are suggested edits that you do not implement, please point them out, either by adding responses to the marked-up manuscript or by describing them in a cover letter or response letter when you resubmit.
+
+When you resubmit, you will upload the individual files that that make up your submission: either a .tex or .docx file along with any supplemental files.
+
+---If your paper is in .docx, the figures should be embedded in the text and do not need to be uploaded separately.
+
+---If your paper is in .tex, you should upload the compiled PDF as the manuscript file. The production team will retrieve the figure files from this pdf. However, it is also essential that you upload the .tex file, along with any other files (beside the figures) that are needed for it to compile, such as .bib files. When you are asked to label their file types, you can choose "Additional TeX File."
+
+---Supplemental material that contains files that our manuscript system does not recognize, such as computational scripts, can be packaged together in a .zip file and uploaded. It will help readers if you include a README.tex files that explains the contents of the individual files. If your supplemental material consists of files that our system recognizes, such as .txt, .pdf, .docx, and image files, you can upload them without creating a .zip file. Note that supplemental material will be posted exactly as it is submitted; the copy editors do not make changes to it, and normally a pdf is preferred over an editable file format. You will find more instructions at https://www.aapt.org/Publications/AJP/Contributors/Formatting_the_manuscript.cfm.
+
+---Upload a Highlight Image in EPS, TIF, or JPEG format. This image should be roughly square, with the height and width within 30% of each other. It will be used in the online table of contents. It should be a visually interesting figure representing your manuscript and it should not include third party copyrighted material.
+
+---Upload an alt text file if you have not yet created one, or update it if you have made changes to the figures on revision. All papers must include alternative text (alt text) to describe all figures and tables. This is a U.S. legal requirement to improve accessibility for people with disabilities. For figures or tables that appear in the paper, you will need to upload a single file in docx or txt format that includes 25-50 word descriptions (1-3 sentences) of the content each one. Figures or tables that appear in the supplementary material should include the alt text directly below the caption (instead of in a separate file). However, if you have supplementary files that do not include any text (such as video files) you should also upload a separate alt text file that briefly describes the contents of the videos.
+
+I look forward to receiving your revised paper. Thank you once again for your submission and for your careful work during this important editing process.
+
+Sincerely,
+Beth Parks
+Editor
+
+AMERICAN JOURNAL of PHYSICS
+ajp-edoffice@.aip.org
+Editor's Website: https://ajp.aapt.org
+Online Journal: https://pubs.aip.org/aapt/ajp
+
+
+---------------------------------------------------------------------
+Manuscript #AJP26-AR-00142R:
+
+Reviewer #1 Evaluations:
+RECOMMENDATION: Acceptable now or with minor revisions
+
+Reviewer #1 (Comments to the Author):
+
+The Manuscript can be accepted as is, as the author incorporated the asked Revisions.
+
+
+Reviewer #2 Evaluations:
+RECOMMENDATION: Acceptable now or with minor revisions
+
+Reviewer #2 (Comments to the Author):
+
+I am satisfied with the manuscript given the revisions to the first submitted version. I think one value of this manuscript will be to show that basic measurements, like the light produced by a firefly, still have value.
+
+
+Reviewer #3 Evaluations:
+RECOMMENDATION: Acceptable now or with minor revisions
+
+Reviewer #3 (Comments to the Author):
+
+I find the manuscript to be acceptable for publication.
+
+
+
+---------------------------------------------------------------------
+
+
+
+
+This email message and any files transmitted with it contain confidential information. If you are not the intended recipient please notify the sender, delete this email and any attachments from your system, and destroy any copies you have made, electronic or otherwise.
+
+IMPORTANT NOTE: Links in this email message are specific to you, the email recipient and should not be forwarded to anyone.

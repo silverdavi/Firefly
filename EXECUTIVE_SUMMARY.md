@@ -256,7 +256,7 @@ This is exactly the kind of rigorous, quantitative analysis that advances scienc
 
 **All materials are ready for your review and submission.**
 
-Files are in: `/Users/davidsilver/dev/papers/firefly/`
+Files are in: `/Users/davidsilver/dev/papers/published/firefly/`
 
 ---
 

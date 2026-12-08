@@ -1,0 +1,79 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.7in, top=0.5in, bottom=0.5in]{geometry}
+\usepackage{xcolor}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{accent}{RGB}{30,70,130}
+\definecolor{gray}{RGB}{100,100,100}
+\definecolor{rule}{RGB}{180,195,220}
+
+\newcommand{\fontsample}[2]{%
+  \vspace{6pt}
+  {\color{accent}\large\bfseries #1}\hfill{\color{gray}\footnotesize #2}\\[4pt]
+  {\bfseries David H.\ Silver} \quad$\cdot$\quad {\itshape Am.\ J.\ Phys., in revision (2026)}\\[1pt]
+  Interdisciplinary research spanning computational biology, machine learning, computer vision, and physics. 12 peer-reviewed publications; 15 patents.\\[4pt]
+  {\color{rule}\hrule height 0.4pt}
+}
+
+\begin{document}
+
+\begin{center}
+{\fontsize{16pt}{20pt}\selectfont\bfseries\color{accent} CV Font Sampler}\\[3pt]
+{\small\color{gray} Same text in each font. Pick a number.}
+\end{center}
+\vspace{2pt}
+{\color{accent}\hrule height 0.8pt}
+
+% 1 — Charter
+\begingroup\fontfamily{bch}\selectfont
+\fontsample{1. Charter}{Warm academic serif}
+\endgroup
+
+% 2 — Libertinus
+\begingroup\fontfamily{LinuxLibertineT-TLF}\selectfont
+\fontsample{2. Libertinus}{Elegant old-style serif}
+\endgroup
+
+% 3 — EB Garamond
+\begingroup\fontfamily{EBGaramond-LF}\selectfont
+\fontsample{3. EB Garamond}{Classic refined Garamond}
+\endgroup
+
+% 4 — Source Serif Pro
+\begingroup\fontfamily{SourceSerifPro-LF}\selectfont
+\fontsample{4. Source Serif Pro}{Adobe contemporary serif}
+\endgroup
+
+% 5 — New PX (Palatino-like)
+\begingroup\fontfamily{zpltlf}\selectfont
+\fontsample{5. New PX Text}{Palatino / Minion-like}
+\endgroup
+
+% 6 — Latin Modern
+\begingroup\fontfamily{lmr}\selectfont
+\fontsample{6. Latin Modern}{Clean default LaTeX}
+\endgroup
+
+% 7 — Cochineal
+\begingroup\fontfamily{Cochineal-LF}\selectfont
+\fontsample{7. Cochineal}{Warm Crimson-based serif}
+\endgroup
+
+% 8 — TeX Gyre Adventor (geometric sans)
+\begingroup\fontfamily{qag}\selectfont
+\fontsample{8. TeX Gyre Adventor}{Geometric sans-serif}
+\endgroup
+
+% 9 — TeX Gyre Heros (Helvetica)
+\begingroup\fontfamily{qhv}\selectfont
+\fontsample{9. TeX Gyre Heros}{Helvetica-style sans}
+\endgroup
+
+% 10 — TeX Gyre Termes (Times-like)
+\begingroup\fontfamily{qtm}\selectfont
+\fontsample{10. TeX Gyre Termes}{Modern Times New Roman}
+\endgroup
+
+\end{document}
